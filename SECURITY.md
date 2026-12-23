@@ -2,7 +2,7 @@
 
 ## Supported release line
 
-Use the latest version approved for your installation. Release 13 is DOAL 1.0.1. Check its GitHub release notes for signing, installer and update verification status. [GitHub Releases](https://github.com/CheeseDoodle303/DOAL-Server-Manager/releases)
+Use the latest version approved for your installation. Release 13 is DOAL 1.0.2. Check its GitHub release notes for signing, installer and update verification status. [GitHub Releases](https://github.com/CheeseDoodle303/DOAL-Server-Manager/releases)
 
 ## Report a vulnerability
 

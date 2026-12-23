@@ -37,6 +37,8 @@ For live tests, set `DOAL_FABRIC_TEST_SERVER` to an initialized test server. For
 1. Build the four Companions and run `npm.cmd run make` from a clean checkout. The Windows package is written to `out/doal-win32-x64`. The Squirrel installer, package and manifest are under `out/make/squirrel.windows/x64`. An optional local Electron archive cache can be selected with `DOAL_ELECTRON_ZIP_DIR`.
 2. Run `npm.cmd run verify:windows -- --artifacts-only`. Verify that the packaged JARs match the intended builds and that the executable and installer contain the correct icon and version.
 3. On a signed production build, record `Get-AuthenticodeSignature` for the executable and installer and compare certificates. For public distribution, test Setup, direct launch, uninstall and an upgrade from the previous signed version in a disposable Windows installation. Keep application data and Minecraft server directories out of the distribution artifacts.
+The Windows maker decodes the configured Squirrel GIF and ICO before building and again from the embedded Setup.exe payload. Run `node scripts/windows-installer-assets.mjs` for source validation or pass the path to Setup.exe for embedded checks.
+
 4. From the built, committed checkout, run `node scripts/collect-windows-release.cjs` for the portable ZIP, setup executable, SHA-256 checksums and source commit record. Use the exact verified output and an unused versioned tag. Label prereleases and disclose unsigned artifacts and installation limits.
 
 ## Signing and updates

@@ -52,6 +52,7 @@ function packagedLaunch(){
 function verifyArtifacts(){
   const folder=path.join(artifactRoot, 'make', 'squirrel.windows', 'x64');
   const version=require('../package.json').version;
+  node('scripts/windows-installer-assets.mjs',path.join(folder,'doal-'+version+' Setup.exe'));
   const pkg='doal-'+version+'-full.nupkg';
   const file=path.join(folder,pkg);
   const release=fs.readFileSync(path.join(folder,'RELEASES'),'utf8').trim().split(/\r?\n/).map(x=>x.split(/\s+/)).find(x=>x[1]===pkg);

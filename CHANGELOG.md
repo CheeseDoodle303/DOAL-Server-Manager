@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.2 ? Windows installer hotfix
+
+- Re-encoded the existing DOAL dog logo as a seven-size Windows ICO using bitmap frames compatible with Squirrel's WPF splash window.
+- Pin Squirrel's original loading GIF and validate both images with Windows WPF before making the installer and after reading them back from Setup.exe.
+
 ## 1.0.1 — Release 13 prerelease
 
 - Added Windows startup and preload recovery, branded startup and failure screens, and support-report export.
@@ -11,6 +16,8 @@
 - Bundled third-party notices and Windows product metadata.
 - Reduced repeated Java probes and foreground polling, deferred renderer work, bounded console display and improved archive and authenticated transfer handling.
 - Refined focus and disabled states, form controls, selected actions, responsive navigation and the desktop branding. Added guides and a Windows visual audit.
+
+**Known installer defect.** Squirrel can crash with a System.IO.FileFormatException when it opens the embedded setup icon. Use 1.0.2 or newer. The 1.0.1 portable ZIP is unaffected by the installer splash.
 
 The baseline Release 13 Windows checkpoint passed all 118 named Release 12 Node tests and seven additional cases. Live Paper and Purpur inventory, Ender Chest and opt-in terrain preview checks passed. Fabric telemetry and compatible native installation fixtures passed. See the development ledger for current test results and packaging status.
 

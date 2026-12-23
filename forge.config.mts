@@ -1,3 +1,4 @@
+import { loadingGif, setupIcon, verifyInstallerAssets } from './scripts/windows-installer-assets.mjs';
 import { existsSync } from 'node:fs';
 import type { ForgeConfig } from '@electron-forge/shared-types';
 import { MakerSquirrel, type MakerSquirrelConfig } from '@electron-forge/maker-squirrel';
@@ -40,10 +41,25 @@ const config: ForgeConfig = {
     ],
   },
   rebuildConfig: {},
+  hooks: {
+    preMake: async () => {
+      if (process.platform === 'win32') verifyInstallerAssets();
+    },
+    postMake: async (_config, results) => {
+      for (const result of results) {
+        if (result.platform !== 'win32') continue;
+        for (const artifact of result.artifacts.filter(file => /setup\.exe$/i.test(file))) {
+          verifyInstallerAssets(artifact);
+        }
+      }
+      return results;
+    },
+  },
   makers: [
     new MakerSquirrel({
       windowsSign: windowsSign && {...windowsSign, hashes: ['sha256'] as InstallerSigner['hashes']},
-      setupIcon: 'assets/doal.ico',
+      loadingGif,
+      setupIcon,
       title: 'DOAL Server Management',
     }),
     new MakerZIP({}, ['darwin']),

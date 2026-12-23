@@ -1,7 +1,7 @@
 {
     "name":  "doal",
     "productName":  "doal",
-    "version":  "1.0.1",
+    "version":  "1.0.2",
     "private":  true,
     "description":  "DOAL Server Management for local and remote Minecraft servers",
     "keywords":  [
