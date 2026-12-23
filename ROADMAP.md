@@ -11,6 +11,7 @@ The release candidate is DOAL 1.0.1. The detailed backlog retains earlier projec
 - [x] Connect remembered remote clients at startup and reuse authenticated relay connections. Verify reconnect and grants with local test hosts.
 - [x] Implement signed GitHub update staging and explicit installation. Verify signatures, lengths, hashes and the busy-server guard with fixtures.
 - [x] Document setup, operation, compatibility, security, performance and deployment requirements.
+- [x] Publish the private Windows x64 prerelease with installer, portable ZIP, verified SHA-256 hashes and the source commit record. Verify the packaged launch, persistent owner sign-in and tray preference using disposable profiles. [Release 13](https://github.com/CheeseDoodle303/DOAL-Server-Manager/releases/tag/v1.0.1)
 - [ ] Provision an internet relay and use a second device to verify remote connectivity under real network conditions.
 - [ ] Verify matching native clients with live Forge and NeoForge worlds, capture and consent.
 - [ ] Verify Discord delivery and hosted installed-to-installed updates with real deployment credentials.

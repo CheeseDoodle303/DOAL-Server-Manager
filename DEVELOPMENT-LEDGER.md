@@ -1,5 +1,14 @@
 # DOAL development ledger
 
+## Release 13 publication | December 23, 2026
+
+The private GitHub repository now has the unsigned 1.0.1 Windows x64 prerelease. The release records source commit `876a94d1183e827a1096f17713287f3513bbd6b0`. GitHub returned matching SHA-256 digests for the installer, portable ZIP, check file and source record. [GitHub prerelease](https://github.com/CheeseDoodle303/DOAL-Server-Manager/releases/tag/v1.0.1)
+
+- Built from an archive of the tagged commit with an offline install of the locked Node dependencies. Verified application archive contents, the four Companion JARs, licenses and Squirrel manifest. Windows reports file and product version 1.0.1 and product name DOAL Server Management.
+- The exact packaged executable passed first launch, owner setup, persistent sign-in, and native tray creation and preference restoration on restart with a disposable profile. The executable and Setup.exe are unsigned. Setup installation and uninstallation need a disposable Windows installation. Windows Sandbox was unavailable on this host.
+- Rebuilt all four Companions. Real Paper 1.20.4 build 499 and Purpur 1.20.4 build 2176 passed inventory, equipment, Ender Chest, permission and terrain preview consent tests with a local client. Real Fabric 26.4.1 with Loader 0.20.1 reported live telemetry and stopped cleanly. Forge and NeoForge installation and bridge fixtures passed, with native client gameplay still outstanding.
+- The npm advisory request remains subject to approval to transmit dependency metadata. The release does not enable unsigned updates. Public relay provisioning, cross-device internet testing, Discord delivery, publisher signing and a hosted upgrade remain deployment checks.
+
 ## Release 13 final assignment pass | December 23, 2026
 
 - The authorized Windows run passed 19 stages, including TypeScript, the 118-case baseline with 11 additional cases at that checkpoint, the production renderer, five Electron smoke suites, both native Companion installers, desktop profiling, navigation retention, three UI scales, interactive forms and development startup.
