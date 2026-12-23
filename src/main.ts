@@ -72,17 +72,30 @@ async function autoHost(){if(hostStorageBlocked||!hostPreferences?.auto||remoteH
 function serializeHost<T>(fn:()=>Promise<T>){const job=hostActionQueue.then(fn);hostActionQueue=job.catch(()=>{});return job;}
 async function initConnectivity(){
  try{await remoteAccounts.load();const saved=await loadRemote<HostPreferences>('remote-host-settings');if(saved&&!validateHostPreferences(saved))throw Error('Saved remote host settings are invalid.');if(saved)hostPreferences=saved;else{try{const legacy=JSON.parse(await fs.readFile(path.join(app.getPath('userData'),'remote-host.json'),'utf8'));if(privateAddress(legacy.address)&&remotePort(legacy.port))hostPreferences={address:legacy.address,port:legacy.port,auto:false};}catch{/* no previous settings */}}remoteHost.restore(await loadRemote<SavedHost>('remote-host-identity'));}catch(e){hostStorageBlocked=true;hostStartupError=e instanceof Error?e.message:'Host credentials unavailable.';}
- try{remoteClient.restore(await loadRemote<SavedClient>('remote-client-session'));}catch(e){clientStorageError=e instanceof Error?e.message:'Saved connection unavailable.';}
+ try {
+   const saved = await loadRemote<SavedClient>('remote-client-session');
+   remoteClient.restore(saved);
+ } catch (error) {
+   clientStorageError = error instanceof Error ? error.message : 'Saved connection unavailable.';
+ }
+ remoteClient.startReconnect();
  // Don't block the window on a bind failure or a remote network outage.
  void serializeHost(autoHost);hostRetry=setInterval(()=>void serializeHost(autoHost),15000);hostRetry.unref();
 }
 let clientTransfer:AbortController|undefined;let clientProgress:TransferProgress|null=null;
 const remoteConsole=new Map<string,{seq:number;entries:{seq:number;stream:string;text:string;timestamp:number}[]}>()
+let activeApplicationRequests=0;
+async function runDuringNormalOperation<T>(operation:()=>Promise<T>):Promise<T>{
+  if(desktop.installingUpdate)throw Error('DOAL is installing an update.');
+  activeApplicationRequests++;
+  try{return await operation()}finally{activeApplicationRequests--}
+}
 function bufferRemoteConsole(id:string,stream:string,text:string){
  let log=remoteConsole.get(id);if(!log){if(remoteConsole.size>=64)remoteConsole.delete(remoteConsole.keys().next().value!);log={seq:0,entries:[]};remoteConsole.set(id,log);}
  log.entries.push({seq:++log.seq,stream,text:text.slice(-4096),timestamp:Date.now()});if(log.entries.length>160)log.entries.shift();
 }
 async function remoteDispatch(current:()=>RemoteAccount|null,channel:string,args:unknown[],device:string):Promise<unknown>{
+ return runDuringNormalOperation(async()=>{
  remoteCall(channel,args);const actor=current();const policy=policyChannel(channel,args);
  if(!actor||!authorizeDesktop(actor,policy,args))throw Error('You do not have permission for this remote action.');
  const id=typeof args[0]==='string'?args[0]:'';
@@ -132,6 +145,7 @@ async function remoteDispatch(current:()=>RemoteAccount|null,channel:string,args
  if(channel==='servers:status'&&!serverPermission(active,'players',id))return {...(result as ReturnType<typeof getRuntimeStatus>),onlineNames:undefined};
  if(channel==='companion:get-status')return filterCompanion(active,result as DOALCompanionStatus);
  return result;
+ });
 }
 
 const authorizedWindows=new WeakMap<Electron.WebContents, string>()
@@ -143,6 +157,7 @@ const ipcMain={
     const url = authorizedWindows.get(event.sender);
     if (!url || !event.senderFrame || event.senderFrame !== event.sender.mainFrame || event.senderFrame.url !== url)
       throw Error('Unauthorized IPC request.');
+    const run=async()=>{
     if (channel === 'accounts:action' || channel === 'remote:client') return callback(event, ...args);
     const actor = currentAccount();
     if (!actor) throw Error('Sign in to continue.');
@@ -173,6 +188,8 @@ const ipcMain={
       if(channel==='backups:create'&&result?.ok)operationEvent(args[0],'backup-complete');
     }
     return result
+    };
+    return channel==='desktop:settings'?run():runDuringNormalOperation(run);
   })
  }
 }
@@ -322,6 +339,7 @@ const settingsFor = (id: string) => launchStore(app.getPath('userData'), id);
 const launching = new Set<string>();
 const stopping = new Set<string>();
 async function withLaunchLock<T>(serverId: string, action: () => Promise<T>) {
+  if (desktop.installingUpdate) throw Error('DOAL is installing an update.');
   if (launching.has(serverId) || installing.has(serverId))
     throw Error('Server operation in progress.');
   launching.add(serverId);
@@ -1656,18 +1674,32 @@ ipcMain.handle(
   },
 );
 
+// Coalesce synchronous stdout bursts, keeping queues bounded per server.
+const pendingConsole = new Map<string,{viewer:string; lines:ServerConsoleEvent[]; chars:number}>();
+function flushConsole(serverId:string){
+  const batch=pendingConsole.get(serverId);
+  if(!batch)return;
+  pendingConsole.delete(serverId);
+  if(batch.viewer===currentAccount()?.id) broadcast('servers:console-output',{serverId,lines:batch.lines});
+}
 function sendConsole(
   serverId: string,
   stream: 'stdout' | 'stderr' | 'system',
   text: string,
 ) {
   bufferRemoteConsole(serverId,stream,text);
-  broadcast('servers:console-output', {
-    serverId,
-    stream,
-    text,
-    timestamp: Date.now(),
-  });
+  const account=currentAccount();
+  if(!account || !serverPermission(account,'console-read',serverId))return;
+  let batch=pendingConsole.get(serverId);
+  if(!batch||batch.viewer!==account.id){
+    batch={viewer:account.id,lines:[],chars:0};
+    pendingConsole.set(serverId,batch);
+    const pending=batch;
+    setImmediate(()=>{if(pendingConsole.get(serverId)===pending)flushConsole(serverId)});
+  }
+  batch.lines.push({serverId,stream,text,timestamp:Date.now()});
+  batch.chars+=text.length;
+  if(batch.lines.length>=128||batch.chars>=262144)flushConsole(serverId);
 }
 
 async function chooseServerJar(
@@ -5985,7 +6017,7 @@ app.on('second-instance', () => {
   }
 });
 
-const desktop=new Desktop(()=>!!(processes.size||installing.size||launching.size||clientTransfer||remoteTransfers.active||activeChains.size||fileProgress.size||retries.size))
+const desktop=new Desktop(()=>!!(activeApplicationRequests||processes.size||installing.size||launching.size||clientTransfer||remoteTransfers.active||activeChains.size||fileProgress.size||retries.size))
 async function invokeLocal(action:'backups:create'|'servers:command',id:string,arg?:string){
   getServer(id,await loadServers())
   const result=await localActions.get(action)!(undefined as unknown as Electron.IpcMainInvokeEvent,id,arg)
@@ -6048,6 +6080,7 @@ async function performStep(id:string,task:Step):Promise<string>{
  }
 }
 async function performChain(id:string,condition:Condition,steps:Step[]):Promise<string>{
+ if(desktop.installingUpdate)throw Error('DOAL is installing an update.');
  if(activeChains.has(id))throw Error('Another automation chain is running.');
  activeChains.add(id);
  try{
@@ -6178,7 +6211,7 @@ app.whenReady().then(async() => {
 
 app.on('before-quit', () => {
   closing=true; scheduler.close();relay.close();operations.close();webhooks.close();
-  clearInterval(transferSweeper);if(hostRetry)clearInterval(hostRetry);clientTransfer?.abort();remoteHost.suspend(); // Preserve saved remote sign-ins and host identity on normal application exit.
+  clearInterval(transferSweeper);if(hostRetry)clearInterval(hostRetry);clientTransfer?.abort();remoteHost.suspend();remoteClient.suspend(); // Preserve saved remote sign-ins and host identity on normal application exit.
   for(const retry of retries.values())retry.abort();
   for (const [serverId, running] of processes) {
     sendConsole(

@@ -171,3 +171,11 @@ companion-native/*/run/
 *.pem
 *.key
 *.enc
+
+# Local handoff notes and release/build credentials
+/DOAL-companion-check.txt
+/DOAL-source-references.txt
+/account-security/HANDOFF*.md
+*.p12
+*.jks
+*.nupkg

@@ -1,31 +1,79 @@
+<p align="center"><img src="src/assets/doal-logo.png" width="96" alt="DOAL dog logo"></p>
+
 # DOAL Server Management
 
-DOAL is an Electron desktop manager for local and remote Minecraft servers. Register an existing server folder or create a server, configure Java and software, assign server roles, manage players and files, schedule tasks, monitor activity and restore backups. The [development ledger](DEVELOPMENT-LEDGER.md) lists verified versions, performance measurements and release limitations.
+DOAL is a Windows desktop application for running Minecraft Java Edition servers. Create a server or import an existing folder, configure Java, monitor the console, manage worlds and players, and restore verified backups. Assign friends access to individual servers so they can start and manage their own servers through your running DOAL host.
 
-## Build on Windows
+## Contents
 
-Use a recent Node.js release with native TypeScript stripping and npm (tested with Node 26). From the repository root run `npm.cmd ci`. Gradle, JDKs, Minecraft files, game licenses and compiled Companions are separate prerequisites. Select the matching JDK through JAVA_HOME and PATH for each Gradle invocation.
+- [Features](#features)
+- [Download and install](#download-and-install)
+- [Quick start](#quick-start)
+- [Compatibility](#compatibility)
+- [Remote management and security](#remote-management-and-security)
+- [Documentation](#documentation)
+- [Build and verify](#build-and-verify)
+- [License and acknowledgments](#license-and-acknowledgments)
 
-| Artifact | Build command | Target |
-| --- | --- | --- |
-| Paper / Purpur | `gradle -p companion-plugin build` | Gradle 8.7, JDK 17, Paper API 1.20.4 |
-| Fabric | `node companion-fabric/build.cjs "<initialized Fabric server>" "<JDK directory>"` | Minecraft 26.4.1, loader 0.20.1, JDK 25+ |
-| Forge | `gradle -p companion-native/forge build` | Gradle 8.7, JDK 17, Minecraft 1.20.1 / Forge 47.4.10 |
-| NeoForge | `gradle -p companion-native/neoforge build` | Gradle 8.10.2, JDK 21, Minecraft 1.21.1 / NeoForge 21.1.200 |
+## Features
 
-Run `npm.cmd start` for development. The startup screen creates an owner on first use. Keep the DOAL user-data folder, bridge configuration and configuration backups private. Use the existing owner and server registrations for upgrades. Back up worlds before changing software.
+| Area | What you can do |
+| --- | --- |
+| Servers | Create or import servers, select Java and server software, tune memory, control lifecycle, read logs, and configure bounded crash recovery. |
+| Players | Review sessions, statistics, notes and moderation history. Use a compatible Companion for live actions, inventory and Ender Chest operations, and voluntary POV sharing where supported. |
+| Worlds and storage | Switch, duplicate, import and export worlds, set seeds for new worlds, browse files, edit text, manage archives and restore compressed backups. |
+| Software | Install releases, manage plugins and mods, search Modrinth for compatible projects, and use software upgrade recovery where supported. |
+| Automation | Schedule operations, build action chains, set threshold alerts and connect a Discord bot or webhook. |
+| Access | Manage accounts, assign per-server roles or overrides, revoke sessions and pair remote devices. |
+| Desktop | Customize appearance, monitor health and activity, export a support report and check for updates in installations with a configured feed. |
 
-## Companion and remote access
+![DOAL dashboard with example servers](docs/images/dashboard.png)
 
-Stop the server and select the matching JAR in Software. Use Companion to install or repair the integration. Review regenerated configuration before restarting, then check the heartbeat. Verify the server state before repeating a command that timed out. Inventory and Ender Chest changes require a compatible live Companion, permission, current slot revisions and the appropriate player state. A server plugin alone cannot capture a player's game screen. See [native client consent and build instructions](companion-native/README.md).
+## Download and install
 
-Use Remote management to select the host interface and pair authorized devices privately. Verify the fingerprint separately. For internet connectivity, follow the [private relay deployment instructions](relay-service/README.md). No public relay, webhook credential or update service is bundled.
+Visit [GitHub Releases](https://github.com/CheeseDoodle303/DOAL-Server-Manager/releases) for available Windows artifacts, matching SHA-256 checksums and release notes. Access requires a GitHub account with permission to this private repository. Choose the x64 `Setup.exe` from the release you intend to install. A portable archive, when provided, should be extracted before running `doal.exe`.
 
-## Verification and packaging
+Use a 64-bit Windows desktop supported by the Electron runtime, a Java runtime compatible with the chosen Minecraft server, and enough RAM and disk space for the server and its backups. Internet access is needed for provider downloads, external integrations and a configured update service.
 
-- `npm.cmd test` runs all Node suites and checks the [Release 12 inventory](tests/release12-inventory.json). Use `npm.cmd test -- --verbose` for individual names.
-- `npm.cmd run verify:windows -- --profile --ui --dev --package` checks TypeScript, regression tests, Electron flows, development launch, profiling, Squirrel contents, signatures and packaged launch/restart. Run from a clean checkout with built Companions, loopback access and a Windows desktop. Use `--artifacts-only` to check existing outputs. The optional PowerShell wrapper delegates to the same verifier. The --ui option opens disposable test windows at 100%, 125% and 150% Electron scale factors and writes screenshots and control inventories beneath .cache. Keep these private since local paths, interfaces and device fingerprints can appear. Set DOAL_CAPTURE_LIVE=1 with a Paper or Purpur test player to include opt-in terrain preview tests.
-- For live tests set DOAL_FABRIC_TEST_SERVER to an initialized test fixture. For Paper or Purpur set DOAL_PLAYER_SERVER to the test JAR, DOAL_PLAYER_EULA to an existing accepted EULA file and DOAL_PLAYER_PROTOCOL to the absolute path of an installed minecraft-protocol module. Use dedicated fixtures only. See [live player setup](tests/live-player.cjs) for other options. Native installation checks simulate bridge traffic. Test native clients and actual capture separately.
-- `npm.cmd run profile` measures Electron, authenticated TLS, backups and verified transfers. Keep the desktop and CPU load comparable across runs.
-- `npm.cmd run make` creates local development artifacts in `out`. For production use `npm.cmd run verify:windows -- --production --profile` with all four builds, DOAL_SIGN_THUMBPRINT identifying the Windows signing certificate, and DOAL_UPDATE_FEED set to the HTTPS Squirrel directory without credentials, query or fragment. Use a clean release workspace. The production check requires matching trusted signatures on the application and setup executable.
-- Publish the signed installer and versioned package to the controlled feed before publishing RELEASES. Test a real upgrade from the previous signed version on an isolated Windows profile. Automatic checks are opt-in under application settings. Do not disable Application Control or change policy to run a blocked artifact.
+1. Verify the published checksum with `Get-FileHash -Algorithm SHA256 -LiteralPath "<installer path>"` in PowerShell.
+2. Check the signature with `Get-AuthenticodeSignature -LiteralPath "<installer path>"`. Follow your organization’s Windows policy and the release notes. Unsigned prereleases may be blocked by Windows Application Control.
+3. Run Setup. On first launch, create the local owner account. For an upgrade, keep the existing DOAL profile and server registrations. Back up worlds and keep an encrypted copy of application data before upgrading.
+
+## Quick start
+
+1. Open **Servers** and choose **New server** or **Add existing**. Choose software and a release, or select the root directory of a server you already operate.
+2. Open the server. In **Software**, select the startup JAR where needed. In **Console > Launch settings**, set compatible Java and memory limits.
+3. Start the server. Review the Minecraft EULA when prompted and accept it only if you agree. Watch the console for startup completion and use the displayed host and game port to connect.
+4. Stop the server before installing a Companion, changing software, or creating the first full backup. Check the Companion heartbeat after restarting.
+
+## Compatibility
+
+The software tools cover Vanilla, Paper, Purpur, Fabric, Forge and NeoForge. Minecraft versions and Java requirements vary by server and loader. Download choices come from the configured upstream providers. The Companion builds in this release target specific versions, including Paper and Purpur 1.20.4, Fabric 26.4.1, Forge 1.20.1 and NeoForge 1.21.1. Check the matrix before changing versions. [Companion compatibility and verification](docs/COMPANION-COMPATIBILITY.md)
+
+## Remote management and security
+
+Enable host mode as the owner, give each friend an account and only the server grants they need, then pair their device through a private connection. A remembered device can reconnect while the host is running and its authorization remains valid. Use a private LAN or VPN for direct access, or a separately deployed DOAL relay for internet connectivity. Treat pairing bundles, configuration backups and app data as private. [Remote management guide](docs/REMOTE-MANAGEMENT.md) · [Security policy](SECURITY.md)
+
+## Documentation
+
+| Guide | Covers |
+| --- | --- |
+| [User guide](docs/USER-GUIDE.md) | Setup, navigation and feature workflows |
+| [Remote management](docs/REMOTE-MANAGEMENT.md) | Accounts, grants, host startup, pairing and revocation |
+| [Relay deployment](docs/RELAY-DEPLOYMENT.md) | Optional private internet relay |
+| [Companion compatibility](docs/COMPANION-COMPATIBILITY.md) | Server versions, installation, live actions and consent |
+| [Building and packaging](docs/BUILDING.md) | Toolchains, regression tests, signing and updates |
+| [Troubleshooting](docs/TROUBLESHOOTING.md) | Startup, Java, connectivity, permissions and restoration |
+| [Performance](docs/PERFORMANCE.md) | Measurements, methodology and limitations |
+| [Third-party notices](docs/THIRD-PARTY-NOTICES.md) | Redistribution and attribution |
+| [Changelog](CHANGELOG.md) | Release changes and verification limits |
+| [UI audit](UI-AUDIT.md) | Rendered surfaces, interactions and Windows scale tests |
+| [Development ledger](DEVELOPMENT-LEDGER.md) | Detailed test evidence and checkpoints |
+
+## Build and verify
+
+From the repository root on Windows, run `npm.cmd ci`, build the Companion artifacts using their matching JDKs, then run `npm.cmd start`. Run `npm.cmd test` for regression tests. Use `npm.cmd run verify:windows -- --profile --ui --dev --package` for the full Windows verification flow. [Build prerequisites and release procedure](docs/BUILDING.md)
+
+## License and acknowledgments
+
+DOAL source is available under the [MIT license](LICENSE). The application uses Electron, React, Vite, Electron Forge and Lucide, and integrates with the projects in the [compatibility matrix](docs/COMPANION-COMPATIBILITY.md). See the [inventory icon attribution](src/assets/inventory/item-sprites/ATTRIBUTION.md) and [license notice](src/assets/inventory/LICENSE.txt). Minecraft and its assets belong to their respective owners. DOAL is an independent project.

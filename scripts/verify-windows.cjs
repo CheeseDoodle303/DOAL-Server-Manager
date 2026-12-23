@@ -7,6 +7,9 @@ process.chdir(root);
 const flags = new Set(process.argv.slice(2));
 const results = [];
 const production = flags.has('--production');
+const artifactRoot = path.resolve(process.env.DOAL_ARTIFACT_ROOT || 'out');
+const packaged = path.join(artifactRoot, 'doal-win32-x64');
+const packagedExe = path.join(packaged, 'doal.exe');
 const building = production || flags.has('--package');
 const resources = [
  'companion-plugin/build/libs/doal-companion-1.1.0.jar',
@@ -38,7 +41,7 @@ function packagedLaunch(){
       "$event=Get-WinEvent -FilterHashtable @{LogName='Microsoft-Windows-CodeIntegrity/Operational';StartTime=$since;Id=3033,3077} -ErrorAction SilentlyContinue | Where-Object {$_.Message -match $match} | Select-Object -First 1",
       'if($event){Write-Output $event.Id}'
     ].join('\n')],{encoding:'utf8',windowsHide:true,timeout:15000,env:{...process.env,
-      DOAL_VERIFY_START:String(since),DOAL_VERIFY_FILE:path.resolve('out/doal-win32-x64/doal.exe')}});
+      DOAL_VERIFY_START:String(since),DOAL_VERIFY_FILE:packagedExe}});
     if(/^30(33|77)$/.test(evidence.stdout?.trim()??'')){
       e.policyBlocked=true;
       e.message='Windows Application Control blocked the packaged executable. Code Integrity event '+evidence.stdout.trim()+'. Check the signing identity and deployment policy.';
@@ -47,19 +50,27 @@ function packagedLaunch(){
   }
 }
 function verifyArtifacts(){
-  const folder='out/make/squirrel.windows/x64';
+  const folder=path.join(artifactRoot, 'make', 'squirrel.windows', 'x64');
   const version=require('../package.json').version;
   const pkg='doal-'+version+'-full.nupkg';
   const file=path.join(folder,pkg);
   const release=fs.readFileSync(path.join(folder,'RELEASES'),'utf8').trim().split(/\r?\n/).map(x=>x.split(/\s+/)).find(x=>x[1]===pkg);
   if(!release || Number(release[2])!==fs.statSync(file).size || release[0].toLowerCase()!==digest(file,'sha1'))
     throw Error('Squirrel package does not match RELEASES');
+  for(const license of ['assets/THIRD-PARTY-LICENSES.txt','LICENSE']){
+    if(digest(license)!==digest(path.join(packaged,'resources',path.basename(license))))throw Error('Missing or changed license '+license);
+  }
   for(const source of resources){
     if(!production&&!fs.existsSync(source)){console.warn('Missing optional Companion',source);continue}
-    if(digest(source)!==digest(path.join('out/doal-win32-x64/resources',path.basename(source))))
+    if(digest(source)!==digest(path.join(packaged,'resources',path.basename(source))))
       throw Error('Companion mismatch '+source);
   }
-  for(const exe of ['out/doal-win32-x64/doal.exe',path.join(folder,'doal-'+version+' Setup.exe')]){
+  const appArchive = path.join(packaged, 'resources', 'app.asar');
+  const asar = require('@electron/asar');
+  const entries = asar.listPackage(appArchive).map(file => file.replaceAll('\\', '/'));
+  if (entries.some(file => !['/package.json', '/.vite'].includes(file) && !file.startsWith('/.vite/build') && !file.startsWith('/.vite/renderer')))
+    throw Error('Unexpected data in the application archive.');
+  for(const exe of [packagedExe,path.join(folder,'doal-'+version+' Setup.exe')]){
     requireFile(exe);
     console.log('SHA256',exe,digest(exe));
     const result=spawnSync('powershell.exe',['-NoProfile','-NonInteractive','-Command',
@@ -80,7 +91,10 @@ if(!flags.has('--artifacts-only')){
     }
     if(process.env.DOAL_FABRIC_TEST_SERVER)check('Fabric',()=>node('tests/run-companion.cjs','--fabric'));
     if(process.env.DOAL_PLAYER_SERVER)check('Live player',()=>node('tests/run-companion.cjs','--live-player'));
-    if(flags.has('--profile'))check('Electron metrics',()=>node('tests/run-companion.cjs','--profile'));
+    if(flags.has('--profile')){
+      check('Electron metrics',()=>node('tests/run-companion.cjs','--profile'));
+      check('Navigation retention',()=>node('tests/run-companion.cjs','--soak'));
+    }
   }
   if(rendered&&flags.has('--ui')){
     const previous=process.env.DOAL_AUDIT_SCALE;
@@ -102,10 +116,10 @@ if(building||flags.has('--artifacts-only')){
   let ready=true;
   if(production)ready=check('Release prerequisites',()=>{
     resources.forEach(requireFile);
-    if(!process.env.DOAL_SIGN_THUMBPRINT || !process.env.DOAL_UPDATE_FEED?.trim())throw Error('Configure the signing thumbprint and update feed.');
+    if(!process.env.DOAL_SIGN_THUMBPRINT || !(process.env.DOAL_UPDATE_FEED?.trim() || process.env.DOAL_UPDATE_PUBLIC_KEY?.trim()))throw Error('Configure the signing thumbprint and update feed.');
     if(results.some(r=>r.status!=='passed'))throw Error('Resolve test failures before a production build.');
   });
-  if(ready&&!flags.has('--artifacts-only'))ready=check('Squirrel installer',()=>node('node_modules/@electron-forge/cli/dist/electron-forge.js','make'));
+  if(ready&&!flags.has('--artifacts-only'))ready=check('Squirrel installer',()=>node('scripts/make-windows.mjs',artifactRoot));
   if(ready){
     check(production?'Contents and trusted signatures':'Contents and signature inventory',verifyArtifacts);
     check('Packaged launch and restart',packagedLaunch);

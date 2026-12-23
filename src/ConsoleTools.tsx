@@ -86,6 +86,10 @@ export default function ConsoleTools({
           (line.stream === 'stderr' ||
             /warn|error|exception|fatal/i.test(line.text)))),
   ), [visible, needle, filter]);
+  // Keep search and pause on the full bounded history. Only mount the newest
+  // lines during live follow to avoid laying out off-screen log bursts.
+  const tail = useMemo(() => follow && !frozen && !needle && filter === 'all' && lines.length > 160
+    ? lines.slice(-160) : lines, [follow, frozen, needle, filter, lines]);
   useEffect(() => {
     if (readOnly) return;
     let active = true;
@@ -234,7 +238,8 @@ export default function ConsoleTools({
             {visible.length ? 'No matches.' : 'Waiting for server output.'}
           </div>
         )}
-        <LogLines lines={lines} timestamps={timestamps} />
+        {tail !== lines && <button onClick={()=>setFollow(false)}>Show {lines.length-tail.length} earlier lines and stop auto-scroll</button>}
+        <LogLines lines={tail} timestamps={timestamps} />
 
       </div>
       {!readOnly && <>

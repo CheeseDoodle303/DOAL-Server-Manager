@@ -107,15 +107,37 @@ function ClientPanel(){
  const [folder,setFolder]=useState(''),[files,setFiles]=useState<FileEntry[]>([]),[file,setFile]=useState<FileEntry|null>(null),[target,setTarget]=useState(''),[original,setOriginal]=useState<string|null>(null),[content,setContent]=useState('');
  const [live,setLive]=useState<Companion|null>(null),[liveName,setLiveName]=useState(''),[slot,setSlot]=useState('0'),[destination,setDestination]=useState('1'),[item,setItem]=useState('stone'),[amount,setAmount]=useState('1'),[other,setOther]=useState(''),[gameMode,setGameMode]=useState('survival'),[frame,setFrame]=useState<{url:string;left:number}>(),[software,setSoftware]=useState<SoftwareReport|null>(null);
  const working=useRef(false),mounted=useRef(true),cursor=useRef(0),selection=useRef('');
+ const lastAccess=useRef('');
  const account=state.account;
  const allowed=(permission:string,id=selected)=>!!account&&hasAccess(account,id,permission);
  const owner=account?.role==='owner';
  const tabAllowed=(t:Tab,id=selected)=>t==='Console'?allowed('view',id):t==='Players'||t==='Companion'?allowed('players',id):t==='Worlds'?allowed('worlds',id)||allowed('world-import',id)||allowed('world-export',id)||allowed('world-duplicate',id)||allowed('world-rename',id):t==='Backups'?allowed('backups',id)||allowed('restore',id)||allowed('backup-retain',id):t==='Files'?!!owner:t==='Software'?allowed('software-read',id)||allowed('repository-read',id):t==='Monitoring'?allowed('monitor-read',id):false;
  const runtime=statuses.find(s=>s.serverId===selected);
- const run=async(task:()=>Promise<void>,label?:string)=>{if(working.current)return;working.current=true;setBusy(true);setError('');setNotice('');try{await task();if(label&&mounted.current)setNotice(label);}catch(e){if(mounted.current){setError(msg(e));const s=await client<ClientState>('state').catch(()=>initial);setState(s);if(!s.connected){setServers([]);setStatuses([]);clearServer();}}}finally{working.current=false;if(mounted.current)setBusy(false);}};
+ const run=async(task:()=>Promise<unknown>,label?:string)=>{if(working.current)return;working.current=true;setBusy(true);setError('');setNotice('');try{await task();if(label&&mounted.current)setNotice(label);}catch(e){if(mounted.current){setError(msg(e));const s=await client<ClientState>('state').catch(()=>initial);setState(s);if(!s.connected){setServers([]);setStatuses([]);clearServer();}}}finally{working.current=false;if(mounted.current)setBusy(false);}};
  function clearServer(){setSelected('');selection.current='';setLog([]);cursor.current=0;setPlayers([]);setWorlds([]);setBackups([]);setFiles([]);setFile(null);setLive(null);setFrame(undefined);setSoftware(null);setPlayerDetails(null);setOriginal(null);setContent('');}
  function choose(id:string){if(working.current)return;clearServer();setSelected(id);selection.current=id;setTab('Console');setFolder('');setTarget('');setWorld('');setBackup('');setPlayer('');setLiveName('');}
- async function sync(){const s=await client<ClientState>('refresh');if(!mounted.current)return;setState(s);const list=await call<Server[]>('servers:get',[]);const stats=await call<Runtime[]>('servers:statuses',[]);if(!mounted.current)return;setServers(list);setStatuses(stats);if(selection.current&&!list.some(server=>server.id===selection.current))clearServer();if(!selection.current&&list.length===1){setSelected(list[0].id);selection.current=list[0].id;}}
+ async function sync(){
+  const next=await client<ClientState>('refresh');
+  if(!mounted.current)return;
+  const access=JSON.stringify(next.account);
+  if(lastAccess.current&&lastAccess.current!==access){
+   clearServer();
+   setTab('Console');
+  }
+  lastAccess.current=access;
+  setState(previous=>JSON.stringify(previous)===JSON.stringify(next)?previous:next);
+  const list=await call<Server[]>('servers:get',[]);
+  const stats=await call<Runtime[]>('servers:statuses',[]);
+  if(!mounted.current)return;
+  setServers(list);
+  setStatuses(stats);
+  if(selection.current&&!list.some(server=>server.id===selection.current))clearServer();
+  if(!selection.current&&list.length===1){
+   setSelected(list[0].id);
+   selection.current=list[0].id;
+  }
+  return next.account;
+ }
  async function readConsole(id:string){if(!allowed('console-read',id))return;const data=await call<{entries:ConsoleEntry[];cursor:number;reset:boolean}>('remote:console',[id,cursor.current]);if(selection.current!==id||!mounted.current)return;cursor.current=data.cursor;if(!data.reset&&!data.entries.length)return;setLog(old=>[...(data.reset?[]:old),...data.entries].slice(-400));}
  async function loadTab(id=selected,t=tab){if(!id)return;
   if(t==='Console')await readConsole(id);
@@ -127,7 +149,36 @@ function ClientPanel(){
   if(t==='Software'){const data:SoftwareReport={};if(allowed('software-read',id))data.software=await call('servers:jars',[id]);if(allowed('repository-read',id))data.updates=await call('repository:updates',[id]);if(selection.current===id)setSoftware(data);}
  }
  useEffect(()=>{mounted.current=true;void client<ClientState>('state').then(s=>{if(mounted.current){setState(s);if(s.account)void run(sync);}}).catch(e=>setError(msg(e)));return()=>{mounted.current=false;};},[]);
- useEffect(()=>{if(!state.account)return;const timer=setInterval(()=>{if(document.hidden||working.current||!mounted.current)return;working.current=true;void (async()=>{try{await sync();if(mounted.current)setError('');if(selected&&tab==='Console'&&selection.current===selected)await readConsole(selected);if(selected&&tab==='Companion'&&selection.current===selected){const data=await call<Companion>('companion:get-status',[selected]);if(selection.current===selected)setLive(data);}}catch(e){if(mounted.current){setError(msg(e));const s=await client<ClientState>('state').catch(()=>initial);setState(s);if(!s.connected){setServers([]);setStatuses([]);clearServer();}}}finally{working.current=false;}})();},3000);return()=>clearInterval(timer);},[state.account?.id,state.connected,selected,tab,account?.permissions]);
+ useEffect(()=>{
+  if(!state.account)return;
+  let closed=false;
+  const poll=async()=>{
+   if(closed||document.hidden||working.current)return;
+   working.current=true;
+   try{
+    const active=await sync();
+    if(closed||!active||!mounted.current)return;
+    setError('');
+    if(!selected||selection.current!==selected)return;
+    if(tab==='Console'&&hasAccess(active,selected,'console-read'))await readConsole(selected);
+    if(tab==='Companion'&&hasAccess(active,selected,'players')){
+     const data=await call<Companion>('companion:get-status',[selected]);
+     if(!closed&&selection.current===selected)setLive(data);
+    }
+   }catch(e){
+    if(closed||!mounted.current)return;
+    const next=await client<ClientState>('state').catch(()=>initial);
+    if(closed||!mounted.current)return;
+    setError(msg(e));
+    setState(next);
+    if(!next.connected){setServers([]);setStatuses([]);clearServer();}
+   }finally{working.current=false;}
+  };
+  const timer=setInterval(()=>void poll(),3000);
+  const visible=()=>{if(!document.hidden)void poll();};
+  document.addEventListener('visibilitychange',visible);
+  return()=>{closed=true;clearInterval(timer);document.removeEventListener('visibilitychange',visible);};
+ },[state.account?.id, selected, tab, account?.permissions]);
  useEffect(()=>{if(selected&&state.connected&&!working.current)void run(()=>loadTab());},[selected,tab]);
  useEffect(()=>{
   if(!busy)return;

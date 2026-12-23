@@ -4,7 +4,7 @@ const env = { ...process.env, DOAL_TEST_PROFILE: 'profile-' + randomUUID() };
 delete env.ELECTRON_RUN_AS_NODE;
 const live = process.argv.includes('--live-player');
 const fabric = process.argv.includes('--fabric');
-const audit = process.argv.includes('--ui-audit');
+const audit = process.argv.includes('--docs') || process.argv.includes('--ui-audit') || process.argv.includes('--soak');
 for (const flags of audit || fabric || live || process.argv.some(arg=>arg.startsWith('--native-')) ? [[]] : [[], ['--replay']]) {
   const result = spawnSync(
     require('electron'),

@@ -16,6 +16,93 @@ import {policyChannel} from '../src/remotePolicy.ts';
 const password='test-only-password-123';
 const port=()=>new Promise((resolve,reject)=>{const s=createServer();s.once('error',reject);s.listen(0,'127.0.0.1',()=>{const p=s.address().port;s.close(e=>e?reject(e):resolve(p));});});
 const waitFor=async(fn)=>{for(let n=0;n<100;n++){if(fn())return;await wait(100);}throw Error('Timed out waiting for relay');};
+test('relay reuses a pinned host connection, coalesces status refresh and releases its tunnel', async t=>{
+ const f=await fixture(t), identity=hostIdentity(), relayPort=await port();
+ const registration=createRegistration('127.0.0.1',relayPort);
+ const trust={ca:identity.cert,servername:'doal-host'};
+ const service=createRelay({key:identity.key,cert:identity.cert,allowedRoutes:[registration.route]});
+ await new Promise((resolve,reject)=>{
+  service.server.once('error',reject);
+  service.server.listen(relayPort,'127.0.0.1',resolve);
+ });
+ t.after(()=>service.close());
+ const host=f.createHost(trust);
+ host.configureRelay(registration);
+ await host.start('127.0.0.1',await port());
+ await waitFor(()=>host.state().relayStatus?.ready);
+ let handshakes=0;
+ host.server.on('secureConnection',()=>handshakes++);
+ const client=f.createClient(trust);
+ await client.connect(host.pair('Viewer').pair,'Viewer',password,'Test laptop');
+ assert.equal(handshakes,1);
+ const refresh=client.refresh();
+ assert.strictEqual(client.refresh(),refresh);
+ await refresh;
+ for(let i=0;i<20;i++){
+  assert.deepEqual(await client.call('servers:get',[]),[{id:'s'}]);
+ }
+ assert.equal(handshakes,2);
+ if(process.env.DOAL_PROFILE_RELAY==='1'){
+  const before={times:[],connections:0}, after={times:[],connections:0};
+  let last=handshakes;
+  for(let i=0;i<30;i++){
+   for(const reuse of i%2?[false,true]:[true,false]){
+    client.closeAgent();
+    const sample=reuse?after:before;
+    for(let j=0;j<2;j++){
+     if(!reuse)client.closeAgent();
+     const start=performance.now();
+     assert.deepEqual(await client.call('servers:get',[]),[{id:'s'}]);
+     sample.times.push(performance.now()-start);
+    }
+    sample.connections+=handshakes-last;
+    last=handshakes;
+   }
+  }
+  const summarize=sample=>{
+   const times=sample.times.sort((a,b)=>a-b);
+   return {
+    requests:times.length,
+    connections:sample.connections,
+    p50:times[Math.floor(times.length*.5)].toFixed(3),
+    p95:times[Math.ceil(times.length*.95)-1].toFixed(3),
+   };
+  };
+  t.diagnostic(JSON.stringify({units:'ms',fresh:summarize(before),reused:summarize(after)}));
+ }
+ await waitFor(()=>service.state().active===1);
+ const beforeConfigure=handshakes;
+ host.configureRelay({...registration});
+ assert.deepEqual(await client.call('servers:get',[]),[{id:'s'}]);
+ assert.equal(handshakes,beforeConfigure);
+ await client.disconnect();
+ await waitFor(()=>service.state().active===0);
+ assert.deepEqual(host.state().devices,[]);
+});
+test('saved client reconnects after an offline launch without opening the remote panel',async t=>{
+ const f=await fixture(t),p=await port(),host=f.createHost();
+ await host.start('127.0.0.1',p);
+ const first=f.createClient();
+ await first.connect(host.pair('Viewer').pair,'Viewer',password,'Laptop');
+ first.suspend();
+ host.suspend();
+
+ const restored=f.createClient();
+ t.after(()=>restored.suspend());
+ restored.startReconnect();
+ await wait(250);
+ assert.equal(restored.state().connected,false);
+ assert.equal(restored.state().remembered,true);
+ const calls=f.invocations();
+ await host.start('127.0.0.1',p);
+ await waitFor(()=>restored.state().connected);
+ assert.equal(f.invocations(),calls);
+ assert.deepEqual(await restored.call('servers:start',['s']),{ok:true});
+ await assert.rejects(restored.call('servers:start',['private']),/Permission denied/);
+ restored.suspend();
+ assert.equal(restored.state().connected,false);
+ assert(f.savedClient());
+});
 async function fixture(t){const dir=await fs.mkdtemp(path.join(os.tmpdir(),'doal-auto-'));const db=path.join(dir,'accounts.json');let store=new AccountStore(db);const owner=await store.bootstrap('Owner',password,true);const viewer=await store.add(owner.token,'Viewer',password,'viewer',['s'],{s:['view','start','players']});let savedHost=null,savedClient=null,invocations=0;const auth={login:(n,p,r)=>store.loginRemote(n,p,r),current:k=>{const a=store.current(k);return a?publicAccount(a):null;},logout:k=>store.logout(k),audit:(a,b,c,d)=>store.record(a,b,c,d)};const invoke=async(get,c,args)=>{const a=get();if(!a||!authorizeDesktop(a,policyChannel(c,args),args))throw Error('Permission denied');invocations++;return c==='servers:get'?[{id:'s'},{id:'private'}].filter(s=>serverPermission(a,'view',s.id)):{ok:true};};const hosts=[];const createHost=trust=>{const h=new RemoteHost(auth,invoke,async()=>{},async x=>{savedHost=structuredClone(x);},trust);h.restore(savedHost);hosts.push(h);return h;};const createClient=trust=>{const c=new RemoteClient(async x=>{savedClient=structuredClone(x);},trust);c.restore(savedClient);return c;};t.after(async()=>{for(const h of hosts)h.suspend();await fs.rm(dir,{recursive:true,force:true});});return {owner,viewer,createHost,createClient,get store(){return store;},reload:async()=>{store=new AccountStore(db);await store.read();},savedHost:()=>savedHost,savedClient:()=>savedClient,invocations:()=>invocations};}
 test('remembered certificate and session survive restart',async t=>{const f=await fixture(t),p=await port();let h=f.createHost(),c=f.createClient();await h.start('127.0.0.1',p);const before=h.state().fingerprint;await c.connect(h.pair('Viewer').pair,'Viewer',password,'Laptop');assert.equal(c.state().remembered,true);assert.equal(f.savedHost().devices.length,1);assert(!JSON.stringify(f.savedClient()).includes(password));assert(f.savedHost().devices[0].expiresAt>Date.now()+179*86400000);assert.deepEqual(await c.call('servers:get',[]),[{id:'s'}]);h.suspend();await f.reload();h=f.createHost();c=f.createClient();await h.start('127.0.0.1',p);assert.equal(h.state().fingerprint,before);assert.equal((await c.refresh()).connected,true);assert.deepEqual(await c.call('servers:start',['s']),{ok:true});await assert.rejects(c.call('servers:start',['private']),/Permission denied/);await h.revoke(h.state().devices[0].id);await assert.rejects(c.refresh(),/expired|revoked/);assert.equal(f.savedClient(),null);assert.equal(f.savedHost().devices.length,0);});
 test('explicit stop revokes remembered credentials across restart',async t=>{const f=await fixture(t),p=await port();let h=f.createHost();const c=f.createClient();await h.start('127.0.0.1',p);await c.connect(h.pair('Viewer').pair,'Viewer',password,'Laptop');await h.stop();assert.equal(f.savedHost().devices.length,0);await f.reload();h=f.createHost();await h.start('127.0.0.1',p);await assert.rejects(c.refresh(),/revoked|expired/);assert.equal(f.savedClient(),null);});

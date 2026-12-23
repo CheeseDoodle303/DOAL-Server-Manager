@@ -45,5 +45,12 @@ module.exports = async ({win,js,server,replay,started}) => {
     if(!document.querySelector('.console-line').textContent.includes('Info 1199 ')) throw Error('Wrong line');
     return performance.now()-start;
   })()`);
+  // Off-screen history remains accessible after the live tail is filtered.
+  await js(`(() => {
+    const input=document.querySelector('[aria-label="Search console"]');
+    Object.getOwnPropertyDescriptor(HTMLInputElement.prototype,'value').set.call(input,'Info 9 ');
+    input.dispatchEvent(new Event('input',{bubbles:true}));
+  })()`);
+  await rendered("document.querySelector('.console-line')?.textContent.includes('Info 9 ')");
   console.log('DOAL metrics',JSON.stringify({replay,dashboardMs,idleWorkingSetMiB:mean('ram'),idleCPU:mean('cpu'),navigationMs,burstMs,filterMs}));
 };

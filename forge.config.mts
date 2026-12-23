@@ -22,11 +22,17 @@ const windowsSign = thumbprint ? {
 const config: ForgeConfig = {
   packagerConfig: {
     asar: true,
+    win32metadata: {
+      ProductName: 'DOAL Server Management',
+      FileDescription: 'DOAL Server Management',
+    },
     windowsSign: windowsSign && {...windowsSign, hashes: ['sha256'] as AppSigner['hashes']},
     ...(process.platform === 'win32' ? { icon: 'assets/doal.ico' } : {}),
     electronZipDir: process.env.DOAL_ELECTRON_ZIP_DIR,
     extraResource: [
       'assets/doal.ico',
+      'assets/THIRD-PARTY-LICENSES.txt',
+      'LICENSE',
       'companion-plugin/build/libs/doal-companion-1.1.0.jar',
       'companion-fabric/doal-companion-fabric-live.jar',
       ...['companion-native/forge/build/libs/doal-companion-forge-1.20.1-1.0.0.jar',
@@ -38,6 +44,7 @@ const config: ForgeConfig = {
     new MakerSquirrel({
       windowsSign: windowsSign && {...windowsSign, hashes: ['sha256'] as InstallerSigner['hashes']},
       setupIcon: 'assets/doal.ico',
+      title: 'DOAL Server Management',
     }),
     new MakerZIP({}, ['darwin']),
     new MakerRpm({}),

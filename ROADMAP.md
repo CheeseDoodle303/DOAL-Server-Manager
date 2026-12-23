@@ -2,6 +2,21 @@
 
 For current implementation, verification and open deployment requirements see the [development ledger](DEVELOPMENT-LEDGER.md).
 
+## Release 13 distribution checklist
+
+The release candidate is DOAL 1.0.1. The detailed backlog retains earlier project requirements. For current verification, see the [development ledger](DEVELOPMENT-LEDGER.md) and [visual audit](UI-AUDIT.md).
+
+- [x] Preserve the original 118-case regression inventory and rerun Windows integration against disposable profiles.
+- [x] Exercise main interfaces at 100%, 125% and 150% Electron scaling and publish sanitized dashboard and console captures.
+- [x] Connect remembered remote clients at startup and reuse authenticated relay connections. Verify reconnect and grants with local test hosts.
+- [x] Implement signed GitHub update staging and explicit installation. Verify signatures, lengths, hashes and the busy-server guard with fixtures.
+- [x] Document setup, operation, compatibility, security, performance and deployment requirements.
+- [ ] Provision an internet relay and use a second device to verify remote connectivity under real network conditions.
+- [ ] Verify matching native clients with live Forge and NeoForge worlds, capture and consent.
+- [ ] Verify Discord delivery and hosted installed-to-installed updates with real deployment credentials.
+- [ ] Validate a Windows installation and uninstallation under a trusted signing identity. Code signing and update publication keys are deployment inputs.
+- [ ] Run a registry dependency audit with approval to send the dependency inventory to npm.
+
 ## Phase 1 audit and verification
 
 Checked items have evidence for the stated scope. Open items include existing code awaiting integration or runtime tests. The detailed backlog below retains the requested scope.

@@ -1,5 +1,15 @@
 # DOAL development ledger
 
+## Release 13 final assignment pass | December 23, 2026
+
+- The authorized Windows run passed 19 stages, including TypeScript, the 118-case baseline with 11 additional cases at that checkpoint, the production renderer, five Electron smoke suites, both native Companion installers, desktop profiling, navigation retention, three UI scales, interactive forms and development startup.
+- Final regression rerun after reconnect and update integration passed 137 cases, including all 118 original cases.
+- Added background reconnect for remembered devices, bounded retry, relay connection reuse, serialized status refreshes and clean connection shutdown. Added signature and release binding to the GitHub updater and split checking from explicit application. Standalone update tests use a fixture signing key and native update events.
+- Added a support-report export, bundled attribution texts, Windows product metadata, sanitized documentation captures and a release collection command. Stored the captures after visual inspection. Internal audit reports remain local.
+- The 319 repeated UI captures passed the audit's width and label checks. This covers the 309 main captures across three scales plus 10 interactive captures. Existing live multiplayer results are recorded below.
+- The separate npm advisory request was denied by automatic approval review because it would transmit the project dependency inventory to the registry. No registry audit pass is claimed. GitHub reports the designated repository is private.
+- Signing identity, a publisher-held update key, public relay infrastructure, a real Discord destination and hosted install-to-install upgrade verification remain deployment inputs. Keep unsigned artifacts labeled as prerelease candidates.
+
 ## Release 13 current verification | December 23, 2026
 
 This section supersedes the older checkpoint totals below. Release candidate 1.0.1 keeps the Electron application identity and advances the Squirrel version from 1.0.0. Public production distribution remains conditional on signing, feed hosting and installation testing. The [UI audit](UI-AUDIT.md) separates inspected surfaces from external and destructive flows.

@@ -16,6 +16,10 @@ Run `npm.cmd run verify:windows -- --ui --profile --dev --package` after the bui
 
 The outer windows were 850 x 600, 1200 x 800 and Windows maximized. These runs use Electron's device scale factor and check devicePixelRatio. No Windows desktop setting was changed. One later 150% run retained the normal size at the minimum step. Added explicit size checks and repeated that pass. The table uses the corrected pass. All 329 selected captures had no positive document-width overflow and no unlabelled controls flagged by the harness heuristic. Contact sheets and individual screenshots were inspected to diagnose overlap and style issues. The automated checks do not establish full screen-reader or WCAG compliance.
 
+## Repeat verification
+
+The Release 13 completion pass repeated 111, 99 and 99 captures at 100%, 125% and 150% Electron scaling and 10 independent interactive form captures. The 319 captures had zero positive document-width overflow and zero controls flagged by the label heuristic. Reviewed representative contact sheets and the actual dashboard and console images for the documentation. The capture harness replaces disposable machine paths in the two documentation views.
+
 ## Inspection checklist
 
 | Surface | Evidence and actions |

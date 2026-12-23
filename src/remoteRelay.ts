@@ -13,20 +13,62 @@ export function createRegistration(host:unknown,port:unknown,old?:RelayRegistrat
 // Never return registration credentials to the renderer or clients.
 export const publicRelay=(x:RelayRegistration):RelayEndpoint=>({host:x.host,port:x.port,route:x.route});
 function line(socket:Socket,timeout=10000):Promise<string>{return new Promise((resolve,reject)=>{let b=Buffer.alloc(0);const timer=setTimeout(()=>fail(Error('Relay handshake timed out.')),timeout);timer.unref();const clean=()=>{clearTimeout(timer);socket.off('data',data);socket.off('error',fail);socket.off('close',closed);};const fail=(e:Error)=>{clean();reject(e);};const closed=()=>fail(Error('Relay disconnected.'));const data=(chunk:Buffer)=>{b=Buffer.concat([b,chunk]);const at=b.indexOf(10);if(at<0&&b.length>256||at>256){fail(Error('Invalid relay handshake.'));return;}if(at<0)return;socket.pause();clean();if(b.length>at+1)socket.unshift(b.subarray(at+1));resolve(b.subarray(0,at).toString('ascii'));};socket.on('data',data);socket.once('error',fail);socket.once('close',closed);socket.resume();});}
-async function dial(endpoint:RelayEndpoint,trust?:RelayTrust):Promise<TLSSocket>{if(!relayEndpoint(endpoint))throw Error('Invalid relay endpoint.');const socket=tlsConnect({host:endpoint.host,port:endpoint.port,servername:endpoint.host,minVersion:'TLSv1.2',rejectUnauthorized:true,...trust});socket.on('error',()=>{});try{await new Promise<void>((resolve,reject)=>{const timer=setTimeout(()=>socket.destroy(Error('Relay connection timed out.')),10000);timer.unref();socket.once('secureConnect',()=>{clearTimeout(timer);resolve();});socket.once('error',e=>{clearTimeout(timer);reject(e);});socket.once('close',()=>{clearTimeout(timer);reject(Error('Relay closed.'));});});return socket;}catch(e){socket.destroy();throw e;}}
-export async function connectRelay(endpoint:RelayEndpoint,trust?:RelayTrust){const socket=await dial(endpoint,trust);try{socket.write('CLIENT '+endpoint.route+'\n');const reply=await line(socket);if(reply!=='GO')throw Error(reply==='OFFLINE'?'Host is offline or busy.':'Relay connection rejected.');return socket;}catch(e){socket.destroy();throw e;}}
-// Each outbound slot forwards exactly one opaque inner TLS connection to the configured local DOAL listener.
+export function waitForTls(socket:TLSSocket,message:string,signal?:AbortSignal){
+ return new Promise<void>((resolve,reject)=>{
+  const timer=setTimeout(()=>fail(Error(message)),10000);
+  timer.unref();
+  const cleanup=()=>{
+   clearTimeout(timer);
+   socket.off('secureConnect',ready);
+   socket.off('close',closed);
+   socket.off('error',fail);
+   signal?.removeEventListener('abort',abort);
+  };
+  const ready=()=>{cleanup();resolve();};
+  const fail=(error:Error)=>{cleanup();socket.destroy();reject(error);};
+  const closed=()=>fail(Error('TLS connection closed.'));
+  const abort=()=>fail(Error('Connection cancelled.'));
+  socket.once('secureConnect',ready);
+  socket.once('close',closed);
+  socket.once('error',fail);
+  signal?.addEventListener('abort',abort,{once:true});
+  if(signal?.aborted)abort();
+ });
+}
+async function dial(endpoint:RelayEndpoint,trust?:RelayTrust,signal?:AbortSignal):Promise<TLSSocket>{
+ if(!relayEndpoint(endpoint))throw Error('Invalid relay endpoint.');
+ signal?.throwIfAborted();
+ const socket=tlsConnect({host:endpoint.host,port:endpoint.port,servername:endpoint.host,minVersion:'TLSv1.2',rejectUnauthorized:true,...trust});
+ socket.on('error',()=>{});
+ await waitForTls(socket,'Relay connection timed out.',signal);
+ return socket;
+}
+export async function connectRelay(endpoint:RelayEndpoint,trust?:RelayTrust,signal?:AbortSignal){
+ const socket=await dial(endpoint,trust,signal);
+ const abort=()=>socket.destroy();
+ signal?.addEventListener('abort',abort,{once:true});
+ try{
+  signal?.throwIfAborted();
+  socket.write('CLIENT '+endpoint.route+'\n');
+  const reply=await line(socket);
+  signal?.throwIfAborted();
+  if(reply!=='GO')throw Error(reply==='OFFLINE'?'Host is offline or busy.':'Relay connection rejected.');
+  return socket;
+ }catch(e){socket.destroy();throw e;}
+ finally{signal?.removeEventListener('abort',abort);}
+}
+// Each outbound slot forwards one opaque inner TLS connection. A connection can carry several requests.
 export class RelayPool{
- private slots=new Set<Socket>();private waiting=0;private ready=0;private active=0;private retry?:ReturnType<typeof setTimeout>;private generation=0;private running=false;private lastError='';
+ private slots=new Set<Socket>();private waiting=0;private ready=0;private active=0;private retry?:ReturnType<typeof setTimeout>;private generation=0;private running=false;private lastError='';private lifecycle?:AbortController;
  private registration:RelayRegistration;private target:{address:string;port:number};private trust?:RelayTrust;
  constructor(registration:RelayRegistration,target:{address:string;port:number},trust?:RelayTrust){if(!relayRegistration(registration))throw Error('Invalid relay registration.');this.registration=registration;this.target=target;this.trust=trust;}
  state(){return {ready:this.ready>0,waiting:this.ready,active:this.active,error:this.lastError};}
- start(){if(this.running)return;this.running=true;this.fill();}
- stop(){this.running=false;this.generation++;if(this.retry)clearTimeout(this.retry);this.retry=undefined;for(const socket of this.slots)socket.destroy();this.slots.clear();this.waiting=0;this.ready=0;this.active=0;}
+ start(){if(this.running)return;this.running=true;this.lifecycle=new AbortController();this.fill();}
+ stop(){this.running=false;this.generation++;this.lifecycle?.abort();this.lifecycle=undefined;if(this.retry)clearTimeout(this.retry);this.retry=undefined;for(const socket of this.slots)socket.destroy();this.slots.clear();this.waiting=0;this.ready=0;this.active=0;}
  private fill(){if(!this.running||this.retry)return;const gen=this.generation;while(this.waiting<6&&this.waiting+this.active<24){this.waiting++;void this.slot(gen);}}
  private later(){if(!this.running||this.retry)return;this.retry=setTimeout(()=>{this.retry=undefined;this.fill();},2000+Math.floor(Math.random()*1000));this.retry.unref();}
  private async slot(gen:number){let remote:TLSSocket|undefined,local:Socket|undefined,joined=false,failed=false,registered=false;try{
-  remote=await dial(this.registration,this.trust);if(gen!==this.generation)return;this.slots.add(remote);remote.write('HOST '+this.registration.secret+'\n');if(await line(remote)!=='READY')throw Error('Relay registration rejected.');if(gen!==this.generation)return;this.lastError='';this.ready++;registered=true;
+  remote=await dial(this.registration,this.trust,this.lifecycle?.signal);if(gen!==this.generation)return;this.slots.add(remote);remote.write('HOST '+this.registration.secret+'\n');if(await line(remote)!=='READY')throw Error('Relay registration rejected.');if(gen!==this.generation)return;this.lastError='';this.ready++;registered=true;
   if(await line(remote,100000)!=='GO')throw Error('Relay slot closed.');if(gen!==this.generation)return;this.waiting--;this.ready--;registered=false;this.active++;joined=true;this.fill();
   local=netConnect({host:this.target.address,port:this.target.port});this.slots.add(local);local.on('error',()=>remote?.destroy());remote.on('error',()=>local?.destroy());local.on('close',()=>remote?.destroy());remote.on('close',()=>local?.destroy());
   await new Promise<void>((resolve,reject)=>{local!.once('connect',resolve);local!.once('error',reject);local!.once('close',()=>reject(Error('Local host closed.')));});if(gen!==this.generation)return;

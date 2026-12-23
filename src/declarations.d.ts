@@ -146,7 +146,7 @@ interface Window {
     accountAction: (action: string, data?: unknown) => Promise<unknown>;
     monitor:(id?:string,history?:boolean)=>Promise<import('./monitor').Monitor>;
     monitorAction:(action:string)=>Promise<string>;
-    desktop:(action:'get'|'save'|'folder'|'logs'|'check'|'apply',settings?:import('./desktop').Preferences)=>Promise<import('./desktop').DesktopState>;
+    desktop:(action:'get'|'save'|'folder'|'logs'|'check'|'apply'|'report'|'access',settings?:import('./desktop').Preferences|string)=>Promise<import('./desktop').DesktopState>;
     operations:(id:string,change?:import('./operations').Change)=>Promise<import('./operations').View>;
     webhook:(id:string,change?:import('./webhook').WebhookChange)=>Promise<import('./webhook').WebhookState>;
     jobs:(id:string,change?:import('./scheduler').Change)=>Promise<import('./scheduler').Job[]>;

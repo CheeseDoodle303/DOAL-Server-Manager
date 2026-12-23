@@ -28,7 +28,7 @@ app.setPath('userData', profile);
 app.setAppPath(root);
 const server = replay
   ? JSON.parse(fs.readFileSync(path.join(profile, 'servers.json')))[0]
-  : { id: randomUUID(), name: 'Test world', path: path.join(profile, 'world') };
+  : { id: randomUUID(), name: process.argv.includes('--docs') ? 'Northwoods Survival' : 'Test world', path: path.join(profile, 'world') };
 if (!replay) {
   fs.mkdirSync(server.path);
   if(audit) audit.seed(server,profile);
@@ -79,7 +79,7 @@ const fail = (error) => {
   console.error(error);
   app.exit(1);
 };
-setTimeout(() => fail('Smoke test timeout'), audit ? 220000 : process.argv.includes('--live-player') ? 210000 : process.argv.includes('--fabric') ? 100000 : 45000).unref();
+setTimeout(() => fail('Smoke test timeout'), audit || process.argv.includes('--soak') ? 220000 : process.argv.includes('--live-player') ? 210000 : process.argv.includes('--fabric') ? 100000 : 45000).unref();
 app.once('browser-window-created', (_, win) => {
   win.webContents.once('did-finish-load', () =>
     test(win).then(() => {
@@ -96,10 +96,11 @@ async function test(win) {
   const js = (code) => win.webContents.executeJavaScript(code).catch(error => {
     throw new Error(`Renderer script failed: ${error.message}`);
   });
+  const pollMs = process.argv.includes('--soak')||process.argv.includes('--profile') ? 10 : 100;
   async function until(code, timeout = 9000) {
-    for (let i = 0; i < timeout / 100; i++) {
+    for (let i = 0; i < timeout / pollMs; i++) {
       if (await js(code)) return;
-      await delay(100);
+      await delay(pollMs);
     }
     throw Error(
       code + ' failed: ' + (await js('document.body.innerText.slice(-450)')),
@@ -129,6 +130,8 @@ async function test(win) {
   if (process.argv.includes('--accounts'))
     return require('./accounts.cjs')({ js, until, server, profile, replay, owner, win });
   await until("!!document.querySelector('.server-row-button')");
+  if(process.argv.includes('--docs'))return require('./docs-captures.cjs')({win,js,until,profile});
+  if(process.argv.includes('--soak'))return require('./navigation-soak.cjs')({win,js,until});
   if(audit) return audit.run({win,js,until,server,owner,profile});
   if (profiling) return require('./profile.cjs')({win, js, server, replay, started});
   if (process.argv.includes('--dashboard')) return require('./dashboard.cjs')({js, until});

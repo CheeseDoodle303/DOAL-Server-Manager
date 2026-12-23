@@ -262,8 +262,11 @@ contextBridge.exposeInMainWorld('doal', {
   },  onServerOutput: (callback: (data: ServerConsoleEvent) => void) => {
     const listener = (
       _event: Electron.IpcRendererEvent,
-      data: ServerConsoleEvent,
-    ) => callback(data);
+      data: ServerConsoleEvent | {lines:ServerConsoleEvent[]},
+    ) => {
+      if ('lines' in data) data.lines.forEach(callback);
+      else callback(data);
+    };
     ipcRenderer.on('servers:console-output', listener);
     return () => ipcRenderer.removeListener('servers:console-output', listener);
   },

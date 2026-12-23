@@ -37,10 +37,21 @@ export function useMonitor(servers: ManagedServer[], charts: boolean) {
       }
     };
     void load();
-    let timer: ReturnType<typeof setTimeout>;
+    let timer: ReturnType<typeof setTimeout> | undefined;
+    let polling=false, deferred=false;
     let first = true;
+    const states=new Map<string,string>();
+    const requestRefresh=()=>{
+      clearTimeout(timer);
+      if(!active||document.hidden)return;
+      if(polling){deferred=true;return;}
+      timer=setTimeout(poll,100);
+    };
     let nextHistory = 0;
     const poll = async () => {
+      if(!active||polling)return;
+      polling=true;
+      let period=5000;
       try {
         if (first || !document.hidden) {
           first = false;
@@ -51,7 +62,10 @@ export function useMonitor(servers: ManagedServer[], charts: boolean) {
             window.doal.monitor(undefined, withHistory),
           ]);
           if (!active) return;
+          for(const status of statuses)states.set(status.serverId,status.state);
+          if(statuses.every(s=>s.state==='stopped'))period=15000;
           setSystem(stats);
+          report('');
           if (withHistory) nextHistory = Date.now() + 60000;
           setHost(old => withHistory ? monitor : {...monitor, history: charts ? old?.history : undefined});
           report('');
@@ -80,11 +94,21 @@ export function useMonitor(servers: ManagedServer[], charts: boolean) {
       } catch (e) {
         if (active) report(String(e));
       } finally {
-        if (active) timer = setTimeout(poll, 5000);
+        polling=false;
+        if(active&&!document.hidden)timer=setTimeout(poll,deferred?100:period);
+        deferred=false;
       }
     };
+    const offRuntime=window.doal.onServerStatusChanged(status=>{
+      if(states.get(status.serverId)===status.state)return;
+      states.set(status.serverId,status.state);
+      requestRefresh();
+    });
+    document.addEventListener('visibilitychange',requestRefresh);
     void poll();
     return () => {
+      document.removeEventListener('visibilitychange',requestRefresh);
+      offRuntime();
       active = false;
       clearTimeout(timer);
       off();

@@ -10,7 +10,7 @@ const dev = process.argv.includes('--dev');
 const temp = path.join(os.tmpdir(), 'doal-startup-test');
 mkdirSync(temp, { recursive: true });
 const profile = mkdtempSync(path.join(temp, 'profile-'));
-const appExe = path.join(root, 'out', 'doal-win32-x64', 'doal.exe');
+const appExe = path.join(process.env.DOAL_ARTIFACT_ROOT || path.join(root, 'out'), 'doal-win32-x64', 'doal.exe');
 const forge = path.join(root, 'node_modules', '@electron-forge', 'cli', 'dist', 'electron-forge.js');
 const args = ['--user-data-dir=' + profile, '--remote-debugging-port=0', '--remote-debugging-address=127.0.0.1'];
 
