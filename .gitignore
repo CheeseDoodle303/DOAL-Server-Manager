@@ -146,3 +146,28 @@ vite.config.ts.timestamp-*
 out/
 
 doal-config-backup/
+
+# Local developer tooling and generated Companion artifacts
+companion-plugin/.gradle/
+companion-plugin/.gradle-bootstrap/
+companion-plugin/build/
+companion-native/*/.gradle/
+companion-native/*/.vscode/
+companion-native/*/build/
+companion-native/*/run/
+*.bak
+*.class
+*-backup
+*.backup-*
+/patch-backup*/
+/patch*-backup-*/
+/backup-account*/
+/player-redesign-backup*/
+/account-security/backup-*/
+/companion-fabric/mixin-fix-*/
+/companion-fabric/classes/
+/companion-fabric/*.jar
+*.pfx
+*.pem
+*.key
+*.enc

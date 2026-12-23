@@ -1,0 +1,21 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+[[mods]]
+modId="doal_companion"
+version="1.0.0"
+displayName="DOAL Companion"
+description="Local server management and optional player-controlled game-view sharing."
+displayTest="IGNORE_ALL_VERSION"
+[[dependencies.doal_companion]]
+modId="forge"
+mandatory=true
+versionRange="[47,48)"
+ordering="NONE"
+side="BOTH"
+[[dependencies.doal_companion]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.20.2)"
+ordering="NONE"
+side="BOTH"

@@ -1,0 +1,14 @@
+# DOAL Companion configuration
+# Get the connection URL and token from DOAL Server Management.
+# The server ID must match the server registered in DOAL.
+
+server-id: "CHANGE-ME"
+server-name: "Minecraft Server"
+
+connection:
+  base-url: "http://127.0.0.1:CHANGE-ME"
+  token: "CHANGE-ME"
+
+settings:
+  heartbeat-seconds: 5
+  poll-interval-ticks: 30

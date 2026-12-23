@@ -1,0 +1,4 @@
+const {test}=require('node:test');const assert=require('node:assert/strict');const a=require('./accounts.cjs');
+test('password hashing and verification',()=>{const h=a.hashPassword('long-test-password');assert.notEqual(h,a.hashPassword('long-test-password'));assert(a.verifyPassword('long-test-password',h));assert(!a.verifyPassword('wrong',h));assert(!a.verifyPassword('wrong','invalid'));});
+test('scoped permissions deny by default',()=>{const u=a.createAccount('Test','long-test-password','operator',['a']);assert(a.can(u,'console','a'));assert(!a.can(u,'console','b'));assert(!a.can(u,'configure','a'));assert(!a.can({...u,disabled:true},'read','a'));assert(!a.can(null,'read','a'));assert(!('passwordHash' in a.publicAccount(u)));});
+test('invalid roles rejected',()=>assert.throws(()=>a.createAccount('Test','long-test-password','constructor')));

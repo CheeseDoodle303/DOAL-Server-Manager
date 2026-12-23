@@ -1,0 +1,11 @@
+{
+    "required":  true,
+    "package":  "com.doal.fabric.mixin",
+    "compatibilityLevel":  "JAVA_21",
+    "mixins":  [
+                   "PlayerListMixin"
+               ],
+    "injectors":  {
+                      "defaultRequire":  1
+                  }
+}

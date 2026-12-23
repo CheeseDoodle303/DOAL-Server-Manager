@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "doal_companion",
+  "version": "0.4.0",
+  "name": "DOAL Companion",
+  "environment": "server",
+  "entrypoints": {
+    "server": ["com.doal.fabric.DOALFabric"]
+  },
+  "mixins": ["doal.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "26.4.1",
+    "java": ">=25"
+  }
+}

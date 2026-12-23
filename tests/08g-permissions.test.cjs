@@ -1,0 +1,3 @@
+const {test}=require('node:test');const assert=require('node:assert/strict');const {accountRecord,can}=require('../account-security/accounts.cjs');
+test('explicit DOAL read grants are scoped and do not grant writes',()=>{const a=accountRecord('Tester','custom',['a'],{a:['view','software-read','repository-read']});assert.equal(can(a,'software-read','a'),true);assert.equal(can(a,'repository-read','a'),true);assert.equal(can(a,'repository-read','b'),false);assert.equal(can(a,'software-install','a'),false);assert.equal(can(a,'console-write','a'),false);});
+test('existing viewer defaults do not gain new grants',()=>{const a=accountRecord('Tester','viewer',['a'],{});assert.equal(can(a,'repository-read','a'),false);});

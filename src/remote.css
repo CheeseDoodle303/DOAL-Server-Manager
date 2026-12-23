@@ -1,0 +1,26 @@
+dialog.remote-overlay {max-width:none;max-height:none;width:100%;height:100%;border:0}
+dialog.remote-overlay:not([open]) {display:none}
+dialog.remote-overlay::backdrop {background:transparent}
+.create-dialog {width:min(480px,90vw);max-height:90vh;background:var(--panel,#191a1d);color:var(--text,#eee);border:1px solid var(--border,#393a40);border-radius:12px;padding:24px}
+.create-dialog::backdrop {background:#000b}
+.create-dialog>div,.create-dialog label {display:grid;gap:10px}
+.create-dialog label:has([type=checkbox]) {display:flex;align-items:center}
+.create-dialog :is(input,select,button) {min-width:0;background:var(--bg,#111214);color:inherit;padding:9px;border:1px solid var(--border,#393a40);border-radius:6px}
+.create-dialog button:enabled {cursor:pointer}
+.create-dialog :disabled {opacity:.65}
+.remote-shell .remote-row > .remote-actions { flex-shrink:0;max-width:100% }
+.remote-shell .remote-row > .remote-actions button { white-space:nowrap }
+.remote-shell .remote-row > :first-child { min-width:0;overflow-wrap:anywhere }
+.remote-shell :is(h1,h2,h3,h4,p) { margin-block:0 8px }
+.remote-shell .remote-top {align-items:flex-start}
+.remote-shell .remote-section {gap:12px}
+.remote-shell .remote-json {overflow-wrap:anywhere;white-space:pre-wrap}
+.remote-shell .remote-nav button {min-height:34px}
+.account-welcome .remote-entry {margin-top:16px}
+.remote-entry.secondary-button {gap:.3em;white-space:nowrap}
+.top-navigation .remote-entry {margin-left:auto;margin-right:14px}
+.top-navigation .activity-center {margin-left:0}
+@media(max-width:1000px){
+  .top-navigation .remote-entry span {display:none}
+}
+.remote-overlay{position:fixed;inset:0;z-index:1200;background:rgba(0,0,0,.64);display:flex;justify-content:center;align-items:center;padding:18px}.remote-shell{width:min(1320px,100%);height:96%;background:var(--bg,#111214);color:var(--text,#e7e7e9);border:1px solid var(--border,#333);border-radius:10px;overflow:auto;padding:22px;box-shadow:0 20px 70px #0008}.remote-top,.remote-heading,.remote-row{display:flex;align-items:center;justify-content:space-between;gap:12px}.remote-top{padding-bottom:16px;border-bottom:1px solid var(--border,#333)}.remote-top h1,.remote-heading h2{margin:0 0 3px}.remote-top p,.remote-heading p{margin:0}.remote-section{display:flex;flex-direction:column;gap:12px;padding-top:12px}.remote-section p{line-height:1.5}.remote-card{border:1px solid var(--border,#333);background:var(--panel,#191a1d);border-radius:8px;padding:16px;min-width:0}.remote-card h2,.remote-card h3{margin:0 0 10px}.remote-nav,.remote-actions,.remote-items{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:10px 0}.remote-field{display:flex;flex-direction:column;gap:5px;margin:8px 0;min-width:0;font-size:13px}.remote-field input,.remote-field textarea,.remote-field select,.remote-actions input{background:var(--bg,#111214);color:var(--text,#eee);border:1px solid var(--border,#3b3c40);border-radius:6px;padding:9px;font:inherit;min-width:0}.remote-fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}.remote-row{padding:10px 0;border-bottom:1px solid var(--border,#333)}.remote-row:last-child{border-bottom:0}.remote-row>div{min-width:0;overflow-wrap:anywhere}.remote-subtle,.remote-fingerprint{color:var(--muted,#a1a1aa);font-size:12px;overflow-wrap:anywhere}.remote-fingerprint{font-family:monospace}.remote-workspace{display:grid;grid-template-columns:220px minmax(0,1fr);gap:12px;align-items:start}.remote-server-list{background:var(--panel,#191a1d);border:1px solid var(--border,#333);border-radius:8px;padding:12px}.remote-server{display:flex;flex-direction:column;align-items:flex-start;gap:5px;background:transparent;color:inherit;border:1px solid var(--border,#333);padding:10px;width:100%;border-radius:6px;text-align:left;margin-bottom:8px;overflow-wrap:anywhere}.remote-server.selected{background:#7772;border-color:var(--accent,#777)}.remote-server small{color:var(--muted,#aaa)}.remote-console,.remote-json{background:#0c0d0e;color:#dcdce0;padding:12px;max-height:360px;overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere;border-radius:6px;font-size:12px;line-height:1.5}.remote-console{height:320px}.remote-editor{font-family:monospace!important;resize:vertical}.remote-notice{border:1px solid var(--border,#333);padding:10px;border-radius:6px}.remote-transfer{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:12px;background:var(--bg,#111214);border:1px solid var(--border,#333);border-radius:6px}.remote-transfer progress{flex:1;min-width:120px}.remote-pov{max-width:100%;border-radius:6px;display:block;margin-top:8px}.remote-connect{max-width:650px;margin:0 auto;width:100%}.remote-main h3{margin-top:16px}.remote-items{max-height:230px;overflow:auto;align-content:start}.remote-actions .remote-field{margin:0}.remote-actions input{max-width:260px}.remote-shell button{cursor:pointer}.remote-shell button:disabled{cursor:default;opacity:.6}@media(max-width:850px){.remote-overlay{padding:8px}.remote-shell{padding:12px}.remote-workspace{grid-template-columns:1fr}.remote-server-list{display:flex;gap:8px;overflow:auto;align-items:center}.remote-server{min-width:140px;width:auto}.remote-heading{align-items:flex-start;flex-direction:column}}

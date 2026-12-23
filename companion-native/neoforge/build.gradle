@@ -1,0 +1,8 @@
+plugins { id 'java'; id 'net.neoforged.moddev' version '2.0.116' }
+group = 'com.doal'
+version = '1.0.0'
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+neoForge { version = '21.1.200'; mods { doal_companion { sourceSet(sourceSets.main) } } }
+sourceSets.main.java.srcDir '../shared'
+base.archivesName = 'doal-companion-neoforge-1.21.1'
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }

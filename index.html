@@ -3,10 +3,16 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self' ws://localhost:* ws://127.0.0.1:*; object-src 'none'; base-uri 'none'; frame-src 'none'" />
     <title>DOAL Server Management</title>
+    <style>
+      /* Applies before the renderer stylesheet loads, including bridge recovery. */
+      :root { color-scheme: dark; background: #151618; scrollbar-color: #555861 #151618; }
+      body { margin: 0; }
+    </style>
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root"><div role="status" style="min-height:100vh;box-sizing:border-box;padding:32px;background:#151618;color:#eee;font:15px system-ui"><h1 style="font-size:22px">Starting DOAL…</h1><p>If this message remains visible, the application could not load its interface. Restart DOAL and check the startup log.</p></div></div>
     <script type="module" src="/src/renderer.tsx"></script>
   </body>
 </html>

@@ -1,0 +1,11 @@
+name: DOALCompanion
+version: 1.1.0
+main: com.doal.companion.DOALCompanionPlugin
+api-version: '1.20'
+author: DOAL
+description: Secure local companion bridge for DOAL Server Management
+
+commands:
+  doalpov:
+    description: Toggle voluntary DOAL terrain preview sharing
+    usage: /doalpov

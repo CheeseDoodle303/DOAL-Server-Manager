@@ -1,0 +1,66 @@
+﻿.account-welcome {
+  min-height: 100vh;
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  padding: 24px;
+}
+.account-welcome .account-card { width: min(100%, 420px); }
+.doal-accounts {
+  width: 100%;
+  min-width: 0;
+  max-width: 920px;
+  margin: 0 auto;
+  display: grid;
+  gap: 16px;
+  overflow-wrap: anywhere;
+}
+.doal-accounts h1, .doal-accounts h2, .doal-accounts h3, .doal-accounts p { margin: 0; }
+.doal-accounts h1 { font-size: 28px; letter-spacing: -.025em; }
+.doal-accounts h2 { display: flex; align-items: center; gap: 8px; font-size: 17px; }
+.doal-accounts h3 { font-size: 15px; }
+.doal-accounts p, .doal-accounts small { color: var(--muted, #a0a1a8); }
+.doal-accounts [role=alert] { color: #fca5a5; }
+.account-card {
+  display: grid;
+  min-width: 0;
+  gap: 14px;
+  padding: 18px;
+  background: var(--panel, #191a1d);
+  border: 1px solid var(--border, #353538);
+  border-radius: 12px;
+}
+.account-heading, .account-row, .account-tabs, .account-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.account-heading, .account-row { justify-content: space-between; }
+.account-tabs [aria-pressed=true] { border-color: var(--accent); color: var(--accent); }
+.account-form { display: grid; gap: 12px; align-content: start; }
+.account-field { display: grid; gap: 6px; min-width: 0; }
+.account-field > span { font-size: 13px; font-weight: 600; }
+.account-field input, .account-field select {
+  width: 100%;
+  min-width: 0;
+  font: inherit;
+  color: inherit;
+  background: var(--bg, #111214);
+  border: 1px solid var(--border, #393a40);
+  border-radius: 7px;
+  padding: 9px 10px;
+}
+.doal-accounts :focus-visible, .account-menu :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.doal-accounts button { justify-self: start; }
+.account-profile { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 270px), 1fr)); gap: 14px; }
+.account-row { padding-top: 12px; border-top: 1px solid var(--border, #353538); }
+.account-row small { display: block; margin-top: 3px; }
+.account-server { padding: 8px 0; }
+.account-server summary { cursor: pointer; margin: 5px 0 0 20px; color: var(--muted); }
+.account-grants { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 190px), 1fr)); gap: 7px 14px; margin: 10px 0; }
+.doal-accounts fieldset { min-width: 0; border: 1px solid var(--border); border-radius: 7px; }
+.doal-accounts input[type=checkbox] { accent-color: var(--accent); }
+.account-danger { color: #fca5a5; }
+.account-menu { max-width: min(240px, calc(100vw - 20px)); }
+.account-menu-profile { overflow-wrap: anywhere; }

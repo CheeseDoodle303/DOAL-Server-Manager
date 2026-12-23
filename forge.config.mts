@@ -1,5 +1,6 @@
+import { existsSync } from 'node:fs';
 import type { ForgeConfig } from '@electron-forge/shared-types';
-import { MakerSquirrel } from '@electron-forge/maker-squirrel';
+import { MakerSquirrel, type MakerSquirrelConfig } from '@electron-forge/maker-squirrel';
 import { MakerZIP } from '@electron-forge/maker-zip';
 import { MakerDeb } from '@electron-forge/maker-deb';
 import { MakerRpm } from '@electron-forge/maker-rpm';
@@ -7,13 +8,37 @@ import { VitePlugin } from '@electron-forge/plugin-vite';
 import { FusesPlugin } from '@electron-forge/plugin-fuses';
 import { FuseV1Options, FuseVersion } from '@electron/fuses';
 
+const thumbprint = process.env.DOAL_SIGN_THUMBPRINT?.trim();
+if (thumbprint && !/^[a-f0-9]{40}$/i.test(thumbprint)) throw Error('Invalid Windows certificate thumbprint.');
+// Packager and Squirrel depend on different versions of windows-sign with distinct hash enum types.
+type AppSigner = Exclude<NonNullable<ForgeConfig['packagerConfig']>['windowsSign'],true|undefined>;
+type InstallerSigner = NonNullable<MakerSquirrelConfig['windowsSign']>;
+const windowsSign = thumbprint ? {
+  automaticallySelectCertificate: false,
+  signWithParams: ['/sha1', thumbprint],
+  timestampServer: 'http://timestamp.digicert.com',
+} : undefined;
+
 const config: ForgeConfig = {
   packagerConfig: {
     asar: true,
+    windowsSign: windowsSign && {...windowsSign, hashes: ['sha256'] as AppSigner['hashes']},
+    ...(process.platform === 'win32' ? { icon: 'assets/doal.ico' } : {}),
+    electronZipDir: process.env.DOAL_ELECTRON_ZIP_DIR,
+    extraResource: [
+      'assets/doal.ico',
+      'companion-plugin/build/libs/doal-companion-1.1.0.jar',
+      'companion-fabric/doal-companion-fabric-live.jar',
+      ...['companion-native/forge/build/libs/doal-companion-forge-1.20.1-1.0.0.jar',
+        'companion-native/neoforge/build/libs/doal-companion-neoforge-1.21.1-1.0.0.jar'].filter(file => existsSync(file)),
+    ],
   },
   rebuildConfig: {},
   makers: [
-    new MakerSquirrel({}),
+    new MakerSquirrel({
+      windowsSign: windowsSign && {...windowsSign, hashes: ['sha256'] as InstallerSigner['hashes']},
+      setupIcon: 'assets/doal.ico',
+    }),
     new MakerZIP({}, ['darwin']),
     new MakerRpm({}),
     new MakerDeb({}),

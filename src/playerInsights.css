@@ -1,0 +1,125 @@
+.player-insights,
+.player-record {
+  padding: 20px;
+  min-width: 0;
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+.player-record {
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--panel);
+}
+.player-record textarea {
+  display: block;
+  width: 100%;
+  min-height: 80px;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  color: var(--text);
+  padding: 10px;
+  margin: 10px 0;
+}
+.player-record .companion-row {
+  margin: 10px 0;
+}
+.player-metrics,
+.player-bars {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+}
+.player-metrics div {
+  padding: 14px;
+  background: var(--bg);
+  border-radius: 9px;
+  color: #abb0bb;
+}
+.player-metrics strong {
+  display: block;
+  font-size: 19px;
+  color: var(--text);
+  margin-bottom: 5px;
+}
+.player-bars {
+  grid-template-columns: repeat(7, 1fr);
+  align-items: end;
+  text-align: center;
+}
+.player-bars i {
+  display: block;
+  background: #85cdb5;
+  margin: 6px auto;
+  width: 60%;
+  border-radius: 5px 5px 0 0;
+}
+
+/* DOAL player workspace redesign */
+.content:has(.player-workspace){max-width:1320px;width:100%;}
+.player-workspace .player-profile-area{min-width:0;padding:20px;}
+.doal-profile-tabs{display:flex;flex-wrap:wrap;gap:4px;border-bottom:1px solid var(--border);margin:12px 0 18px;}
+.doal-profile-tabs button{background:transparent;border:0;border-bottom:3px solid transparent;padding:12px 15px;color:var(--text);cursor:pointer;}
+.doal-profile-tabs button[aria-selected=true]{background:rgba(167,139,250,.08);border-bottom-color:#a78bfa;}
+.player-profile-content.doal-profile-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;align-items:start;}
+.doal-record{grid-column:1/-1;padding:0;border:0;background:transparent;}
+.doal-record>p:not(.doal-offline):not(.doal-statistics){font-size:12px;color:var(--muted);}
+.doal-record>.doal-notes,.doal-record>.doal-history,.doal-record>.doal-statistics{display:none;}
+.doal-record[data-tab=Notes]>.doal-notes,.doal-record[data-tab=History]>.doal-notes,.doal-record[data-tab=History]>.doal-history,.doal-record[data-tab=Statistics]>.doal-statistics{display:block;}
+.doal-vitals{display:grid;grid-template-columns:repeat(auto-fit,minmax(100px,1fr));gap:8px;margin:12px 0;}
+.doal-inventory[data-tab=Overview] .doal-inventory-body,.doal-inventory:not([data-tab=Overview]) .doal-vitals{display:none;}
+.doal-profile-grid:not([data-tab=Overview])>.doal-utilities,.doal-profile-grid:not([data-tab=Overview])>.doal-teleport,.doal-profile-grid:not([data-tab=Effects])>.doal-effects,.doal-profile-grid:not([data-tab=Access])>.doal-access{display:none;}
+.doal-profile-grid[data-tab=Access]>.doal-access,.doal-profile-grid[data-tab=Effects]>.doal-effects{grid-column:1/-1;}
+.doal-profile-grid[data-tab=Access]>.doal-record{display:none;}
+.doal-inventory-body button{cursor:pointer;}
+.doal-offline{padding:16px;border:1px solid var(--border);border-radius:8px;color:var(--muted);}
+@media(max-width:1000px){.player-profile-content.doal-profile-grid{grid-template-columns:1fr;}}
+
+.doal-record[data-tab=Inventory] > p:first-child { display: none; }
+.doal-vitals { margin: 10px 0; }
+.doal-vitals > div { padding: 8px 10px; background: var(--background); border: 1px solid var(--border); border-radius: 7px; }
+.doal-vitals dt, .doal-inventory-status { color: var(--muted); font-size: 12px; }
+.doal-vitals dd { margin: 4px 0 0; font-weight: 600; }
+.doal-inventory-view { display: grid; gap: 10px; min-width: 0; }
+.doal-slot-groups { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 12px; }
+.doal-slot-groups h3, .doal-slot-details h3 { margin: 0 0 6px; font-size: 13px; }
+.doal-slot-grid { display: grid; grid-template-columns: repeat(9, minmax(0, 1fr)); gap: 3px; }
+.doal-slot-grid[data-equipment=true] { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+.doal-slot-grid button { position: relative; min-width: 0; height: 34px; padding: 3px; text-align: left; }
+.doal-slot-grid button[aria-pressed=true] { border-color: var(--accent); }
+.doal-slot-grid button span { display: block; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; font-size: 10px; }
+.doal-slot-grid button strong { position: absolute; right: 3px; bottom: 0; font-size: 10px; }
+.doal-slot-details { padding: 10px; border: 1px solid var(--border); border-radius: 8px; }
+.doal-slot-details meter { margin: 0 6px; vertical-align: middle; }
+
+.doal-activity-chart {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(0, 1fr);
+  gap: 3px;
+  align-items: end;
+  min-height: 100px;
+  margin: 6px 0 18px;
+}
+.doal-activity-chart div { position: relative; }
+.doal-activity-chart i { display: block; min-width: 1px; border-radius: 4px 4px 0 0; background: var(--accent, #85cdb5); }
+.doal-activity-chart small { position: absolute; top: 100%; left: 0; color: var(--muted); white-space: nowrap; }
+.doal-activity-data table { margin: 8px 0; width: 100%; text-align: left; }
+.doal-activity-data th, .doal-activity-data td { padding: 4px 8px; }
+
+.doal-slot-grid button img {
+  display: block;
+  max-width: 100%;
+  object-fit: contain;
+  margin: 0 auto;
+  image-rendering: pixelated;
+}
+.doal-slot-grid button strong {
+  min-width: 12px;
+  padding-inline: 2px;
+  text-align: center;
+  border-radius: 3px;
+  background: var(--background);
+}
+
+.doal-activity-chart div:last-child small { left: auto; right: 0; }
+.doal-item-id { color: var(--muted); }

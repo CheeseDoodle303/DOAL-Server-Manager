@@ -1,0 +1,16 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs/promises';
+import path from 'node:path';
+import os from 'node:os';
+import {coordinate} from '../src/forgeCoordinates.ts';
+import {loaderMinecraft,loaderUpgradeSource,publishLoaderUpgrade} from '../src/forgeUpgrade.ts';
+const old=coordinate('forge','1.20.1-47.1.0'),next=coordinate('forge','1.20.1-47.2.0');
+async function put(root,rel,data){const p=path.join(root,rel);await fs.mkdir(path.dirname(p),{recursive:true});await fs.writeFile(p,data)}
+async function fixture(t){const root=await fs.mkdtemp(path.join(os.tmpdir(),'loader-test-'));t.after(()=>fs.rm(root,{recursive:true,force:true}));await put(root,old.args,'old args');await put(root,old.fileName,'old jar');await put(root,'libraries/shared.jar','shared');return root}
+const install=(conflict=false)=>async stage=>{await put(stage,next.args,'new args');await put(stage,next.fileName,'new jar');await put(stage,'libraries/shared.jar',conflict?'different':'shared');return {ok:true}};
+test('loader Minecraft versions and same-version provider restrictions',()=>{assert.equal(loaderMinecraft('neoforge','21.1.42'),'1.21.1');assert.equal(loaderMinecraft('forge','1.20.1-47.1.0'),'1.20.1');assert.equal(loaderUpgradeSource('forge',old.fileName,'1.20.1-47.2.0').args,old.args);assert.throws(()=>loaderUpgradeSource('forge',old.fileName,'1.20.2-48.1.0'),/same Minecraft/);assert.throws(()=>loaderUpgradeSource('neoforge',old.fileName,'21.1.2'),/same loader/);assert.throws(()=>loaderMinecraft('neoforge','26.1.0'),/Cannot determine/)});
+test('loader publication retains old args and identical libraries',async t=>{const r=await fixture(t);let committed=false;await publishLoaderUpgrade(r,'forge','1.20.1-47.2.0',install(),async()=>{committed=true});assert(committed);assert.equal(await fs.readFile(path.join(r,old.args),'utf8'),'old args');assert.equal(await fs.readFile(path.join(r,next.args),'utf8'),'new args');assert.equal(await fs.readFile(path.join(r,'libraries/shared.jar'),'utf8'),'shared')});
+test('conflicts fail before publishing',async t=>{const r=await fixture(t);await assert.rejects(publishLoaderUpgrade(r,'forge','1.20.1-47.2.0',install(true),async()=>assert.fail()),/Conflicting/);await assert.rejects(fs.stat(path.join(r,next.args)));assert.equal(await fs.readFile(path.join(r,'libraries/shared.jar'),'utf8'),'shared')});
+test('commit failure removes added files and retains original',async t=>{const r=await fixture(t);await assert.rejects(publishLoaderUpgrade(r,'forge','1.20.1-47.2.0',install(),async()=>{throw Error('commit failed')}),/commit failed/);await assert.rejects(fs.stat(path.join(r,next.fileName)));assert.equal(await fs.readFile(path.join(r,old.args),'utf8'),'old args')});
+test('refuse linked destination libraries',async t=>{const r=await fixture(t);await fs.rm(path.join(r,'libraries'),{recursive:true});const other=await fs.mkdtemp(path.join(os.tmpdir(),'loader-other-'));t.after(()=>fs.rm(other,{recursive:true,force:true}));try{await fs.symlink(other,path.join(r,'libraries'),'junction')}catch(e){if(e.code==='EPERM'){t.skip('Symlink unavailable');return}throw e}await assert.rejects(publishLoaderUpgrade(r,'forge','1.20.1-47.2.0',install(),async()=>assert.fail()),/linked/);assert.deepEqual(await fs.readdir(other),[])});

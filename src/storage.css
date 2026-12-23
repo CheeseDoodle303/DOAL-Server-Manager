@@ -1,0 +1,7 @@
+.storage textarea{resize:vertical;min-height:340px;font:14px/1.6 Consolas,monospace;padding:14px;background:#111214;color:#ddd;border:1px solid var(--border);border-radius:8px}
+.storage-list{overflow:auto;max-height:480px}
+.storage-row{display:grid;grid-template-columns:minmax(120px,1fr) 84px minmax(120px,.6fr) auto;gap:8px;align-items:center;padding:6px;border-bottom:1px solid var(--border);font-size:13px}
+.storage-row button:first-child{text-align:left;background:transparent;border-color:transparent;overflow-wrap:anywhere}
+.storage-row span{color:#babac2}
+.storage-row [aria-pressed=true]{background:#39425c}
+.storage-meta{font-size:13px;color:#babac2;margin:7px 0;overflow-wrap:anywhere}

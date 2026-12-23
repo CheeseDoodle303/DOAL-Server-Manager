@@ -1,0 +1,316 @@
+﻿.app :focus-visible {
+  outline: 2px solid var(--highlight);
+  outline-offset: 3px;
+}
+.app .top-tab.active,
+.app .server-management-tab.active {
+  box-shadow: inset 0 -2px var(--highlight);
+}
+.app .server-row-icon {
+  color: var(--highlight);
+  background: color-mix(in srgb, var(--highlight) 10%, transparent);
+}
+.app .primary-button {
+  background: color-mix(in srgb, var(--highlight) 56%, white);
+  color: #111214;
+}
+.app .primary-button:enabled:hover {
+  background: color-mix(in srgb, var(--highlight) 36%, white);
+}
+.monitor-block {
+  padding: 12px 0;
+  min-width: 0;
+  border-bottom: 1px solid var(--border);
+}
+.monitor-block:last-child {
+  border: none;
+}
+.monitor-bar,
+.monitor-meta,
+.monitor-charts,
+.notice,
+.activity-center,
+.preferences label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.monitor-bar .server-row {
+  flex: 1;
+  border-color: transparent;
+  background: none;
+  padding: 6px;
+}
+.monitor-bar .server-row:hover {
+  background: var(--border);
+}
+.monitor-meta,
+.monitor-detail,
+.activity-pop small,
+.activity-list small,
+.monitor-chart small {
+  font-size: 12px;
+  color: #acb0bd;
+}
+.monitor-meta {
+  flex-wrap: wrap;
+  margin: 6px 0 0 8px;
+  gap: 6px 15px;
+}
+.monitor-meta .secondary-button {
+  font-size: 11px;
+  padding: 5px 10px;
+}
+.monitor-detail {
+  padding: 10px 12px;
+  background: var(--bg);
+  line-height: 1.6;
+  border-radius: 8px;
+  overflow-wrap: anywhere;
+  margin-top: 8px;
+}
+.monitor-detail p {
+  margin: 4px 0;
+}
+.monitor-chart {
+  flex: 1;
+  min-width: 0;
+  padding: 8px;
+  font-size: 12px;
+}
+.monitor-chart svg {
+  height:56px;
+  width: 100%;
+  display: block;
+  margin-top: 4px;
+  fill: var(--highlight);
+  background: var(--bg);
+  border-radius: 4px;
+}
+.monitor-block .server-controls {
+  flex-shrink: 0;
+}
+.activity-center {
+  position: relative;
+  margin-left: auto;
+  margin-right: 16px;
+  z-index: 15;
+}
+.activity-pop,
+.activity-toast {
+  position: absolute;
+  top: calc(100% + 12px);
+  right: 0;
+  width: min(440px, 65vw);
+  overflow-wrap: anywhere;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  box-shadow: 0 12px 45px #0005;
+  color: var(--text);
+}
+.activity-pop {
+  max-height: 70vh;
+  overflow: auto;
+  padding: 18px;
+}
+.activity-pop h2 {
+  margin: 0 0 14px;
+}
+.activity-toast {
+  max-width:min(360px,55vw);
+  padding: 12px;
+  text-align: left;
+  font-size: 13px;
+}
+.activity-list,
+.notice {
+  margin-top: 10px;
+}
+.notice,
+.activity-list button {
+  border-top: 1px solid var(--border);
+}
+.notice button,
+.activity-list button {
+  border: 0;
+  background: transparent;
+  text-align: left;
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--text);
+  padding: 9px 4px;
+  overflow-wrap: anywhere;
+}
+.activity-list button {
+  display: block;
+  width: 100%;
+}
+.notice button:first-child {
+  flex: 1;
+}
+.notice.unread {
+  border-left: 3px solid var(--highlight);
+  padding-left: 6px;
+}
+.notice button:hover,
+.activity-list button:hover {
+  background: var(--border);
+}
+.activity-list small,
+.notice small {
+  display: block;
+}
+.preferences {
+  margin-bottom: 16px;
+}
+.preferences label {
+  font-size: 13px;
+  gap: 6px;
+  margin: 4px 12px 4px 0;
+}
+.preferences input[type='checkbox'] {
+  accent-color: var(--highlight);
+}
+.preferences input[type='color'] {
+  width: 50px;
+  height: 34px;
+  padding: 2px;
+}
+:root[data-compact='true']
+  .server-management-layout:not(.player-workspace-layout) {
+  grid-template-columns: 56px minmax(0, 1fr);
+}
+:root[data-compact='true'] .server-management-tabs {
+  display: flex;
+  flex-direction: column;
+}
+:root[data-compact='true'] .server-management-tab {
+  padding: 10px 6px;
+  justify-content: center;
+}
+:root[data-compact='true'] .server-management-tab span {
+  display: none;
+}
+:root[data-scheme='light'] {
+  color-scheme: light;
+  --bg: #eef1f5;
+  --sidebar: #fff;
+  --text: #1a273b;
+  --panel: #fff;
+  --border: #d5dce6;
+  --muted: #4b5a70;
+  color: var(--text);
+  background: var(--bg);
+}
+:root[data-scheme='light']
+  .app
+  :is(
+    .top-navigation,
+    .panel,
+    .account-menu,
+    .stat-card,
+    .server-row,
+    .resource-row,
+    .server-management-tabs,
+    .runtime-settings,
+    .detection-card,
+    .detection-section,
+    .server-workspace-status,
+    .player-workspace,
+    .player-list,
+    .player-details,
+    .properties-editor-footer
+  ) {
+  background: var(--panel);
+  border-color: var(--border);
+  color: var(--text);
+}
+:root[data-scheme='light']
+  .app
+  :is(
+    .secondary-button,
+    .top-tab,
+    .server-management-tab,
+    .account-button,
+    .server-row-info strong,
+    .stat-value,
+    .page-heading h1,
+    .stat-top,
+    .panel-heading h2,
+    .server-title-row h1,
+    .resource-row strong,
+    .settings-panel h2
+  ) {
+  color: var(--text);
+}
+:root[data-scheme='light']
+  .app
+  :is(
+    .server-row-info span,
+    .monitor-meta,
+    .monitor-detail,
+    .monitor-chart small,
+    .activity-pop small,
+    .activity-list small,
+    .stat-detail,
+    .page-heading p,
+    .panel-heading p,
+    .resource-row span,
+    .simple-empty,
+    .companion p,
+    .eyebrow,
+    .server-title-row p
+  ) {
+  color: var(--muted);
+}
+:root[data-scheme='light']
+  .app
+  :is(
+    .secondary-button,
+    .top-tab.active,
+    .server-management-tab.active,
+    input,
+    select,
+    textarea,
+    .server-status,
+    .server-row-icon
+  ) {
+  background: #edf2f8;
+  color: #243348;
+  border-color: #ccd5e2;
+}
+:root[data-scheme='light']
+  .app
+  :is(
+    .server-row-button,
+    .top-tab,
+    .server-management-tab,
+    .secondary-button
+  ):hover {
+  background: #dce8f5;
+}
+:root[data-scheme='light'] .app :is(.console-panel, .diagnostic-text) {
+  color: #eef1f5;
+}
+@media (max-width: 940px) {
+  .app .top-navigation {
+    padding: 0 12px;
+  }
+  .activity-center {
+    gap: 5px;
+    margin-right: 5px;
+  }
+  .monitor-bar {
+    flex-wrap: wrap;
+  }
+  .monitor-bar .server-row {
+    min-width: 200px;
+  }
+  .app .content {
+    padding: 24px 18px;
+  }
+  .app .nav-tabs {
+    gap: 4px;
+  }
+}

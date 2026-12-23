@@ -1,0 +1,5 @@
+import {test} from 'node:test';import assert from 'node:assert/strict';
+import {sanitizeStatistics,customStat,rankedStats,travelStats} from '../src/advancedStats.ts';
+test('statistics reject invalid groups, hostile keys and invalid counters',()=>{const data=JSON.parse('{"minecraft:custom":{"minecraft:jump":0,"minecraft:deaths":-1,"bad":2.5,"__proto__":4},"__proto__":{"x":1},"invalid":[] }');const s=sanitizeStatistics(data);assert.deepEqual(Object.keys(s),['minecraft:custom']);assert.equal(customStat(s,'jump'),0);assert.equal(customStat(s,'deaths'),undefined);assert.equal(Object.hasOwn(s['minecraft:custom'],'__proto__'),false)});
+test('top activity is ranked and preserves missing categories',()=>{const r=rankedStats({mined:{a:0,b:12,c:5,d:12}},'mined',2);assert.deepEqual(r,{total:29,distinct:3,top:[['b',12],['d',12]]});assert.equal(rankedStats({},'mined'),undefined)});
+test('travel reports known movement counters only including zero',()=>{assert.deepEqual(travelStats({custom:{walk_one_cm:0,boat_one_cm:400}}),[{mode:'boat',cm:400},{mode:'walk',cm:0}])});
