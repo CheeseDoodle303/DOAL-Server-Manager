@@ -1,0 +1,171 @@
+name: Verifiable Windows release build
+on:
+  workflow_dispatch:
+    inputs:
+      sign:
+        description: Request SignPath signing after enrollment and manual approval
+        type: boolean
+        default: false
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: windows-release-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: windows-2022
+    timeout-minutes: 60
+    environment: ${{ inputs.sign && 'signpath-release' || 'unsigned-build' }}
+    defaults:
+      run:
+        shell: pwsh
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '26'
+          cache: npm
+      - uses: actions/setup-java@cf277c60eb25467037889841efdb72551f06f6c3
+        with:
+          distribution: temurin
+          java-version: |
+            17
+            21
+            25
+      - name: Install locked dependencies and verify source
+        run: |
+          npm ci
+          if ($LASTEXITCODE) { throw 'npm ci failed' }
+          npm run typecheck
+          if ($LASTEXITCODE) { throw 'TypeScript failed' }
+          npm test
+          if ($LASTEXITCODE) { throw 'Regression tests failed' }
+      - uses: gradle/actions/setup-gradle@ed408507eac070d1f99cc633dbcf757c94c7933a
+        with:
+          gradle-version: '8.7'
+      - name: Build Paper and Forge Companions
+        run: |
+          $env:JAVA_HOME=$env:JAVA_HOME_17_X64
+          gradle -p companion-plugin --no-daemon clean build
+          if ($LASTEXITCODE) { throw 'Paper Companion failed' }
+          gradle -p companion-native/forge --no-daemon clean build
+          if ($LASTEXITCODE) { throw 'Forge Companion failed' }
+      - uses: gradle/actions/setup-gradle@ed408507eac070d1f99cc633dbcf757c94c7933a
+        with:
+          gradle-version: '8.10.2'
+      - name: Build NeoForge and Fabric Companions
+        run: |
+          $env:JAVA_HOME=$env:JAVA_HOME_21_X64
+          gradle -p companion-native/neoforge --no-daemon clean build
+          if ($LASTEXITCODE) { throw 'NeoForge Companion failed' }
+          $env:JAVA_HOME=$env:JAVA_HOME_25_X64
+          node scripts/build-ci-companions.mjs
+          if ($LASTEXITCODE) { throw 'Fabric Companion failed' }
+      - name: Require all Companion outputs
+        run: |
+          @(
+            'companion-plugin/build/libs/doal-companion-1.1.0.jar',
+            'companion-fabric/doal-companion-fabric-live.jar',
+            'companion-native/forge/build/libs/doal-companion-forge-1.20.1-1.0.0.jar',
+            'companion-native/neoforge/build/libs/doal-companion-neoforge-1.21.1-1.0.0.jar'
+          ) | ForEach-Object { if (!(Test-Path -LiteralPath $_)) { throw "Missing $_" } }
+      - name: Package from this checkout
+        id: package
+        run: |
+          node scripts/package-windows.mjs
+          if ($LASTEXITCODE) { throw 'Packaging failed' }
+          $version=(Get-Content package.json -Raw | ConvertFrom-Json).version
+          "version=$version" >> $env:GITHUB_OUTPUT
+          git rev-parse HEAD | Set-Content out/SOURCE.txt
+      - name: Check signing configuration
+        if: inputs.sign
+        env:
+          ORG: ${{ vars.SIGNPATH_ORGANIZATION_ID }}
+          PROJECT: ${{ vars.SIGNPATH_PROJECT_SLUG }}
+          POLICY: ${{ vars.SIGNPATH_POLICY_SLUG }}
+          CERT: ${{ vars.SIGNPATH_CERT_SHA256 }}
+          TOKEN: ${{ secrets.SIGNPATH_API_TOKEN }}
+        run: |
+          if ($env:GITHUB_REF -ne 'refs/heads/main' -and $env:GITHUB_REF -notmatch '^refs/tags/v[0-9]+\.[0-9]+\.[0-9]+$') { throw 'Signing requires main or a version tag' }
+          if (!$env:ORG -or !$env:PROJECT -or !$env:POLICY -or !$env:TOKEN -or $env:CERT -notmatch '^[a-fA-F0-9]{64}$') { throw 'SignPath enrollment and configuration are incomplete' }
+      - name: Upload application for origin verification
+        if: inputs.sign
+        id: app
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: unsigned-doal-application
+          path: out/doal-win32-x64/doal.exe
+          if-no-files-found: error
+      - name: Request application signature
+        if: inputs.sign
+        uses: signpath/github-action-submit-signing-request@f6fab66967157cd0cb21458b70a4dcf0d0c273eb
+        with:
+          api-token: ${{ secrets.SIGNPATH_API_TOKEN }}
+          organization-id: ${{ vars.SIGNPATH_ORGANIZATION_ID }}
+          project-slug: ${{ vars.SIGNPATH_PROJECT_SLUG }}
+          signing-policy-slug: ${{ vars.SIGNPATH_POLICY_SLUG }}
+          artifact-configuration-slug: application
+          github-artifact-id: ${{ steps.app.outputs.artifact-id }}
+          output-artifact-directory: out/signed-application
+          wait-for-completion-timeout-in-seconds: 1800
+          parameters: |
+            version: "${{ steps.package.outputs.version }}"
+      - name: Verify and install returned application signature
+        if: inputs.sign
+        env:
+          DOAL_SIGNPATH_CERT_SHA256: ${{ vars.SIGNPATH_CERT_SHA256 }}
+        run: |
+          ./scripts/verify-signpath.ps1 -Files out/signed-application/doal.exe
+          Copy-Item -LiteralPath out/signed-application/doal.exe -Destination out/doal-win32-x64/doal.exe
+      - name: Create installer using the existing packaged application
+        run: |
+          node scripts/make-windows.mjs out --from-package
+          if ($LASTEXITCODE) { throw 'Installer build failed' }
+      - name: Upload installer for origin verification
+        if: inputs.sign
+        id: installer
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: unsigned-doal-installer
+          path: out/make/squirrel.windows/x64/*Setup.exe
+          if-no-files-found: error
+      - name: Request installer signature
+        if: inputs.sign
+        uses: signpath/github-action-submit-signing-request@f6fab66967157cd0cb21458b70a4dcf0d0c273eb
+        with:
+          api-token: ${{ secrets.SIGNPATH_API_TOKEN }}
+          organization-id: ${{ vars.SIGNPATH_ORGANIZATION_ID }}
+          project-slug: ${{ vars.SIGNPATH_PROJECT_SLUG }}
+          signing-policy-slug: ${{ vars.SIGNPATH_POLICY_SLUG }}
+          artifact-configuration-slug: installer
+          github-artifact-id: ${{ steps.installer.outputs.artifact-id }}
+          output-artifact-directory: out/signed-installer
+          wait-for-completion-timeout-in-seconds: 1800
+          parameters: |
+            version: "${{ steps.package.outputs.version }}"
+      - name: Verify and install returned installer signature
+        if: inputs.sign
+        env:
+          DOAL_SIGNPATH_CERT_SHA256: ${{ vars.SIGNPATH_CERT_SHA256 }}
+          VERSION: ${{ steps.package.outputs.version }}
+        run: |
+          $name="doal-$env:VERSION Setup.exe"
+          ./scripts/verify-signpath.ps1 -Files "out/signed-installer/$name",'out/doal-win32-x64/doal.exe'
+          Copy-Item -LiteralPath "out/signed-installer/$name" -Destination "out/make/squirrel.windows/x64/$name"
+      - name: Test packaged application and collect final checksums
+        run: |
+          node tests/startup.cjs
+          if ($LASTEXITCODE) { throw 'Packaged startup failed' }
+          node scripts/collect-windows-release.cjs
+          if ($LASTEXITCODE) { throw 'Release collection failed' }
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: windows-${{ inputs.sign && 'signature-verified' || 'unsigned' }}-${{ steps.package.outputs.version }}
+          path: |
+            out/doal-${{ steps.package.outputs.version }}-*/*
+            out/SOURCE.txt
+          if-no-files-found: error

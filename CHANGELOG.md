@@ -32,4 +32,4 @@
 
 The baseline Release 13 Windows checkpoint passed all 118 named Release 12 Node tests and seven additional cases. Live Paper and Purpur inventory, Ender Chest and opt-in terrain preview checks passed. Fabric telemetry and compatible native installation fixtures passed. See the development ledger for current test results and packaging status.
 
-The candidate remains subject to the release notes' signing and installation limits. Native gameplay capture, public relay deployment, external Discord delivery and an actual hosted upgrade remain open. [Development ledger](DEVELOPMENT-LEDGER.md) · [UI audit](UI-AUDIT.md)
+The candidate remains subject to the release notes' signing and installation limits. Native gameplay capture, public relay deployment, external Discord delivery and an actual hosted upgrade remain open. [Development ledger](docs/project/DEVELOPMENT-LEDGER.md) · [UI audit](docs/project/UI-AUDIT.md)

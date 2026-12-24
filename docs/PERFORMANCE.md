@@ -1,6 +1,6 @@
 # Performance and reproducibility
 
-[README](../README.md) · [Development ledger](../DEVELOPMENT-LEDGER.md)
+[README](../README.md) · [Development ledger](project/DEVELOPMENT-LEDGER.md)
 
 The December 23 Windows checkpoint measured Electron 45.8.2 against the same local fixture setup. The table uses a single reported sample per scenario. App startup runs from main entry to finding the dashboard row, excluding process creation. Idle figures use seven one-second `app.getAppMetrics` samples. The working-set sum can include shared pages in several processes.
 

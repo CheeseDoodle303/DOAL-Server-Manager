@@ -5,7 +5,7 @@
 | 1.20.1 | Forge 47.4.10 | 17 | 8.7 |
 | 1.21.1 | NeoForge 21.1.200 | 21 | 8.10.2 |
 
-Select the appropriate installed JDK and Gradle version for each target. Run `gradle -p companion-native/forge build` or `gradle -p companion-native/neoforge build` from the project root. The optional build.ps1 wrapper accepts -Loader, -Jdk and -Gradle. Use a trusted toolchain with access to the loader repositories. Only install successful outputs from the corresponding build/libs directory. See the [ledger](../DEVELOPMENT-LEDGER.md) for actual verification depth.
+Select the appropriate installed JDK and Gradle version for each target. Run `gradle -p companion-native/forge build` or `gradle -p companion-native/neoforge build` from the project root. The optional build.ps1 wrapper accepts -Loader, -Jdk and -Gradle. Use a trusted toolchain with access to the loader repositories. Only install successful outputs from the corresponding build/libs directory. See the [ledger](../docs/project/DEVELOPMENT-LEDGER.md) for actual verification depth.
 
 Stop the managed server, select the matching installer JAR in Software and install Companion. Keep the loopback configuration and server token private. Players who want to share their game view install only the matching mod JAR in their own modded client. Normal management works without sharing.
 

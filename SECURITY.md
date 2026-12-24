@@ -2,7 +2,7 @@
 
 ## Supported release line
 
-Use the latest version approved for your installation. Release 13 is DOAL 1.0.2. Check its GitHub release notes for signing, installer and update verification status. [GitHub Releases](https://github.com/CheeseDoodle303/DOAL-Server-Manager/releases)
+Use the latest version approved for your installation. Published Windows releases through DOAL 1.0.4 are unsigned, and Windows Smart App Control has blocked the 1.0.4 installer. Do not disable Windows security to run it. Check release notes for signing, installation and update verification status. [GitHub Releases](https://github.com/CheeseDoodle303/DOAL-Server-Manager/releases) · [Code signing policy](docs/distribution/CODE-SIGNING.md)
 
 ## Report a vulnerability
 
@@ -18,4 +18,4 @@ Use **Security > Report a vulnerability** in the GitHub repository if private re
 
 ## Verification scope
 
-The project checks local authorization and session revocation, paired TLS, relay and transfer behavior, archive and file safeguards, Companion authentication and Windows launch recovery. The private relay and hosted updater also depend on the operator's deployment and trust configuration. See the verification record for live and fixture boundaries. [Development ledger](DEVELOPMENT-LEDGER.md)
+The project checks local authorization and session revocation, paired TLS, relay and transfer behavior, archive and file safeguards, Companion authentication and Windows launch recovery. The private relay and hosted updater also depend on the operator's deployment and trust configuration. See the verification record for live and fixture boundaries. [Development ledger](docs/project/DEVELOPMENT-LEDGER.md)

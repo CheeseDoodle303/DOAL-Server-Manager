@@ -10,6 +10,7 @@ DOAL and its Companion source are distributed under the [MIT license](../LICENSE
 | electron-squirrel-startup | Windows install and update integration | Apache-2.0 |
 | debug and ms | Dependencies of electron-squirrel-startup | MIT |
 | Gson 2.11.0 | Bundled in the Paper/Purpur Companion | Apache-2.0, Copyright Google Inc. |
+| Electron Windows Installer and Squirrel.Windows | Windows installer and update helpers | MIT |
 | SpritePilot RPG Items and Modrinth Item Sprites | Inventory artwork | CC0-1.0 |
 
 The runtime license texts are in THIRD-PARTY-LICENSES.txt in the application resources. [Inventory artwork attribution](../src/assets/inventory/item-sprites/ATTRIBUTION.md) records the upstream sources. Minecraft server software, Java, loaders and Gradle are acquired separately. DOAL distributes its own Companion JARs.

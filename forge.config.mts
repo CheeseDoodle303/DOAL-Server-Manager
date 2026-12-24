@@ -61,6 +61,7 @@ const config: ForgeConfig = {
       loadingGif,
       setupIcon,
       title: 'DOAL Server Management',
+      description: 'DOAL Server Management',
     }),
     new MakerZIP({}, ['darwin']),
     new MakerRpm({}),

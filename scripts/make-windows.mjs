@@ -9,6 +9,7 @@ const results = await api.make({
   platform: 'win32',
   arch: 'x64',
   interactive: false,
+  fromPackage: process.argv.includes('--from-package'),
 });
 for (const result of results) {
   for (const artifact of result.artifacts) console.log(artifact);

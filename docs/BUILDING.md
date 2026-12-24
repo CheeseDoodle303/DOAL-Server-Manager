@@ -43,6 +43,8 @@ The Windows maker decodes the configured Squirrel GIF and ICO before building an
 
 ## Signing and updates
 
+The prepared [GitHub Actions workflow](../.github/workflows/windows-release.yml) builds all Companions and Windows packages from source on GitHub-hosted runners. It defaults to unsigned output. See the [SignPath integration guide](distribution/SIGNPATH.md) for enrollment, signing scopes, approval requirements and validation limits. Signing support is prepared, and no successful SignPath signature has been obtained.
+
 The production verifier expects `DOAL_SIGN_THUMBPRINT` for the certificate available to the current Windows signing identity and all four Companion builds. Select one update source at build time.
 
 | Source | Configuration and artifacts |

@@ -14,6 +14,7 @@ DOAL is a Windows desktop application for running Minecraft Java Edition servers
 - [Documentation](#documentation)
 - [Build and verify](#build-and-verify)
 - [License and acknowledgments](#license-and-acknowledgments)
+- [Distribution policies](#distribution-policies)
 
 ## Features
 
@@ -69,8 +70,8 @@ Enable host mode as the owner, give each friend an account and only the server g
 | [Performance](docs/PERFORMANCE.md) | Measurements, methodology and limitations |
 | [Third-party notices](docs/THIRD-PARTY-NOTICES.md) | Redistribution and attribution |
 | [Changelog](CHANGELOG.md) | Release changes and verification limits |
-| [UI audit](UI-AUDIT.md) | Rendered surfaces, interactions and Windows scale tests |
-| [Development ledger](DEVELOPMENT-LEDGER.md) | Detailed test evidence and checkpoints |
+| [UI audit](docs/project/UI-AUDIT.md) | Rendered surfaces, interactions and Windows scale tests |
+| [Development ledger](docs/project/DEVELOPMENT-LEDGER.md) | Detailed test evidence and checkpoints |
 
 ## Build and verify
 
@@ -78,4 +79,10 @@ From the repository root on Windows, run `npm.cmd ci`, build the Companion artif
 
 ## License and acknowledgments
 
-DOAL source is available under the [MIT license](LICENSE). The application uses Electron, React, Vite, Electron Forge and Lucide, and integrates with the projects in the [compatibility matrix](docs/COMPANION-COMPATIBILITY.md). See the [inventory icon attribution](src/assets/inventory/item-sprites/ATTRIBUTION.md) and [license notice](src/assets/inventory/LICENSE.txt). Minecraft and its assets belong to their respective owners. DOAL is an independent project.
+DOAL-owned source uses the [MIT license](LICENSE). Third-party components retain their own licenses. See the [license review](docs/distribution/LICENSE-REVIEW.md), [inventory icon attribution](src/assets/inventory/item-sprites/ATTRIBUTION.md) and [third-party notices](docs/THIRD-PARTY-NOTICES.md). Minecraft and its assets belong to their respective owners. DOAL is an independent project.
+
+## Distribution policies
+
+Windows releases are currently unsigned. SignPath Foundation enrollment is being prepared and acceptance has not been granted. See the [Code signing policy](docs/distribution/CODE-SIGNING.md), [Privacy policy](docs/distribution/PRIVACY.md) and [distribution preparation](docs/distribution/SIGNPATH.md).
+
+The [documentation index](docs/README.md) groups user guides, build instructions and project records. Detailed development history, the UI audit and roadmap are under [docs/project](docs/project/).

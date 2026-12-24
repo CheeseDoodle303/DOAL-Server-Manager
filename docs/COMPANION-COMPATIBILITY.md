@@ -13,7 +13,7 @@ Choose the Companion build for the server's exact software and Minecraft version
 | Forge | Minecraft 1.20.1, Forge 47.4.10 | 17 | Compiled JAR and Electron installation fixture, simulated native heartbeat and frame handling |
 | NeoForge | Minecraft 1.21.1, NeoForge 21.1.200 | 21 | Compiled JAR and Electron installation fixture, simulated native heartbeat and frame handling |
 
-The Paper and Purpur builds use the same Companion JAR. Additional Minecraft versions and native clients require further live compatibility checks. [Test evidence](../DEVELOPMENT-LEDGER.md)
+The Paper and Purpur builds use the same Companion JAR. Additional Minecraft versions and native clients require further live compatibility checks. [Test evidence](project/DEVELOPMENT-LEDGER.md)
 
 ## Install and verify
 
