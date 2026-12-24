@@ -23,3 +23,9 @@ Run signing mode only after configuration and eligibility are approved. Missing 
 Update the release version before publishing a replacement for 1.0.4. Generate checksums from the final signed artifacts and link the [Code signing policy](CODE-SIGNING.md) in every release description. Do not overwrite existing release files or describe unsigned mode as signed. The updater's Ed25519 metadata signature is separate from Windows Authenticode.
 
 Documentation was prepared from [SignPath's GitHub integration](https://docs.signpath.io/trusted-build-systems/github) and [artifact configuration examples](https://docs.signpath.io/artifact-configuration/examples). Enrollment and an end-to-end successful signing run are still outstanding.
+
+## Verified unsigned build
+
+[GitHub Actions run 51533655579](https://github.com/CheeseDoodle303/DOAL-Server-Manager/actions/runs/51533655579) passed on source commit 4b6f754. It installed locked npm dependencies, passed TypeScript and all 137 regression tests, compiled all four Companions, packaged Electron, built and validated the Windows installer, passed isolated packaged startup/account setup/restart tests, collected checksums and uploaded unsigned artifacts. The earlier run exposed a PowerShell module availability issue in asset hashing, which was corrected using the existing .NET SHA-256 API. The successful rerun also completed Gradle cache cleanup.
+
+Signing steps were intentionally skipped. This result demonstrates the unsigned source-build path. It does not demonstrate a SignPath signature, Foundation approval, or Windows 11 Smart App Control installation compatibility. No new GitHub release was published.

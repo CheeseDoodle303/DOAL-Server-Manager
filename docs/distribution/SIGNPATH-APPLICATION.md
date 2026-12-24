@@ -14,7 +14,7 @@ Status is prepared, not submitted. No subscription, certificate or eligibility a
 | Releases | Windows installers and portable ZIPs through 1.0.4. Currently unsigned. |
 | Current visibility | Private. Public launch is pending audit decisions and licensing confirmation. |
 | Reputation | At review time, GitHub reported zero stars and zero forks. No download, adoption or popularity claim is made. |
-| Automation | Prepared GitHub-hosted Windows source-build workflow and explicit application/installer signing requests. Local package-then-installer and Fabric source-build checks passed. Hosted build and signing validation are separate steps. |
+| Automation | GitHub-hosted unsigned source build passed, including all four Companions, Windows installer creation, packaged startup, checksums and artifact upload. Application/installer signing requests are prepared but have not been run. |
 | Policy | docs/distribution/CODE-SIGNING.md and docs/distribution/PRIVACY.md, linked from README. |
 
 ## Cover statement
