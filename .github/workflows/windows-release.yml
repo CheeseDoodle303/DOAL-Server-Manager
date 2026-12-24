@@ -164,6 +164,7 @@ jobs:
           path: |
             companion-plugin/build/reports/dependency-verification
             companion-native/forge/build/reports/dependency-verification
+            companion-native/forge/build/reports/generated-input-verification
             companion-native/neoforge/build/reports/dependency-verification
           if-no-files-found: warn
       - name: Upload installer for origin verification

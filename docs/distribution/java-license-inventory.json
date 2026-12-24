@@ -8,7 +8,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -20,7 +20,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -32,7 +32,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -44,7 +44,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -56,7 +56,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -68,7 +68,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -80,7 +80,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -92,7 +92,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -104,7 +104,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -116,7 +116,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -128,7 +128,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -139,8 +139,8 @@
         "url": "https://github.com/GradleUp/shadow/blob/main/LICENSE"
       }
     ],
-    "status": "Current upstream declaration reviewed; exact-version terms must be retained",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "status": "Current upstream declaration reviewed and exact-version terms must be retained",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives",
     "upstreamLicenseEvidence": {
       "gitBlob": "62589edd12a37dd28b6b6fed1e2d728ac9f05c8d",
@@ -155,8 +155,8 @@
         "url": "https://github.com/GradleUp/shadow/blob/main/LICENSE"
       }
     ],
-    "status": "Current upstream declaration reviewed; exact-version terms must be retained",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "status": "Current upstream declaration reviewed and exact-version terms must be retained",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives",
     "upstreamLicenseEvidence": {
       "gitBlob": "62589edd12a37dd28b6b6fed1e2d728ac9f05c8d",
@@ -172,7 +172,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -184,7 +184,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -196,7 +196,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -208,7 +208,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -220,7 +220,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -232,7 +232,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -244,7 +244,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -256,7 +256,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "Included in Paper Companion"
   },
   {
@@ -268,7 +268,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -280,7 +280,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -292,7 +292,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -304,7 +304,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -316,7 +316,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -328,7 +328,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "Included in Paper Companion"
   },
   {
@@ -340,7 +340,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -352,7 +352,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -364,7 +364,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -376,7 +376,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -388,7 +388,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -400,7 +400,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -412,7 +412,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -424,7 +424,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -436,7 +436,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -448,7 +448,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -460,7 +460,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -472,7 +472,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -484,7 +484,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -496,7 +496,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -508,7 +508,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -520,28 +520,28 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
     "component": "com.mojang:authlib:4.0.43",
     "licenses": [],
-    "status": "No open-source redistribution grant established by this audit; external input only",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "status": "No open-source redistribution grant established by this audit and external input only",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
     "component": "com.mojang:authlib:6.0.54",
     "licenses": [],
-    "status": "No open-source redistribution grant established by this audit; external input only",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "status": "No open-source redistribution grant established by this audit and external input only",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
     "component": "com.mojang:blocklist:1.0.10",
     "licenses": [],
-    "status": "No open-source redistribution grant established by this audit; external input only",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "status": "No open-source redistribution grant established by this audit and external input only",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -552,8 +552,8 @@
         "url": "https://github.com/Mojang/brigadier/blob/master/LICENSE"
       }
     ],
-    "status": "Current upstream declaration reviewed; exact-version terms must be retained",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "status": "Current upstream declaration reviewed and exact-version terms must be retained",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives",
     "upstreamLicenseEvidence": {
       "gitBlob": "88040d88780a273c6fdeea3b1a55777005e74fa9",
@@ -568,8 +568,8 @@
         "url": "https://github.com/Mojang/brigadier/blob/master/LICENSE"
       }
     ],
-    "status": "Current upstream declaration reviewed; exact-version terms must be retained",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "status": "Current upstream declaration reviewed and exact-version terms must be retained",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives",
     "upstreamLicenseEvidence": {
       "gitBlob": "88040d88780a273c6fdeea3b1a55777005e74fa9",
@@ -584,8 +584,8 @@
         "url": "https://github.com/Mojang/DataFixerUpper/blob/master/LICENSE"
       }
     ],
-    "status": "Current upstream declaration reviewed; exact-version terms must be retained",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "status": "Current upstream declaration reviewed and exact-version terms must be retained",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives",
     "upstreamLicenseEvidence": {
       "gitBlob": "379e47cf4390ac6cc984855d9aecace256578acf",
@@ -600,8 +600,8 @@
         "url": "https://github.com/Mojang/DataFixerUpper/blob/master/LICENSE"
       }
     ],
-    "status": "Current upstream declaration reviewed; exact-version terms must be retained",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "status": "Current upstream declaration reviewed and exact-version terms must be retained",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives",
     "upstreamLicenseEvidence": {
       "gitBlob": "379e47cf4390ac6cc984855d9aecace256578acf",
@@ -611,29 +611,29 @@
   {
     "component": "com.mojang:logging:1.1.1",
     "licenses": [],
-    "status": "No open-source redistribution grant established by this audit; external input only",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "status": "No open-source redistribution grant established by this audit and external input only",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
     "component": "com.mojang:logging:1.2.7",
     "licenses": [],
-    "status": "No open-source redistribution grant established by this audit; external input only",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "status": "No open-source redistribution grant established by this audit and external input only",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
     "component": "com.mojang:patchy:2.2.10",
     "licenses": [],
-    "status": "No open-source redistribution grant established by this audit; external input only",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "status": "No open-source redistribution grant established by this audit and external input only",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
     "component": "com.mojang:text2speech:1.17.9",
     "licenses": [],
-    "status": "No open-source redistribution grant established by this audit; external input only",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "status": "No open-source redistribution grant established by this audit and external input only",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -645,7 +645,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -657,7 +657,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -669,7 +669,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -681,7 +681,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -693,7 +693,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -705,7 +705,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -716,8 +716,8 @@
         "url": "https://github.com/McModLauncher/bootstraplauncher/blob/main/LICENSE"
       }
     ],
-    "status": "Current upstream declaration reviewed; exact-version terms must be retained",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "status": "Current upstream declaration reviewed and exact-version terms must be retained",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives",
     "upstreamLicenseEvidence": {
       "gitBlob": "218e17228bb4c795beb8bc0eb8f5900b0123d5ee",
@@ -732,8 +732,8 @@
         "url": "https://github.com/McModLauncher/bootstraplauncher/blob/main/LICENSE"
       }
     ],
-    "status": "Current upstream declaration reviewed; exact-version terms must be retained",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "status": "Current upstream declaration reviewed and exact-version terms must be retained",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives",
     "upstreamLicenseEvidence": {
       "gitBlob": "218e17228bb4c795beb8bc0eb8f5900b0123d5ee",
@@ -748,8 +748,8 @@
         "url": "https://github.com/McModLauncher/modlauncher/blob/main/LICENSE"
       }
     ],
-    "status": "Current upstream declaration reviewed; exact-version terms must be retained",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "status": "Current upstream declaration reviewed and exact-version terms must be retained",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives",
     "upstreamLicenseEvidence": {
       "gitBlob": "ca468ddd7053cd5bf7227a57700ecd7258654422",
@@ -764,8 +764,8 @@
         "url": "https://github.com/McModLauncher/modlauncher/blob/main/LICENSE"
       }
     ],
-    "status": "Current upstream declaration reviewed; exact-version terms must be retained",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "status": "Current upstream declaration reviewed and exact-version terms must be retained",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives",
     "upstreamLicenseEvidence": {
       "gitBlob": "ca468ddd7053cd5bf7227a57700ecd7258654422",
@@ -780,8 +780,8 @@
         "url": "https://github.com/cpw/securejarhandler/blob/main/LICENSE"
       }
     ],
-    "status": "Current upstream declaration reviewed; exact-version terms must be retained",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "status": "Current upstream declaration reviewed and exact-version terms must be retained",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives",
     "upstreamLicenseEvidence": {
       "gitBlob": "9bcdab953eeeb68f4428a4ef86c65ce2867257a2",
@@ -797,7 +797,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -809,7 +809,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -820,8 +820,8 @@
         "url": "https://github.com/JetBrains/gradle-idea-ext-plugin/blob/master/LICENSE.txt"
       }
     ],
-    "status": "Current upstream declaration reviewed; exact-version terms must be retained",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "status": "Current upstream declaration reviewed and exact-version terms must be retained",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives",
     "upstreamLicenseEvidence": {
       "gitBlob": "e97bf01c50dfb20764ba2ef1b5b786fe3d547dd2",
@@ -837,7 +837,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -849,7 +849,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -861,7 +861,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -873,7 +873,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -885,7 +885,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -897,7 +897,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -909,7 +909,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -921,7 +921,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -933,7 +933,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -945,7 +945,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -957,7 +957,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -969,7 +969,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -981,7 +981,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -993,7 +993,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -1005,7 +1005,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -1017,7 +1017,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -1029,7 +1029,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -1041,7 +1041,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -1053,7 +1053,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -1065,7 +1065,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -1077,7 +1077,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -1089,7 +1089,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -1101,7 +1101,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -1113,7 +1113,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -1124,8 +1124,8 @@
         "url": "https://github.com/PaperMC/Paper/blob/main/paper-api/LICENCE.txt"
       }
     ],
-    "status": "Upstream API license reviewed; plugin linking obligations remain open",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "status": "Upstream API license reviewed and plugin linking obligations remain open",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -1137,7 +1137,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -1149,7 +1149,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -1161,7 +1161,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -1173,7 +1173,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -1189,7 +1189,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -1205,7 +1205,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -1221,7 +1221,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -1237,7 +1237,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -1249,7 +1249,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -1261,7 +1261,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -1273,7 +1273,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -1289,7 +1289,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -1305,7 +1305,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -1321,7 +1321,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -1337,14 +1337,14 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
     "component": "net.java:jvnet-parent:3",
     "licenses": [],
-    "status": "Parent or dependency metadata only; no runtime code shipped",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "status": "Parent or dependency metadata only and no runtime code shipped",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -1356,7 +1356,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -1368,7 +1368,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -1380,7 +1380,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -1392,7 +1392,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -1404,7 +1404,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -1416,7 +1416,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -1428,7 +1428,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -1440,7 +1440,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -1452,7 +1452,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -1464,7 +1464,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -1476,7 +1476,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -1488,7 +1488,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -1500,7 +1500,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -1511,8 +1511,8 @@
         "url": "https://github.com/SpigotMC/BungeeCord/blob/master/LICENSE"
       }
     ],
-    "status": "Current upstream declaration reviewed; exact-version terms must be retained",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "status": "Current upstream declaration reviewed and exact-version terms must be retained",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives",
     "upstreamLicenseEvidence": {
       "gitBlob": "36e48ece0f9068a702d704f52886d8cd6cf1f0d8",
@@ -1522,8 +1522,8 @@
   {
     "component": "net.minecraft:client:1.20.1",
     "licenses": [],
-    "status": "No open-source redistribution grant established by this audit; external input only",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "status": "No open-source redistribution grant established by this audit and external input only",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -1534,8 +1534,8 @@
         "url": "https://github.com/MinecraftForge/ForgeGradle/blob/FG_7.0/LICENSE.txt"
       }
     ],
-    "status": "Current upstream declaration reviewed; exact-version terms must be retained",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "status": "Current upstream declaration reviewed and exact-version terms must be retained",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives",
     "upstreamLicenseEvidence": {
       "gitBlob": "8000a6faacf471c537530805ab29523c7732e11a",
@@ -1550,8 +1550,8 @@
         "url": "https://github.com/MinecraftForge/ForgeGradle/blob/FG_7.0/LICENSE.txt"
       }
     ],
-    "status": "Current upstream declaration reviewed; exact-version terms must be retained",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "status": "Current upstream declaration reviewed and exact-version terms must be retained",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives",
     "upstreamLicenseEvidence": {
       "gitBlob": "8000a6faacf471c537530805ab29523c7732e11a",
@@ -1566,8 +1566,8 @@
         "url": "https://github.com/MinecraftForge/AccessTransformers/blob/master/LICENSE.txt"
       }
     ],
-    "status": "Current upstream declaration reviewed; exact-version terms must be retained",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "status": "Current upstream declaration reviewed and exact-version terms must be retained",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives",
     "upstreamLicenseEvidence": {
       "gitBlob": "4362b49151d7b34ef83b3067a8f9c9f877d72a0e",
@@ -1583,7 +1583,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -1594,8 +1594,8 @@
         "url": "https://github.com/MinecraftForge/coremods/blob/master/LICENSE.txt"
       }
     ],
-    "status": "Current upstream declaration reviewed; exact-version terms must be retained",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "status": "Current upstream declaration reviewed and exact-version terms must be retained",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives",
     "upstreamLicenseEvidence": {
       "gitBlob": "4362b49151d7b34ef83b3067a8f9c9f877d72a0e",
@@ -1611,7 +1611,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -1622,8 +1622,8 @@
         "url": "https://github.com/MinecraftForge/EventBus/blob/master/LICENSE.txt"
       }
     ],
-    "status": "Current upstream declaration reviewed; exact-version terms must be retained",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "status": "Current upstream declaration reviewed and exact-version terms must be retained",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives",
     "upstreamLicenseEvidence": {
       "gitBlob": "fe17b67bd4eed15774616095793915fb94012132",
@@ -1638,8 +1638,8 @@
         "url": "https://github.com/MinecraftForge/MinecraftForge/blob/1.20.x/LICENSE.txt"
       }
     ],
-    "status": "Upstream license reviewed; generated/runtime components are not redistributed",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "status": "Upstream license reviewed and generated/runtime components are not redistributed",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -1650,8 +1650,8 @@
         "url": "https://github.com/MinecraftForge/MinecraftForge/blob/1.20.x/LICENSE.txt"
       }
     ],
-    "status": "Upstream license reviewed; generated/runtime components are not redistributed",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "status": "Upstream license reviewed and generated/runtime components are not redistributed",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -1662,8 +1662,8 @@
         "url": "https://github.com/MinecraftForge/MinecraftForge/blob/1.20.x/LICENSE.txt"
       }
     ],
-    "status": "Upstream license reviewed; generated/runtime components are not redistributed",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "status": "Upstream license reviewed and generated/runtime components are not redistributed",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -1674,8 +1674,8 @@
         "url": "https://github.com/MinecraftForge/MinecraftForge/blob/1.20.x/LICENSE.txt"
       }
     ],
-    "status": "Upstream license reviewed; generated/runtime components are not redistributed",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "status": "Upstream license reviewed and generated/runtime components are not redistributed",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -1686,8 +1686,8 @@
         "url": "https://github.com/MinecraftForge/ForgeSPI/blob/master/LICENSE.txt"
       }
     ],
-    "status": "Current upstream declaration reviewed; exact-version terms must be retained",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "status": "Current upstream declaration reviewed and exact-version terms must be retained",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives",
     "upstreamLicenseEvidence": {
       "gitBlob": "4362b49151d7b34ef83b3067a8f9c9f877d72a0e",
@@ -1702,8 +1702,8 @@
         "url": "https://github.com/MinecraftForge/JarJar/blob/main/LICENSE.txt"
       }
     ],
-    "status": "Current upstream declaration reviewed; exact-version terms must be retained",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "status": "Current upstream declaration reviewed and exact-version terms must be retained",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives",
     "upstreamLicenseEvidence": {
       "gitBlob": "8000a6faacf471c537530805ab29523c7732e11a",
@@ -1719,7 +1719,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -1731,7 +1731,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -1742,8 +1742,8 @@
         "url": "https://github.com/MinecraftForge/MinecraftForge/blob/1.20.x/LICENSE.txt"
       }
     ],
-    "status": "Upstream license reviewed; generated/runtime components are not redistributed",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "status": "Upstream license reviewed and generated/runtime components are not redistributed",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -1754,8 +1754,8 @@
         "url": "https://github.com/MinecraftForge/MinecraftForge/blob/1.20.x/LICENSE.txt"
       }
     ],
-    "status": "Upstream license reviewed; generated/runtime components are not redistributed",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "status": "Upstream license reviewed and generated/runtime components are not redistributed",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -1766,8 +1766,8 @@
         "url": "https://github.com/MinecraftForge/MinecraftForge/blob/1.20.x/LICENSE.txt"
       }
     ],
-    "status": "Upstream license reviewed; generated/runtime components are not redistributed",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "status": "Upstream license reviewed and generated/runtime components are not redistributed",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -1778,8 +1778,8 @@
         "url": "https://github.com/MinecraftForge/MergeTool/blob/master/LICENSE"
       }
     ],
-    "status": "Current upstream declaration reviewed; exact-version terms must be retained",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "status": "Current upstream declaration reviewed and exact-version terms must be retained",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives",
     "upstreamLicenseEvidence": {
       "gitBlob": "8000a6faacf471c537530805ab29523c7732e11a",
@@ -1795,7 +1795,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -1807,7 +1807,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -1819,7 +1819,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -1831,7 +1831,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -1843,7 +1843,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -1855,7 +1855,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -1867,7 +1867,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -1879,7 +1879,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -1890,8 +1890,8 @@
         "url": "https://github.com/neoforged/FancyModLoader/blob/main/LICENSE.txt"
       }
     ],
-    "status": "Current upstream declaration reviewed; exact-version terms must be retained",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "status": "Current upstream declaration reviewed and exact-version terms must be retained",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives",
     "upstreamLicenseEvidence": {
       "gitBlob": "249debe26b9e28814822e704a958858c5121eb1e",
@@ -1906,8 +1906,8 @@
         "url": "https://github.com/neoforged/FancyModLoader/blob/main/LICENSE.txt"
       }
     ],
-    "status": "Current upstream declaration reviewed; exact-version terms must be retained",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "status": "Current upstream declaration reviewed and exact-version terms must be retained",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives",
     "upstreamLicenseEvidence": {
       "gitBlob": "249debe26b9e28814822e704a958858c5121eb1e",
@@ -1923,7 +1923,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -1935,7 +1935,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -1946,8 +1946,8 @@
         "url": "https://github.com/neoforged/ModDevGradle/blob/main/LICENSE"
       }
     ],
-    "status": "Current upstream declaration reviewed; exact-version terms must be retained",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "status": "Current upstream declaration reviewed and exact-version terms must be retained",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives",
     "upstreamLicenseEvidence": {
       "gitBlob": "19e307187ac8b9abc086be686dc81b0f09523ef1",
@@ -1963,7 +1963,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -1975,7 +1975,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -1987,7 +1987,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -1999,15 +1999,23 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
     "component": "net.neoforged:DevLaunch:1.0.2",
-    "licenses": [],
-    "status": "No open-source redistribution grant established by this audit; external input only",
-    "scope": "Java build input; distribution scope reviewed separately",
-    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+    "licenses": [
+      {
+        "name": "Apache-2.0",
+        "url": "https://maven.neoforged.net/releases/net/neoforged/DevLaunch/1.0.2/DevLaunch-1.0.2-sources.jar"
+      }
+    ],
+    "status": "Exact-version source header reviewed",
+    "scope": "Java build input. distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives",
+    "upstreamLicenseEvidence": {
+      "scope": "Published sources.jar header explicitly declares Apache License 2.0"
+    }
   },
   {
     "component": "net.neoforged:JarJarFileSystems:0.4.1",
@@ -2018,7 +2026,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -2030,7 +2038,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -2042,7 +2050,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -2054,7 +2062,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -2066,14 +2074,14 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
     "component": "net.neoforged:minecraft-dependencies:1.21.1",
     "licenses": [],
-    "status": "Parent or dependency metadata only; no runtime code shipped",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "status": "Parent or dependency metadata only and no runtime code shipped",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -2084,8 +2092,8 @@
         "url": "https://github.com/neoforged/ModDevGradle/blob/main/LICENSE"
       }
     ],
-    "status": "Current upstream declaration reviewed; exact-version terms must be retained",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "status": "Current upstream declaration reviewed and exact-version terms must be retained",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives",
     "upstreamLicenseEvidence": {
       "gitBlob": "19e307187ac8b9abc086be686dc81b0f09523ef1",
@@ -2101,7 +2109,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -2113,7 +2121,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -2125,7 +2133,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -2137,7 +2145,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -2149,7 +2157,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -2161,7 +2169,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -2173,7 +2181,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -2185,7 +2193,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -2197,7 +2205,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -2209,7 +2217,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -2221,7 +2229,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -2233,7 +2241,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -2244,8 +2252,8 @@
         "url": "https://github.com/antlr/stringtemplate4/blob/master/LICENSE.txt"
       }
     ],
-    "status": "Current upstream declaration reviewed; exact-version terms must be retained",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "status": "Current upstream declaration reviewed and exact-version terms must be retained",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives",
     "upstreamLicenseEvidence": {
       "gitBlob": "a867b8e2f9d4670232bc52870d95ece39fdf4dd7",
@@ -2261,7 +2269,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -2273,7 +2281,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -2285,7 +2293,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -2297,7 +2305,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -2309,7 +2317,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -2321,7 +2329,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -2333,7 +2341,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -2345,7 +2353,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -2357,7 +2365,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -2369,7 +2377,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -2381,7 +2389,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -2393,7 +2401,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -2405,7 +2413,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -2417,7 +2425,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -2429,7 +2437,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -2441,7 +2449,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -2453,7 +2461,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -2465,7 +2473,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -2477,7 +2485,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -2489,7 +2497,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -2501,7 +2509,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -2513,7 +2521,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -2525,7 +2533,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -2537,7 +2545,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -2549,7 +2557,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -2561,7 +2569,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -2573,7 +2581,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -2585,7 +2593,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -2597,7 +2605,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -2609,7 +2617,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -2621,7 +2629,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -2633,7 +2641,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -2645,7 +2653,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -2657,7 +2665,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -2669,7 +2677,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -2681,7 +2689,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -2693,7 +2701,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -2705,7 +2713,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -2717,7 +2725,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -2729,7 +2737,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -2741,7 +2749,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -2753,7 +2761,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -2765,7 +2773,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -2777,7 +2785,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -2789,7 +2797,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -2801,7 +2809,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -2813,7 +2821,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -2825,7 +2833,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -2837,7 +2845,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -2849,7 +2857,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -2861,7 +2869,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -2873,7 +2881,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -2885,7 +2893,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -2897,7 +2905,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -2909,7 +2917,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -2921,7 +2929,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -2933,7 +2941,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -2945,7 +2953,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -2957,7 +2965,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -2969,7 +2977,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -2981,7 +2989,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -2993,7 +3001,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -3005,7 +3013,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -3017,7 +3025,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -3029,7 +3037,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -3041,7 +3049,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -3053,7 +3061,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -3065,7 +3073,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -3077,7 +3085,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -3089,7 +3097,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -3101,7 +3109,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -3113,7 +3121,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -3125,7 +3133,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -3137,7 +3145,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -3149,7 +3157,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -3161,7 +3169,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -3173,7 +3181,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -3185,7 +3193,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -3197,7 +3205,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -3209,7 +3217,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -3221,7 +3229,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -3233,7 +3241,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -3245,7 +3253,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -3257,7 +3265,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -3269,7 +3277,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -3281,7 +3289,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -3293,7 +3301,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -3305,7 +3313,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -3317,7 +3325,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -3329,7 +3337,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -3341,7 +3349,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -3353,7 +3361,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -3365,7 +3373,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -3377,7 +3385,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -3393,7 +3401,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -3409,7 +3417,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -3425,7 +3433,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -3441,7 +3449,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -3453,7 +3461,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -3465,7 +3473,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -3477,7 +3485,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -3489,7 +3497,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -3501,7 +3509,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -3513,7 +3521,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -3525,7 +3533,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -3537,7 +3545,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -3549,7 +3557,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -3561,7 +3569,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -3573,7 +3581,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -3585,7 +3593,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -3597,7 +3605,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -3609,7 +3617,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -3621,7 +3629,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -3633,7 +3641,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -3645,7 +3653,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -3657,7 +3665,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -3669,7 +3677,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -3681,7 +3689,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -3693,7 +3701,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -3705,7 +3713,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -3717,7 +3725,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -3729,7 +3737,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -3741,7 +3749,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -3753,7 +3761,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -3765,7 +3773,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -3777,7 +3785,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -3789,7 +3797,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -3801,7 +3809,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -3813,7 +3821,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -3825,7 +3833,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -3837,7 +3845,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -3849,7 +3857,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -3861,7 +3869,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -3873,7 +3881,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -3885,7 +3893,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -3897,7 +3905,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -3909,7 +3917,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -3921,7 +3929,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -3933,7 +3941,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -3945,7 +3953,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -3957,7 +3965,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -3969,7 +3977,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -3981,7 +3989,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -3993,7 +4001,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -4005,7 +4013,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -4017,7 +4025,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -4029,7 +4037,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -4041,7 +4049,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -4053,7 +4061,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -4065,7 +4073,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -4077,7 +4085,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -4089,7 +4097,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -4101,7 +4109,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -4113,7 +4121,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -4125,7 +4133,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -4137,7 +4145,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -4149,7 +4157,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -4161,7 +4169,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -4173,21 +4181,21 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
     "component": "org.sonatype.oss:oss-parent:7",
     "licenses": [],
-    "status": "Parent or dependency metadata only; no runtime code shipped",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "status": "Parent or dependency metadata only and no runtime code shipped",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
     "component": "org.sonatype.oss:oss-parent:9",
     "licenses": [],
-    "status": "Parent or dependency metadata only; no runtime code shipped",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "status": "Parent or dependency metadata only and no runtime code shipped",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -4199,7 +4207,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -4211,7 +4219,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -4223,7 +4231,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -4235,7 +4243,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -4247,7 +4255,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
@@ -4259,7 +4267,7 @@
       }
     ],
     "status": "POM declaration found",
-    "scope": "Java build input; distribution scope reviewed separately",
+    "scope": "Java build input. distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   }
 ]

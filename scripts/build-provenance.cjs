@@ -14,7 +14,7 @@ exports.writeBuildProvenance = async function (output, artifacts, artifactRoot) 
   const sourceCommit = git('rev-parse', 'HEAD');
   if (process.env.GITHUB_SHA && process.env.GITHUB_SHA !== sourceCommit) throw Error('Workflow and checkout source commits differ.');
   const sourceDateEpoch = Number(git('show', '-s', '--format=%ct', 'HEAD'));
-  const lockfiles = ['package-lock.json', 'companion-fabric/build-inputs.lock.json',
+  const lockfiles = ['package-lock.json', 'companion-fabric/build-inputs.lock.json', 'companion-native/forge/generated-input.lock.json',
     ...['companion-plugin', 'companion-native/forge', 'companion-native/neoforge'].flatMap(project => [project + '/gradle.lockfile', project + '/gradle/verification-metadata.xml'])];
   const inputs = await Promise.all(lockfiles.map(async file => ({file, sha256: await digest(file)})));
   const outputs = await Promise.all(artifacts.map(async file => ({file: path.basename(file), sha256: await digest(file)})));

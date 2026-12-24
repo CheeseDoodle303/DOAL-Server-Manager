@@ -1,0 +1,6 @@
+{
+    "artifact":  "forge-1.20.1-47.4.10_mapped_official_1.20.1.jar",
+    "algorithm":  "SHA-256 of ordered ZIP entry name length, UTF-8 name, directory flag and content SHA-256",
+    "entries":  9723,
+    "canonicalSha256":  "464699f546e60e8076ca16d6db7c0039f08360b35e6fbfd00d3626c61a2c047d"
+}

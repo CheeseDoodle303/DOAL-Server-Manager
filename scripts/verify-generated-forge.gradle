@@ -1,0 +1,52 @@
+import groovy.json.JsonOutput
+import groovy.json.JsonSlurper
+import java.nio.ByteBuffer
+import java.nio.charset.StandardCharsets
+import java.security.MessageDigest
+import java.util.zip.ZipFile
+
+// ForgeGradle generates this compile input locally. Pin its complete entry
+// contents independently of ZIP timestamps, compression and entry ordering.
+def verifyGeneratedForgeInput = tasks.register('verifyGeneratedForgeInput') {
+    doLast {
+        def pin = new JsonSlurper().parse(file('generated-input.lock.json'))
+        def matches = configurations.compileClasspath.files.findAll { it.name == pin.artifact }
+        if (matches.size() != 1) throw new GradleException('Expected exactly one pinned generated Forge input.')
+        def canonical = MessageDigest.getInstance('SHA-256')
+        def details = []
+        def seen = new HashSet<String>()
+        new ZipFile(matches.first()).withCloseable { zip ->
+            def entries = Collections.list(zip.entries()).sort { a, b -> a.name <=> b.name }
+            entries.each { entry ->
+                if (!seen.add(entry.name)) throw new GradleException('Duplicate generated JAR entry.')
+                byte[] name = entry.name.getBytes(StandardCharsets.UTF_8)
+                canonical.update(ByteBuffer.allocate(4).putInt(name.length).array())
+                canonical.update(name)
+                canonical.update((byte) (entry.directory ? 0 : 1))
+                def hex = null
+                if (!entry.directory) {
+                    def content = MessageDigest.getInstance('SHA-256')
+                    zip.getInputStream(entry).withCloseable { stream ->
+                        byte[] buffer = new byte[8192]
+                        int length
+                        while ((length = stream.read(buffer)) != -1) content.update(buffer, 0, length)
+                    }
+                    byte[] hash = content.digest()
+                    canonical.update(hash)
+                    hex = hash.encodeHex().toString()
+                }
+                details.add([entry: entry.name, directory: entry.directory, sha256: hex])
+            }
+        }
+        def actual = canonical.digest().encodeHex().toString()
+        def report = [artifact: pin.artifact, entries: details.size(), expected: pin.canonicalSha256, actual: actual]
+        def valid = actual == pin.canonicalSha256 && details.size() == pin.entries
+        if (!valid) report.entryHashes = details
+        def directory = layout.buildDirectory.dir('reports/generated-input-verification').get().asFile
+        directory.mkdirs()
+        new File(directory, 'report.json').text = JsonOutput.prettyPrint(JsonOutput.toJson(report))
+        if (!valid) throw new GradleException('Generated Forge input content differs from the reviewed pin. Inspect the generated-input-verification report.')
+        logger.lifecycle('Verified canonical content of generated Forge compile input.')
+    }
+}
+tasks.withType(JavaCompile).configureEach { dependsOn(verifyGeneratedForgeInput) }
