@@ -133,17 +133,35 @@
   },
   {
     "component": "com.github.johnrengelman.shadow:com.github.johnrengelman.shadow.gradle.plugin:8.1.1",
-    "licenses": [],
-    "status": "Declaration requires upstream review",
+    "licenses": [
+      {
+        "name": "Apache-2.0",
+        "url": "https://github.com/GradleUp/shadow/blob/main/LICENSE"
+      }
+    ],
+    "status": "Current upstream declaration reviewed; exact-version terms must be retained",
     "scope": "Java build input; distribution scope reviewed separately",
-    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+    "distribution": "External build or runtime input; not included in reviewed Companion archives",
+    "upstreamLicenseEvidence": {
+      "gitBlob": "62589edd12a37dd28b6b6fed1e2d728ac9f05c8d",
+      "scope": "Current upstream license evidence; not an assertion of an unrestricted historical redistribution grant"
+    }
   },
   {
     "component": "com.github.johnrengelman:shadow:8.1.1",
-    "licenses": [],
-    "status": "Declaration requires upstream review",
+    "licenses": [
+      {
+        "name": "Apache-2.0",
+        "url": "https://github.com/GradleUp/shadow/blob/main/LICENSE"
+      }
+    ],
+    "status": "Current upstream declaration reviewed; exact-version terms must be retained",
     "scope": "Java build input; distribution scope reviewed separately",
-    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+    "distribution": "External build or runtime input; not included in reviewed Companion archives",
+    "upstreamLicenseEvidence": {
+      "gitBlob": "62589edd12a37dd28b6b6fed1e2d728ac9f05c8d",
+      "scope": "Current upstream license evidence; not an assertion of an unrestricted historical redistribution grant"
+    }
   },
   {
     "component": "com.github.oshi:oshi-core:6.2.2",
@@ -508,77 +526,113 @@
   {
     "component": "com.mojang:authlib:4.0.43",
     "licenses": [],
-    "status": "Declaration requires upstream review",
+    "status": "No open-source redistribution grant established by this audit; external input only",
     "scope": "Java build input; distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
     "component": "com.mojang:authlib:6.0.54",
     "licenses": [],
-    "status": "Declaration requires upstream review",
+    "status": "No open-source redistribution grant established by this audit; external input only",
     "scope": "Java build input; distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
     "component": "com.mojang:blocklist:1.0.10",
     "licenses": [],
-    "status": "Declaration requires upstream review",
+    "status": "No open-source redistribution grant established by this audit; external input only",
     "scope": "Java build input; distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
     "component": "com.mojang:brigadier:1.1.8",
-    "licenses": [],
-    "status": "Declaration requires upstream review",
+    "licenses": [
+      {
+        "name": "MIT",
+        "url": "https://github.com/Mojang/brigadier/blob/master/LICENSE"
+      }
+    ],
+    "status": "Current upstream declaration reviewed; exact-version terms must be retained",
     "scope": "Java build input; distribution scope reviewed separately",
-    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+    "distribution": "External build or runtime input; not included in reviewed Companion archives",
+    "upstreamLicenseEvidence": {
+      "gitBlob": "88040d88780a273c6fdeea3b1a55777005e74fa9",
+      "scope": "Current upstream license evidence; not an assertion of an unrestricted historical redistribution grant"
+    }
   },
   {
     "component": "com.mojang:brigadier:1.3.10",
-    "licenses": [],
-    "status": "Declaration requires upstream review",
+    "licenses": [
+      {
+        "name": "MIT",
+        "url": "https://github.com/Mojang/brigadier/blob/master/LICENSE"
+      }
+    ],
+    "status": "Current upstream declaration reviewed; exact-version terms must be retained",
     "scope": "Java build input; distribution scope reviewed separately",
-    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+    "distribution": "External build or runtime input; not included in reviewed Companion archives",
+    "upstreamLicenseEvidence": {
+      "gitBlob": "88040d88780a273c6fdeea3b1a55777005e74fa9",
+      "scope": "Current upstream license evidence; not an assertion of an unrestricted historical redistribution grant"
+    }
   },
   {
     "component": "com.mojang:datafixerupper:6.0.8",
-    "licenses": [],
-    "status": "Declaration requires upstream review",
+    "licenses": [
+      {
+        "name": "MIT",
+        "url": "https://github.com/Mojang/DataFixerUpper/blob/master/LICENSE"
+      }
+    ],
+    "status": "Current upstream declaration reviewed; exact-version terms must be retained",
     "scope": "Java build input; distribution scope reviewed separately",
-    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+    "distribution": "External build or runtime input; not included in reviewed Companion archives",
+    "upstreamLicenseEvidence": {
+      "gitBlob": "379e47cf4390ac6cc984855d9aecace256578acf",
+      "scope": "Current upstream license evidence; not an assertion of an unrestricted historical redistribution grant"
+    }
   },
   {
     "component": "com.mojang:datafixerupper:8.0.16",
-    "licenses": [],
-    "status": "Declaration requires upstream review",
+    "licenses": [
+      {
+        "name": "MIT",
+        "url": "https://github.com/Mojang/DataFixerUpper/blob/master/LICENSE"
+      }
+    ],
+    "status": "Current upstream declaration reviewed; exact-version terms must be retained",
     "scope": "Java build input; distribution scope reviewed separately",
-    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+    "distribution": "External build or runtime input; not included in reviewed Companion archives",
+    "upstreamLicenseEvidence": {
+      "gitBlob": "379e47cf4390ac6cc984855d9aecace256578acf",
+      "scope": "Current upstream license evidence; not an assertion of an unrestricted historical redistribution grant"
+    }
   },
   {
     "component": "com.mojang:logging:1.1.1",
     "licenses": [],
-    "status": "Declaration requires upstream review",
+    "status": "No open-source redistribution grant established by this audit; external input only",
     "scope": "Java build input; distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
     "component": "com.mojang:logging:1.2.7",
     "licenses": [],
-    "status": "Declaration requires upstream review",
+    "status": "No open-source redistribution grant established by this audit; external input only",
     "scope": "Java build input; distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
     "component": "com.mojang:patchy:2.2.10",
     "licenses": [],
-    "status": "Declaration requires upstream review",
+    "status": "No open-source redistribution grant established by this audit; external input only",
     "scope": "Java build input; distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
     "component": "com.mojang:text2speech:1.17.9",
     "licenses": [],
-    "status": "Declaration requires upstream review",
+    "status": "No open-source redistribution grant established by this audit; external input only",
     "scope": "Java build input; distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
@@ -656,38 +710,83 @@
   },
   {
     "component": "cpw.mods:bootstraplauncher:1.1.2",
-    "licenses": [],
-    "status": "Declaration requires upstream review",
+    "licenses": [
+      {
+        "name": "LGPL-3.0 (upstream declaration)",
+        "url": "https://github.com/McModLauncher/bootstraplauncher/blob/main/LICENSE"
+      }
+    ],
+    "status": "Current upstream declaration reviewed; exact-version terms must be retained",
     "scope": "Java build input; distribution scope reviewed separately",
-    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+    "distribution": "External build or runtime input; not included in reviewed Companion archives",
+    "upstreamLicenseEvidence": {
+      "gitBlob": "218e17228bb4c795beb8bc0eb8f5900b0123d5ee",
+      "scope": "Current upstream license evidence; not an assertion of an unrestricted historical redistribution grant"
+    }
   },
   {
     "component": "cpw.mods:bootstraplauncher:2.0.2",
-    "licenses": [],
-    "status": "Declaration requires upstream review",
+    "licenses": [
+      {
+        "name": "LGPL-3.0 (upstream declaration)",
+        "url": "https://github.com/McModLauncher/bootstraplauncher/blob/main/LICENSE"
+      }
+    ],
+    "status": "Current upstream declaration reviewed; exact-version terms must be retained",
     "scope": "Java build input; distribution scope reviewed separately",
-    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+    "distribution": "External build or runtime input; not included in reviewed Companion archives",
+    "upstreamLicenseEvidence": {
+      "gitBlob": "218e17228bb4c795beb8bc0eb8f5900b0123d5ee",
+      "scope": "Current upstream license evidence; not an assertion of an unrestricted historical redistribution grant"
+    }
   },
   {
     "component": "cpw.mods:modlauncher:10.0.9",
-    "licenses": [],
-    "status": "Declaration requires upstream review",
+    "licenses": [
+      {
+        "name": "LGPL-3.0 (upstream declaration)",
+        "url": "https://github.com/McModLauncher/modlauncher/blob/main/LICENSE"
+      }
+    ],
+    "status": "Current upstream declaration reviewed; exact-version terms must be retained",
     "scope": "Java build input; distribution scope reviewed separately",
-    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+    "distribution": "External build or runtime input; not included in reviewed Companion archives",
+    "upstreamLicenseEvidence": {
+      "gitBlob": "ca468ddd7053cd5bf7227a57700ecd7258654422",
+      "scope": "Current upstream license evidence; not an assertion of an unrestricted historical redistribution grant"
+    }
   },
   {
     "component": "cpw.mods:modlauncher:11.0.5",
-    "licenses": [],
-    "status": "Declaration requires upstream review",
+    "licenses": [
+      {
+        "name": "LGPL-3.0 (upstream declaration)",
+        "url": "https://github.com/McModLauncher/modlauncher/blob/main/LICENSE"
+      }
+    ],
+    "status": "Current upstream declaration reviewed; exact-version terms must be retained",
     "scope": "Java build input; distribution scope reviewed separately",
-    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+    "distribution": "External build or runtime input; not included in reviewed Companion archives",
+    "upstreamLicenseEvidence": {
+      "gitBlob": "ca468ddd7053cd5bf7227a57700ecd7258654422",
+      "scope": "Current upstream license evidence; not an assertion of an unrestricted historical redistribution grant"
+    }
   },
   {
     "component": "cpw.mods:securejarhandler:2.1.10",
-    "licenses": [],
-    "status": "Declaration requires upstream review",
+    "licenses": [
+      {
+        "name": "MIT",
+        "url": "https://github.com/cpw/securejarhandler/blob/main/LICENSE"
+      }
+    ],
+    "status": "Current upstream declaration reviewed; exact-version terms must be retained",
     "scope": "Java build input; distribution scope reviewed separately",
-    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+    "distribution": "External build or runtime input; not included in reviewed Companion archives",
+    "upstreamLicenseEvidence": {
+      "gitBlob": "9bcdab953eeeb68f4428a4ef86c65ce2867257a2",
+      "scope": "Current upstream license evidence; not an assertion of an unrestricted historical redistribution grant"
+    }
   },
   {
     "component": "cpw.mods:securejarhandler:3.0.8",
@@ -715,10 +814,19 @@
   },
   {
     "component": "gradle.plugin.org.jetbrains.gradle.plugin.idea-ext:gradle-idea-ext:1.2",
-    "licenses": [],
-    "status": "Declaration requires upstream review",
+    "licenses": [
+      {
+        "name": "Apache-2.0",
+        "url": "https://github.com/JetBrains/gradle-idea-ext-plugin/blob/master/LICENSE.txt"
+      }
+    ],
+    "status": "Current upstream declaration reviewed; exact-version terms must be retained",
     "scope": "Java build input; distribution scope reviewed separately",
-    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+    "distribution": "External build or runtime input; not included in reviewed Companion archives",
+    "upstreamLicenseEvidence": {
+      "gitBlob": "e97bf01c50dfb20764ba2ef1b5b786fe3d547dd2",
+      "scope": "Current upstream license evidence; not an assertion of an unrestricted historical redistribution grant"
+    }
   },
   {
     "component": "io.codechicken:DiffPatch:2.0.0.36",
@@ -1235,7 +1343,7 @@
   {
     "component": "net.java:jvnet-parent:3",
     "licenses": [],
-    "status": "Declaration requires upstream review",
+    "status": "Parent or dependency metadata only; no runtime code shipped",
     "scope": "Java build input; distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
@@ -1397,38 +1505,74 @@
   },
   {
     "component": "net.md-5:bungeecord-chat:1.20-R0.2-deprecated+build.18",
-    "licenses": [],
-    "status": "Declaration requires upstream review",
+    "licenses": [
+      {
+        "name": "BSD-style license with an additional commercial-hosting restriction",
+        "url": "https://github.com/SpigotMC/BungeeCord/blob/master/LICENSE"
+      }
+    ],
+    "status": "Current upstream declaration reviewed; exact-version terms must be retained",
     "scope": "Java build input; distribution scope reviewed separately",
-    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+    "distribution": "External build or runtime input; not included in reviewed Companion archives",
+    "upstreamLicenseEvidence": {
+      "gitBlob": "36e48ece0f9068a702d704f52886d8cd6cf1f0d8",
+      "scope": "Current upstream license evidence; not an assertion of an unrestricted historical redistribution grant"
+    }
   },
   {
     "component": "net.minecraft:client:1.20.1",
     "licenses": [],
-    "status": "Declaration requires upstream review",
+    "status": "No open-source redistribution grant established by this audit; external input only",
     "scope": "Java build input; distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
     "component": "net.minecraftforge.gradle:ForgeGradle:6.0.54",
-    "licenses": [],
-    "status": "Declaration requires upstream review",
+    "licenses": [
+      {
+        "name": "LGPL-2.1",
+        "url": "https://github.com/MinecraftForge/ForgeGradle/blob/FG_7.0/LICENSE.txt"
+      }
+    ],
+    "status": "Current upstream declaration reviewed; exact-version terms must be retained",
     "scope": "Java build input; distribution scope reviewed separately",
-    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+    "distribution": "External build or runtime input; not included in reviewed Companion archives",
+    "upstreamLicenseEvidence": {
+      "gitBlob": "8000a6faacf471c537530805ab29523c7732e11a",
+      "scope": "Current upstream license evidence; not an assertion of an unrestricted historical redistribution grant"
+    }
   },
   {
     "component": "net.minecraftforge.gradle:net.minecraftforge.gradle.gradle.plugin:6.0.54",
-    "licenses": [],
-    "status": "Declaration requires upstream review",
+    "licenses": [
+      {
+        "name": "LGPL-2.1",
+        "url": "https://github.com/MinecraftForge/ForgeGradle/blob/FG_7.0/LICENSE.txt"
+      }
+    ],
+    "status": "Current upstream declaration reviewed; exact-version terms must be retained",
     "scope": "Java build input; distribution scope reviewed separately",
-    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+    "distribution": "External build or runtime input; not included in reviewed Companion archives",
+    "upstreamLicenseEvidence": {
+      "gitBlob": "8000a6faacf471c537530805ab29523c7732e11a",
+      "scope": "Current upstream license evidence; not an assertion of an unrestricted historical redistribution grant"
+    }
   },
   {
     "component": "net.minecraftforge:accesstransformers:8.0.4",
-    "licenses": [],
-    "status": "Declaration requires upstream review",
+    "licenses": [
+      {
+        "name": "LGPL-2.1",
+        "url": "https://github.com/MinecraftForge/AccessTransformers/blob/master/LICENSE.txt"
+      }
+    ],
+    "status": "Current upstream declaration reviewed; exact-version terms must be retained",
     "scope": "Java build input; distribution scope reviewed separately",
-    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+    "distribution": "External build or runtime input; not included in reviewed Companion archives",
+    "upstreamLicenseEvidence": {
+      "gitBlob": "4362b49151d7b34ef83b3067a8f9c9f877d72a0e",
+      "scope": "Current upstream license evidence; not an assertion of an unrestricted historical redistribution grant"
+    }
   },
   {
     "component": "net.minecraftforge:artifactural:3.0.21",
@@ -1444,10 +1588,19 @@
   },
   {
     "component": "net.minecraftforge:coremods:5.2.4",
-    "licenses": [],
-    "status": "Declaration requires upstream review",
+    "licenses": [
+      {
+        "name": "LGPL-2.1",
+        "url": "https://github.com/MinecraftForge/coremods/blob/master/LICENSE.txt"
+      }
+    ],
+    "status": "Current upstream declaration reviewed; exact-version terms must be retained",
     "scope": "Java build input; distribution scope reviewed separately",
-    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+    "distribution": "External build or runtime input; not included in reviewed Companion archives",
+    "upstreamLicenseEvidence": {
+      "gitBlob": "4362b49151d7b34ef83b3067a8f9c9f877d72a0e",
+      "scope": "Current upstream license evidence; not an assertion of an unrestricted historical redistribution grant"
+    }
   },
   {
     "component": "net.minecraftforge:DiffPatch:2.0.12",
@@ -1463,52 +1616,99 @@
   },
   {
     "component": "net.minecraftforge:eventbus:6.0.5",
-    "licenses": [],
-    "status": "Declaration requires upstream review",
+    "licenses": [
+      {
+        "name": "LGPL-2.1",
+        "url": "https://github.com/MinecraftForge/EventBus/blob/master/LICENSE.txt"
+      }
+    ],
+    "status": "Current upstream declaration reviewed; exact-version terms must be retained",
     "scope": "Java build input; distribution scope reviewed separately",
-    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+    "distribution": "External build or runtime input; not included in reviewed Companion archives",
+    "upstreamLicenseEvidence": {
+      "gitBlob": "fe17b67bd4eed15774616095793915fb94012132",
+      "scope": "Current upstream license evidence; not an assertion of an unrestricted historical redistribution grant"
+    }
   },
   {
     "component": "net.minecraftforge:fmlcore:1.20.1-47.4.10",
-    "licenses": [],
-    "status": "Declaration requires upstream review",
+    "licenses": [
+      {
+        "name": "LGPL-2.1 with component-specific upstream clauses",
+        "url": "https://github.com/MinecraftForge/MinecraftForge/blob/1.20.x/LICENSE.txt"
+      }
+    ],
+    "status": "Upstream license reviewed; generated/runtime components are not redistributed",
     "scope": "Java build input; distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
     "component": "net.minecraftforge:fmlearlydisplay:1.20.1-47.4.10",
-    "licenses": [],
-    "status": "Declaration requires upstream review",
+    "licenses": [
+      {
+        "name": "LGPL-2.1 with component-specific upstream clauses",
+        "url": "https://github.com/MinecraftForge/MinecraftForge/blob/1.20.x/LICENSE.txt"
+      }
+    ],
+    "status": "Upstream license reviewed; generated/runtime components are not redistributed",
     "scope": "Java build input; distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
     "component": "net.minecraftforge:fmlloader:1.20.1-47.4.10",
-    "licenses": [],
-    "status": "Declaration requires upstream review",
+    "licenses": [
+      {
+        "name": "LGPL-2.1 with component-specific upstream clauses",
+        "url": "https://github.com/MinecraftForge/MinecraftForge/blob/1.20.x/LICENSE.txt"
+      }
+    ],
+    "status": "Upstream license reviewed; generated/runtime components are not redistributed",
     "scope": "Java build input; distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
     "component": "net.minecraftforge:forge:1.20.1-47.4.10_mapped_official_1.20.1",
-    "licenses": [],
-    "status": "Declaration requires upstream review",
+    "licenses": [
+      {
+        "name": "LGPL-2.1 for Forge code; Minecraft and mapping terms also apply to generated input",
+        "url": "https://github.com/MinecraftForge/MinecraftForge/blob/1.20.x/LICENSE.txt"
+      }
+    ],
+    "status": "Upstream license reviewed; generated/runtime components are not redistributed",
     "scope": "Java build input; distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
     "component": "net.minecraftforge:forgespi:7.0.1",
-    "licenses": [],
-    "status": "Declaration requires upstream review",
+    "licenses": [
+      {
+        "name": "LGPL-2.1",
+        "url": "https://github.com/MinecraftForge/ForgeSPI/blob/master/LICENSE.txt"
+      }
+    ],
+    "status": "Current upstream declaration reviewed; exact-version terms must be retained",
     "scope": "Java build input; distribution scope reviewed separately",
-    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+    "distribution": "External build or runtime input; not included in reviewed Companion archives",
+    "upstreamLicenseEvidence": {
+      "gitBlob": "4362b49151d7b34ef83b3067a8f9c9f877d72a0e",
+      "scope": "Current upstream license evidence; not an assertion of an unrestricted historical redistribution grant"
+    }
   },
   {
     "component": "net.minecraftforge:JarJarFileSystems:0.3.19",
-    "licenses": [],
-    "status": "Declaration requires upstream review",
+    "licenses": [
+      {
+        "name": "LGPL-2.1",
+        "url": "https://github.com/MinecraftForge/JarJar/blob/main/LICENSE.txt"
+      }
+    ],
+    "status": "Current upstream declaration reviewed; exact-version terms must be retained",
     "scope": "Java build input; distribution scope reviewed separately",
-    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+    "distribution": "External build or runtime input; not included in reviewed Companion archives",
+    "upstreamLicenseEvidence": {
+      "gitBlob": "8000a6faacf471c537530805ab29523c7732e11a",
+      "scope": "Current upstream license evidence; not an assertion of an unrestricted historical redistribution grant"
+    }
   },
   {
     "component": "net.minecraftforge:JarJarMetadata:0.3.19",
@@ -1536,31 +1736,55 @@
   },
   {
     "component": "net.minecraftforge:javafmllanguage:1.20.1-47.4.10",
-    "licenses": [],
-    "status": "Declaration requires upstream review",
+    "licenses": [
+      {
+        "name": "LGPL-2.1 with component-specific upstream clauses",
+        "url": "https://github.com/MinecraftForge/MinecraftForge/blob/1.20.x/LICENSE.txt"
+      }
+    ],
+    "status": "Upstream license reviewed; generated/runtime components are not redistributed",
     "scope": "Java build input; distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
     "component": "net.minecraftforge:lowcodelanguage:1.20.1-47.4.10",
-    "licenses": [],
-    "status": "Declaration requires upstream review",
+    "licenses": [
+      {
+        "name": "LGPL-2.1 with component-specific upstream clauses",
+        "url": "https://github.com/MinecraftForge/MinecraftForge/blob/1.20.x/LICENSE.txt"
+      }
+    ],
+    "status": "Upstream license reviewed; generated/runtime components are not redistributed",
     "scope": "Java build input; distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
     "component": "net.minecraftforge:mclanguage:1.20.1-47.4.10",
-    "licenses": [],
-    "status": "Declaration requires upstream review",
+    "licenses": [
+      {
+        "name": "LGPL-2.1 with component-specific upstream clauses",
+        "url": "https://github.com/MinecraftForge/MinecraftForge/blob/1.20.x/LICENSE.txt"
+      }
+    ],
+    "status": "Upstream license reviewed; generated/runtime components are not redistributed",
     "scope": "Java build input; distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
     "component": "net.minecraftforge:mergetool:1.1.5",
-    "licenses": [],
-    "status": "Declaration requires upstream review",
+    "licenses": [
+      {
+        "name": "LGPL-2.1",
+        "url": "https://github.com/MinecraftForge/MergeTool/blob/master/LICENSE"
+      }
+    ],
+    "status": "Current upstream declaration reviewed; exact-version terms must be retained",
     "scope": "Java build input; distribution scope reviewed separately",
-    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+    "distribution": "External build or runtime input; not included in reviewed Companion archives",
+    "upstreamLicenseEvidence": {
+      "gitBlob": "8000a6faacf471c537530805ab29523c7732e11a",
+      "scope": "Current upstream license evidence; not an assertion of an unrestricted historical redistribution grant"
+    }
   },
   {
     "component": "net.minecraftforge:mergetool:1.1.7",
@@ -1660,17 +1884,35 @@
   },
   {
     "component": "net.neoforged.fancymodloader:earlydisplay:4.0.41",
-    "licenses": [],
-    "status": "Declaration requires upstream review",
+    "licenses": [
+      {
+        "name": "LGPL-2.1 with component-specific upstream clauses",
+        "url": "https://github.com/neoforged/FancyModLoader/blob/main/LICENSE.txt"
+      }
+    ],
+    "status": "Current upstream declaration reviewed; exact-version terms must be retained",
     "scope": "Java build input; distribution scope reviewed separately",
-    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+    "distribution": "External build or runtime input; not included in reviewed Companion archives",
+    "upstreamLicenseEvidence": {
+      "gitBlob": "249debe26b9e28814822e704a958858c5121eb1e",
+      "scope": "Current upstream license evidence; not an assertion of an unrestricted historical redistribution grant"
+    }
   },
   {
     "component": "net.neoforged.fancymodloader:loader:4.0.41",
-    "licenses": [],
-    "status": "Declaration requires upstream review",
+    "licenses": [
+      {
+        "name": "LGPL-2.1 with component-specific upstream clauses",
+        "url": "https://github.com/neoforged/FancyModLoader/blob/main/LICENSE.txt"
+      }
+    ],
+    "status": "Current upstream declaration reviewed; exact-version terms must be retained",
     "scope": "Java build input; distribution scope reviewed separately",
-    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+    "distribution": "External build or runtime input; not included in reviewed Companion archives",
+    "upstreamLicenseEvidence": {
+      "gitBlob": "249debe26b9e28814822e704a958858c5121eb1e",
+      "scope": "Current upstream license evidence; not an assertion of an unrestricted historical redistribution grant"
+    }
   },
   {
     "component": "net.neoforged.installertools:installertools:2.1.2",
@@ -1698,10 +1940,19 @@
   },
   {
     "component": "net.neoforged.moddev:net.neoforged.moddev.gradle.plugin:2.0.116",
-    "licenses": [],
-    "status": "Declaration requires upstream review",
+    "licenses": [
+      {
+        "name": "LGPL-2.1",
+        "url": "https://github.com/neoforged/ModDevGradle/blob/main/LICENSE"
+      }
+    ],
+    "status": "Current upstream declaration reviewed; exact-version terms must be retained",
     "scope": "Java build input; distribution scope reviewed separately",
-    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+    "distribution": "External build or runtime input; not included in reviewed Companion archives",
+    "upstreamLicenseEvidence": {
+      "gitBlob": "19e307187ac8b9abc086be686dc81b0f09523ef1",
+      "scope": "Current upstream license evidence; not an assertion of an unrestricted historical redistribution grant"
+    }
   },
   {
     "component": "net.neoforged:accesstransformers:10.0.1",
@@ -1754,7 +2005,7 @@
   {
     "component": "net.neoforged:DevLaunch:1.0.2",
     "licenses": [],
-    "status": "Declaration requires upstream review",
+    "status": "No open-source redistribution grant established by this audit; external input only",
     "scope": "Java build input; distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
@@ -1821,16 +2072,25 @@
   {
     "component": "net.neoforged:minecraft-dependencies:1.21.1",
     "licenses": [],
-    "status": "Declaration requires upstream review",
+    "status": "Parent or dependency metadata only; no runtime code shipped",
     "scope": "Java build input; distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
     "component": "net.neoforged:moddev-gradle:2.0.116",
-    "licenses": [],
-    "status": "Declaration requires upstream review",
+    "licenses": [
+      {
+        "name": "LGPL-2.1",
+        "url": "https://github.com/neoforged/ModDevGradle/blob/main/LICENSE"
+      }
+    ],
+    "status": "Current upstream declaration reviewed; exact-version terms must be retained",
     "scope": "Java build input; distribution scope reviewed separately",
-    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+    "distribution": "External build or runtime input; not included in reviewed Companion archives",
+    "upstreamLicenseEvidence": {
+      "gitBlob": "19e307187ac8b9abc086be686dc81b0f09523ef1",
+      "scope": "Current upstream license evidence; not an assertion of an unrestricted historical redistribution grant"
+    }
   },
   {
     "component": "net.neoforged:neoforge:21.1.200",
@@ -1978,10 +2238,19 @@
   },
   {
     "component": "org.antlr:ST4:4.3",
-    "licenses": [],
-    "status": "Declaration requires upstream review",
+    "licenses": [
+      {
+        "name": "BSD-3-Clause",
+        "url": "https://github.com/antlr/stringtemplate4/blob/master/LICENSE.txt"
+      }
+    ],
+    "status": "Current upstream declaration reviewed; exact-version terms must be retained",
     "scope": "Java build input; distribution scope reviewed separately",
-    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+    "distribution": "External build or runtime input; not included in reviewed Companion archives",
+    "upstreamLicenseEvidence": {
+      "gitBlob": "a867b8e2f9d4670232bc52870d95ece39fdf4dd7",
+      "scope": "Current upstream license evidence; not an assertion of an unrestricted historical redistribution grant"
+    }
   },
   {
     "component": "org.apache.ant:ant:1.10.13",
@@ -3910,14 +4179,14 @@
   {
     "component": "org.sonatype.oss:oss-parent:7",
     "licenses": [],
-    "status": "Declaration requires upstream review",
+    "status": "Parent or dependency metadata only; no runtime code shipped",
     "scope": "Java build input; distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
   {
     "component": "org.sonatype.oss:oss-parent:9",
     "licenses": [],
-    "status": "Declaration requires upstream review",
+    "status": "Parent or dependency metadata only; no runtime code shipped",
     "scope": "Java build input; distribution scope reviewed separately",
     "distribution": "External build or runtime input; not included in reviewed Companion archives"
   },
