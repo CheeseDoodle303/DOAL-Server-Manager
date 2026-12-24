@@ -2,7 +2,7 @@
 
 ## Project license
 
-The repository already uses the [MIT license](../../LICENSE) for DOAL-owned source, including its Companion source. That choice is retained. It does not replace the licenses on dependencies, upstream runtime binaries or artwork. The maintainer should confirm ownership of contributed source before publication.
+The repository already uses the [MIT license](../../LICENSE) for DOAL-owned source, including its Companion source. That choice is retained. It does not replace the licenses on dependencies, upstream runtime binaries or artwork. No conflicting license declaration was found in DOAL's own source.
 
 ## Dependency inventory
 
@@ -12,11 +12,17 @@ The reviewed declarations do not require relicensing DOAL-owned files away from 
 
 The desktop includes Electron/Chromium and their component licenses. Preserve LICENSE and LICENSES.chromium.html next to the packaged executable. The application resources include [third-party license texts](../../assets/THIRD-PARTY-LICENSES.txt). This audit inventories npm declarations and runtime notices. It is not a claim that every Chromium component has been independently legally reviewed.
 
-The Paper Companion bundles Gson 2.11.0 under Apache-2.0. Its build uses Paper's API as compile-only. Fabric, Forge and NeoForge APIs and mappings are build inputs. Inspect final Companion archives for unexpected embedded upstream classes before each release. Server software, Java and Minecraft server binaries must remain external downloads and must not be added to release artifacts. Do not relicense those downloads under MIT.
+The Paper Companion bundles Gson 2.11.0 and its transitive Google Error Prone annotations 2.27.0 dependency under Apache-2.0. Both were identified in the actual archive, including Maven metadata. The annotation notices were added to the packaged license bundle. Paper's API is compile-only. The inspected Fabric, Forge and NeoForge archives contain DOAL classes without bundled Minecraft classes. Their APIs and mappings are build inputs. Inspect final Companion archives again before each release. Server software, Java and Minecraft server binaries remain external downloads and must not be added to release artifacts or relicensed under MIT.
+
+## Java API licensing
+
+[Paper's API license](https://github.com/PaperMC/Paper/blob/main/paper-api/LICENCE.txt) is GPL-3.0. Compile-only configuration establishes that the API classes are not bundled, but does not by itself resolve whether plugin linking creates distribution obligations. Preserve MIT on DOAL's original source and do not describe the entire runtime/plugin combination as MIT-only. Confirm the Paper plugin's distribution treatment with the upstream project or an appropriate licensing review before declaring binary distribution fully cleared. No plugin code or feature has been removed or relicensed during this preparation.
+
+[Forge's license](https://github.com/MinecraftForge/MinecraftForge/blob/1.20.x/LICENSE.txt) explicitly addresses ordinary mod linkage under LGPL-2.1. [NeoForge](https://github.com/neoforged/NeoForge/blob/1.21.1/LICENSE.txt) uses LGPL-2.1, and [Fabric Loader](https://github.com/FabricMC/fabric-loader/blob/master/LICENSE) uses Apache-2.0. These runtime projects retain their own terms. Their server binaries, mappings and associated Minecraft content are not licensed by DOAL's MIT notice.
 
 ## Assets
 
-SpritePilot's upstream items page explicitly declares CC0. Modrinth's project API declares Item Sprites CC0-1.0. Existing attribution is retained. These declarations describe the upstream claims and do not establish rights in any underlying Minecraft-derived artwork beyond what the upstream creator can grant. Clarify provenance before representing the entire application as cleared for public distribution.
+SpritePilot's upstream items page explicitly declares CC0. Modrinth's project API declares Item Sprites CC0-1.0. All 12 included Item Sprites PNGs match the checksum-verified upstream version 0.0.3 archive byte-for-byte. Existing attribution is retained. These declarations describe the upstream claims and do not establish rights in any underlying Minecraft-derived artwork beyond what the upstream creator can grant.
 
 The maintainer confirmed that the dog logo was generated with ChatGPT and supplied it for use in the project. The PNG and derived ICO are distributed with the MIT-licensed project. This records the supplied provenance and does not claim that AI-generated artwork has exclusive copyright protection. No asset or application feature has been removed.
 
@@ -24,4 +30,4 @@ Release packaging includes an upstream Squirrel loading GIF and helper binaries.
 
 ## Release gate
 
-Before making the repository public, review inherited runtime notices and confirm source ownership. Generate a fresh dependency inventory after lockfile changes and inspect the actual packaged archives. Retain all third-party terms alongside the MIT project license.
+Inherited installer notices have been added to the runtime notice bundle. The Paper API linking question remains open. Generate a fresh dependency inventory after lockfile changes and inspect the actual packaged archives. Retain all third-party terms alongside the MIT project license and review the rights of any future contributions.

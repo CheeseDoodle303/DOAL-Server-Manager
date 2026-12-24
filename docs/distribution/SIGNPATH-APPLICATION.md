@@ -10,7 +10,7 @@ Status is prepared, not submitted. No subscription, certificate or eligibility a
 | Contact name and email | Awaiting explicit maintainer approval. Do not infer a legal identity from Git metadata. |
 | Description | Electron desktop application for managing local and remote Minecraft servers, with account permissions, server operations, backups, software management, remote connections and optional Companion and Discord integrations. |
 | Primary platform | Windows x64 |
-| License | MIT for DOAL-owned source, with separately licensed third-party components and assets. The maintainer confirmed the dog logo was generated with ChatGPT. |
+| License | MIT for DOAL-owned source, with separately licensed third-party components and assets. Paper API linking obligations remain under review. The maintainer confirmed the dog logo was generated with ChatGPT. |
 | Releases | Windows installers and portable ZIPs through 1.0.4. Currently unsigned. |
 | Current visibility | Private. Public launch is pending audit decisions and licensing confirmation. |
 | Reputation | At review time, GitHub reported zero stars and zero forks. No download, adoption or popularity claim is made. |
@@ -23,7 +23,7 @@ We request consideration for free open-source Windows code signing for DOAL Serv
 
 ## Submission prerequisites and owner actions
 
-The owner must confirm the contact identity, permission to send it, source and asset rights, proposed signing roles, MFA status and agreement to the provider's terms. Public visibility also requires an explicit decision about the personal commit email in history. No history rewrite or visibility change has been performed.
+The owner must confirm the contact identity, permission to send it, proposed signing roles, MFA status and agreement to the provider's terms. Logo provenance has been confirmed and the declared third-party licenses have been reviewed. Public visibility also requires a decision about the personal commit email in history. No history rewrite or visibility change has been performed.
 
 SignPath account access, email verification, GitHub App authorization, organization/project setup, certificate selection and manual signing approval require the maintainer's account. No purchase is needed for this application. Acceptance remains at the Foundation's discretion.
 

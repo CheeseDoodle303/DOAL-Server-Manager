@@ -1,3 +1,12 @@
+Google Error Prone annotations 2.27.0
+
+Bundled transitively with Gson in the Paper/Purpur Companion.
+Licensed under the Apache License, Version 2.0. The complete Apache-2.0
+license text is included below with the other Apache-licensed components.
+Upstream source and licensing: https://github.com/google/error-prone
+
+--------------------
+
 React
 
 MIT License

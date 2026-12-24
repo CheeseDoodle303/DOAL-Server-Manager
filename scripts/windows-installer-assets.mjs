@@ -117,10 +117,15 @@ try {
       }
       Test-Image $bytes $asset.Kind
       $sha = [Security.Cryptography.SHA256]::Create()
-      try { $digest = [BitConverter]::ToString($sha.ComputeHash($bytes)).Replace('-', '') }
+      try {
+        $digest = [BitConverter]::ToString($sha.ComputeHash($bytes)).Replace('-', '')
+        if ($env:DOAL_ASSET_MATCH -eq '1') {
+          $sourceDigest = [BitConverter]::ToString($sha.ComputeHash([IO.File]::ReadAllBytes($asset.Source))).Replace('-', '')
+        }
+      }
       finally { $sha.Dispose() }
       Write-Output "$($asset.Entry) SHA-256 $digest"
-      if ($env:DOAL_ASSET_MATCH -eq '1' -and $digest -ne (Get-FileHash -Algorithm SHA256 -LiteralPath $asset.Source).Hash) {
+      if ($env:DOAL_ASSET_MATCH -eq '1' -and $digest -ne $sourceDigest) {
         throw "$($asset.Entry) differs from the checked source asset."
       }
     } catch {

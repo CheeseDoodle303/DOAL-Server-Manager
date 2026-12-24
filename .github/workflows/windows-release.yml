@@ -65,6 +65,7 @@ jobs:
           $env:JAVA_HOME=$env:JAVA_HOME_25_X64
           node scripts/build-ci-companions.mjs
           if ($LASTEXITCODE) { throw 'Fabric Companion failed' }
+          "JAVA_HOME=$env:JAVA_HOME_21_X64" >> $env:GITHUB_ENV
       - name: Require all Companion outputs
         run: |
           @(

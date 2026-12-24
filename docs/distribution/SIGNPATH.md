@@ -10,6 +10,8 @@ Install the SignPath GitHub App with access to this repository and link GitHub a
 
 Set repository variables SIGNPATH_ORGANIZATION_ID, SIGNPATH_PROJECT_SLUG, SIGNPATH_POLICY_SLUG and SIGNPATH_CERT_SHA256. Independently confirm the certificate's SHA-256 fingerprint with the provider. Store only the scoped submitter token in the SIGNPATH_API_TOKEN environment secret. Never commit tokens or private keys.
 
+The older make-signed-windows.ps1 script is a separate certificate-store signing route. It is not the Foundation workflow and must not be used to sign upstream runtime files with a Foundation identity.
+
 Configure the signpath-release GitHub environment with the maintainer as required reviewer and appropriate protected release branches/tags. Keep mandatory manual approval enabled in the SignPath policy. Each build makes two signing requests, so both require approval. All preceding jobs must use GitHub-hosted runners. Review contributions, workflow changes and dependency updates before signing.
 
 ## Validation
