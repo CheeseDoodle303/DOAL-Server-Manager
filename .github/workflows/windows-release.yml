@@ -57,6 +57,7 @@ jobs:
       - uses: gradle/actions/setup-gradle@ed408507eac070d1f99cc633dbcf757c94c7933a
         with:
           gradle-version: '8.7'
+          cache-disabled: true
       - name: Build Paper and Forge Companions
         run: |
           "DOAL_GRADLE_87=$(Split-Path (Split-Path (Get-Command gradle).Source))" >> $env:GITHUB_ENV
@@ -68,6 +69,7 @@ jobs:
       - uses: gradle/actions/setup-gradle@ed408507eac070d1f99cc633dbcf757c94c7933a
         with:
           gradle-version: '8.10.2'
+          cache-disabled: true
       - name: Build NeoForge and Fabric Companions
         run: |
           "DOAL_GRADLE_8102=$(Split-Path (Split-Path (Get-Command gradle).Source))" >> $env:GITHUB_ENV
