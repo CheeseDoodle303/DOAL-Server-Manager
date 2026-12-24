@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.4 - Remove window menus
+
+- Remove native menus from every window at creation, preserving the Windows title bar and DOAL navigation.
+
+
 ## 1.0.3 - Desktop menu fix
 
 - Removed the default Electron menu bar from DOAL windows. Pressing Alt no longer reveals it.

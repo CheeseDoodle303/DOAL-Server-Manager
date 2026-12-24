@@ -33,6 +33,13 @@ import {
 import { companionEvent, inventoryActions, inventoryMode, parseSnapshot, validAction } from './companion';
 import { createGunzip, inflateRawSync } from 'node:zlib';
 import { app, BrowserWindow, Menu, dialog, ipcMain as electronIpc, shell, safeStorage } from 'electron';
+// Apply before any window is created, including startup and recreated windows.
+Menu.setApplicationMenu(null);
+app.on('browser-window-created', (_event, win) => {
+  win.removeMenu();
+  win.setMenuBarVisibility(false);
+});
+
 import { pathToFileURL } from 'node:url';
 import { accountAction, captureAccountSession, currentAccount, recordServerAction, remoteAccounts, withRemoteAccount } from './accountBridge';
 import { authorizeDesktop, filterCompanion, serverPermission } from './desktopAuthorization';
@@ -6141,6 +6148,7 @@ const createWindow = () => {
     },
   });
 
+  mainWindow.removeMenu();
   mainWindow.setMenuBarVisibility(false);
 
   const entry = path.join(__dirname, '../renderer', MAIN_WINDOW_VITE_NAME, 'index.html');

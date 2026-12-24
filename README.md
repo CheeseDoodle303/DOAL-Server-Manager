@@ -31,7 +31,7 @@ DOAL is a Windows desktop application for running Minecraft Java Edition servers
 
 ## Download and install
 
-DOAL 1.0.3 is available as an unsigned Windows x64 prerelease. Access requires a GitHub account with permission to this private repository. Extract the portable archive before running `doal.exe`. [Release notes](https://github.com/CheeseDoodle303/DOAL-Server-Manager/releases/tag/v1.0.3) ? [Windows installer](https://github.com/CheeseDoodle303/DOAL-Server-Manager/releases/download/v1.0.3/DOAL-1.0.3-windows-x64-setup.exe) ? [Portable ZIP](https://github.com/CheeseDoodle303/DOAL-Server-Manager/releases/download/v1.0.3/DOAL-1.0.3-windows-x64-portable.zip) ? [SHA-256 checksums](https://github.com/CheeseDoodle303/DOAL-Server-Manager/releases/download/v1.0.3/SHA256SUMS.txt)
+DOAL 1.0.4 is available as an unsigned Windows x64 prerelease. Access requires a GitHub account with permission to this private repository. Extract the portable archive before running `doal.exe`. [Release notes](https://github.com/CheeseDoodle303/DOAL-Server-Manager/releases/tag/v1.0.4) ? [Windows installer](https://github.com/CheeseDoodle303/DOAL-Server-Manager/releases/download/v1.0.4/DOAL-1.0.4-windows-x64-setup.exe) ? [Portable ZIP](https://github.com/CheeseDoodle303/DOAL-Server-Manager/releases/download/v1.0.4/DOAL-1.0.4-windows-x64-portable.zip) ? [SHA-256 checksums](https://github.com/CheeseDoodle303/DOAL-Server-Manager/releases/download/v1.0.4/SHA256SUMS.txt)
 
 Use a 64-bit Windows desktop supported by the Electron runtime, a Java runtime compatible with the chosen Minecraft server, and enough RAM and disk space for the server and its backups. Internet access is needed for provider downloads, external integrations and a configured update service.
 
@@ -39,7 +39,7 @@ Use a 64-bit Windows desktop supported by the Electron runtime, a Java runtime c
 2. Check the signature with `Get-AuthenticodeSignature -LiteralPath "<installer path>"`. Follow your organization’s Windows policy and the release notes. Unsigned prereleases may be blocked by Windows Application Control.
 3. Run Setup. On first launch, create the local owner account. For an upgrade, keep the existing DOAL profile and server registrations. Back up worlds and keep an encrypted copy of application data before upgrading.
 
-The 1.0.1 Setup.exe has a known splash-window decoding defect. Use the 1.0.3 download above. [Changelog](CHANGELOG.md)
+The 1.0.1 Setup.exe has a known splash-window decoding defect. Use the 1.0.4 download above. [Changelog](CHANGELOG.md)
 
 ## Quick start
 
