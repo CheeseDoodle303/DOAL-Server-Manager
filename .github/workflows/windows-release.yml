@@ -199,9 +199,17 @@ jobs:
           ./scripts/verify-signpath.ps1 -Files "out/signed-installer/$name",'out/doal-win32-x64/doal.exe'
           Copy-Item -LiteralPath "out/signed-installer/$name" -Destination "out/make/squirrel.windows/x64/$name"
       - name: Test packaged application and collect final checksums
+        env:
+          VERIFY_PORTABLE: ${{ !inputs.sign }}
         run: |
           node tests/startup.cjs
           if ($LASTEXITCODE) { throw 'Packaged startup failed' }
+          if ($env:VERIFY_PORTABLE -eq 'true') {
+            $env:DOAL_ARTIFACT_ROOT='out/portable-roundtrip'
+            node tests/startup.cjs
+            if ($LASTEXITCODE) { throw 'Extracted portable startup failed' }
+            $env:DOAL_ARTIFACT_ROOT='out'
+          }
           node scripts/collect-windows-release.cjs
           if ($LASTEXITCODE) { throw 'Release collection failed' }
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02

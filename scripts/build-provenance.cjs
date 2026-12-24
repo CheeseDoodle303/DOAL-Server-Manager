@@ -28,6 +28,7 @@ exports.writeBuildProvenance = async function (output, artifacts, artifactRoot) 
   let reproducibility = null;
   try { reproducibility = JSON.parse(await fs.readFile(path.join(artifactRoot, 'REPRODUCIBILITY.json'), 'utf8')); }
   catch (error) { if (error.code !== 'ENOENT') throw error; }
+  if (reproducibility?.sourceCommit !== sourceCommit) reproducibility = null;
   const pkg = JSON.parse(await fs.readFile('package.json', 'utf8'));
   const runId = process.env.GITHUB_RUN_ID;
   const repository = process.env.GITHUB_REPOSITORY || 'CheeseDoodle303/DOAL-Server-Manager';

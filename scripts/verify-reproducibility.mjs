@@ -3,6 +3,8 @@ import {createReadStream} from 'node:fs';
 import path from 'node:path';
 import {createHash} from 'node:crypto';
 import {spawnSync} from 'node:child_process';
+import portable from './reproducible-portable.cjs';
+import extract from '@electron-internal/extract-zip';
 
 const output = path.resolve(process.env.DOAL_ARTIFACT_ROOT || 'out');
 const second = path.join(output, 'reproduction');
@@ -54,6 +56,18 @@ const after = await snapshot(path.join(second, 'doal-win32-x64'));
 const changedPayloads = [...new Set([...Object.keys(before), ...Object.keys(after)])].filter(file => before[file] !== after[file]);
 const secondInstaller = await digest(path.join(second, 'make/squirrel.windows/x64', 'doal-' + version + ' Setup.exe'));
 const secondPackage = await digest(path.join(second, 'make/squirrel.windows/x64', 'doal-' + version + '-full.nupkg'));
+const sourceDateEpoch = Number(process.env.SOURCE_DATE_EPOCH);
+const firstPortable = path.join(output, 'reproduction-first-portable.zip');
+const secondPortable = path.join(second, 'reproduction-second-portable.zip');
+await portable.createPortableArchive(path.join(output, 'doal-win32-x64'), firstPortable, sourceDateEpoch);
+await portable.createPortableArchive(path.join(second, 'doal-win32-x64'), secondPortable, sourceDateEpoch);
+const portableHashes = {first: await digest(firstPortable), second: await digest(secondPortable)};
+portableHashes.identical = portableHashes.first === portableHashes.second;
+const roundTrip = path.join(output, 'portable-roundtrip');
+await fs.mkdir(roundTrip, {recursive: true});
+await extract(firstPortable, {dir: roundTrip});
+const extracted = await snapshot(path.join(roundTrip, 'doal-win32-x64'));
+const portableRoundTrip = [...new Set([...Object.keys(before), ...Object.keys(extracted)])].every(file => before[file] === extracted[file]);
 const report = {
   sourceCommit: process.env.GITHUB_SHA || null,
   sourceDateEpoch: process.env.SOURCE_DATE_EPOCH || null,
@@ -62,8 +76,10 @@ const report = {
   packagedPayloads: {files: Object.keys(before).length, first: before, second: after, changed: changedPayloads},
   installer: {first: firstInstaller, second: secondInstaller, identical: firstInstaller === secondInstaller},
   squirrelPackage: {first: firstPackage, second: secondPackage, identical: firstPackage === secondPackage},
+  portableArchive: portableHashes,
+  portableRoundTrip,
 };
 await fs.writeFile(path.join(output, 'REPRODUCIBILITY.json'), JSON.stringify(report, null, 2) + '\n');
-if (changedPayloads.length || jarResults.some(file => file.first !== file.second)) throw Error('Unsigned application payloads are not reproducible. See REPRODUCIBILITY.json.');
+if (changedPayloads.length || jarResults.some(file => file.first !== file.second) || !portableHashes.identical || !portableRoundTrip) throw Error('Unsigned application payloads or portable archives are not reproducible. See REPRODUCIBILITY.json.');
 console.log('All Companion and packaged application file hashes match across two builds.');
 console.log('Installer identical:', report.installer.identical, 'Squirrel package identical:', report.squirrelPackage.identical);

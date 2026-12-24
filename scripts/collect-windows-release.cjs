@@ -32,7 +32,15 @@ async function collect() {
   const portable = 'DOAL-' + version + '-windows-x64-portable.zip';
   const setup = 'DOAL-' + version + '-windows-x64-setup.exe';
   await fs.copyFile(path.join(installerFolder, 'doal-' + version + ' Setup.exe'), path.join(output, setup));
-  run('tar.exe', ['-a', '-c', '-f', path.join(output, portable), '-C', artifactRoot, path.basename(appFolder)]);
+  const sourceDateEpoch = Number(run('git', ['show', '-s', '--format=%ct', 'HEAD']));
+  await require('./reproducible-portable.cjs').createPortableArchive(appFolder, path.join(output, portable), sourceDateEpoch);
+  try {
+    const reproduction = JSON.parse(await fs.readFile(path.join(artifactRoot, 'REPRODUCIBILITY.json'), 'utf8'));
+    if (reproduction.sourceCommit === commit && reproduction.portableArchive &&
+        reproduction.portableArchive.first !== await hash(path.join(output, portable))) {
+      throw Error('Final portable archive differs from the verified reproducibility result.');
+    }
+  } catch (error) { if (error.code !== 'ENOENT') throw error; }
   const entries = run('tar.exe', ['-t', '-f', path.join(output, portable)]).split(/\r?\n/);
   assert(entries.includes('doal-win32-x64/doal.exe'), 'Portable executable is missing.');
   assert(entries.includes('doal-win32-x64/resources/THIRD-PARTY-LICENSES.txt'), 'Portable notices are missing.');
