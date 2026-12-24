@@ -32,7 +32,7 @@ import {
 } from './launch';
 import { companionEvent, inventoryActions, inventoryMode, parseSnapshot, validAction } from './companion';
 import { createGunzip, inflateRawSync } from 'node:zlib';
-import { app, BrowserWindow, dialog, ipcMain as electronIpc, shell, safeStorage } from 'electron';
+import { app, BrowserWindow, Menu, dialog, ipcMain as electronIpc, shell, safeStorage } from 'electron';
 import { pathToFileURL } from 'node:url';
 import { accountAction, captureAccountSession, currentAccount, recordServerAction, remoteAccounts, withRemoteAccount } from './accountBridge';
 import { authorizeDesktop, filterCompanion, serverPermission } from './desktopAuthorization';
@@ -6126,6 +6126,7 @@ ipcMain.handle('discord:manage',async(_,id:string,action:string,c:Relay,token:st
 ipcMain.handle('desktop:settings',(e,action,settings)=>desktop.action(BrowserWindow.fromWebContents(e.sender)!,action,settings))
 const createWindow = () => {
   const mainWindow = new BrowserWindow({
+    autoHideMenuBar: true,
     backgroundColor: '#151618',
     width: 1200,
     height: 800,
@@ -6139,6 +6140,8 @@ const createWindow = () => {
       sandbox: true,
     },
   });
+
+  mainWindow.setMenuBarVisibility(false);
 
   const entry = path.join(__dirname, '../renderer', MAIN_WINDOW_VITE_NAME, 'index.html');
   let startupRetry = 0;
@@ -6191,6 +6194,8 @@ const createWindow = () => {
 };
 
 app.whenReady().then(async() => {
+  // Remove the menu itself so Alt cannot reveal it.
+  Menu.setApplicationMenu(null);
   if (!primaryInstance) return;
   if(process.platform==='win32')app.setAppUserModelId('com.squirrel.doal.doal');
   const initialized=await Promise.allSettled([desktop.init(),scheduler.init(),relay.init(),initConnectivity(),operations.init(),webhooks.init()])

@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.3 - Desktop menu fix
+
+- Removed the default Electron menu bar from DOAL windows. Pressing Alt no longer reveals it.
+
 ## 1.0.2 — Windows installer hotfix
 
 - Re-encoded the existing DOAL dog logo as a seven-size Windows ICO using bitmap frames compatible with Squirrel's WPF splash window.
