@@ -1,0 +1,63 @@
+name: Windows Setup lifecycle
+on:
+  workflow_dispatch:
+    inputs:
+      asset:
+        description: GitHub release asset ID
+        required: true
+      sha256:
+        description: Expected installer SHA-256
+        required: true
+permissions:
+  contents: read
+jobs:
+  install:
+    runs-on: windows-2022
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Download and verify installer
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ASSET: ${{ inputs.asset }}
+          EXPECTED: ${{ inputs.sha256 }}
+        run: |
+          if ($env:ASSET -notmatch '^\d+$') { throw 'Invalid asset ID' }
+          gh api "repos/$env:GITHUB_REPOSITORY/releases/assets/$env:ASSET" -H 'Accept: application/octet-stream' > Setup.exe
+          if ($LASTEXITCODE -or (Get-FileHash Setup.exe).Hash -ne $env:EXPECTED) { throw 'Installer verification failed' }
+      - name: Install, verify shortcuts and startup, uninstall
+        run: |
+          $version = (Get-Content package.json -Raw | ConvertFrom-Json).version
+          $root = "$env:LOCALAPPDATA\doal"
+          $app = "$root\app-$version\doal.exe"
+          $update = "$root\Update.exe"
+          $key = 'HKCU:\Software\Microsoft\Windows\CurrentVersion\Uninstall\doal'
+          $shell = New-Object -ComObject WScript.Shell
+          function Get-DoalLinks($folder) {
+            Get-ChildItem ([Environment]::GetFolderPath($folder)) -Recurse -Filter *.lnk | Where-Object {
+              $link = $shell.CreateShortcut($_.FullName)
+              $link.TargetPath -eq $update -and $link.Arguments -match 'doal\.exe'
+            }
+          }
+          if ((Test-Path $root) -or (Test-Path $key)) { throw 'Expected a clean runner' }
+          $setup = Start-Process .\Setup.exe -PassThru
+          if (!$setup.WaitForExit(120000) -or $setup.ExitCode) { throw 'Setup failed' }
+          Start-Sleep 8
+          if (!(Test-Path $app) -or !(Test-Path $key)) { throw 'Install missing' }
+          foreach ($folder in 'DesktopDirectory','StartMenu') {
+            if (!(Get-DoalLinks $folder)) { throw "Missing shortcut in $folder" }
+          }
+          Write-Host 'Install and both shortcuts verified'
+          Get-Process doal -ErrorAction SilentlyContinue | Where-Object Path -eq $app | Stop-Process
+          $env:DOAL_ARTIFACT_ROOT = "$env:RUNNER_TEMP\installed"
+          New-Item -ItemType Directory $env:DOAL_ARTIFACT_ROOT
+          New-Item -ItemType Junction "$env:DOAL_ARTIFACT_ROOT\doal-win32-x64" -Target (Split-Path $app)
+          node tests/startup.cjs
+          if ($LASTEXITCODE) { throw 'Startup failed' }
+          $remove = Start-Process $update -ArgumentList '--uninstall','--silent' -PassThru
+          if (!$remove.WaitForExit(90000) -or $remove.ExitCode) { throw 'Uninstall failed' }
+          Start-Sleep 5
+          if ((Test-Path $app) -or (Test-Path $key) -or (Get-DoalLinks DesktopDirectory) -or (Get-DoalLinks StartMenu)) { throw 'Uninstall incomplete' }
+          Write-Host 'Uninstall verified'
