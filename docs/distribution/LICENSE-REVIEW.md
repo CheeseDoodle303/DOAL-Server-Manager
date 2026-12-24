@@ -20,6 +20,8 @@ The [Java inventory](java-license-inventory.json) separately records 348 compone
 
 NeoForm's POM declares no redistribution permission. Its mapping/build artifacts remain external inputs. The build now checks every Companion archive for unreviewed classes, nested binaries and mapping files before packaging. No Minecraft server, loader runtime, NeoForm artifact or unreviewed dependency is added to a Companion archive by this preparation. This check verifies the observed contents and does not resolve Paper API linking obligations.
 
+Official source archives for six Mojang inputs were also inspected without finding an open-source grant in their source headers. Patchy source retrieval returned 404. Public source availability alone is insufficient to establish redistribution rights. Those inputs remain excluded from the distributed Companions.
+
 Gradle cache upload and restore are disabled for the release workflow because those caches can contain restricted Minecraft/NeoForm inputs. Release artifacts contain only the reviewed application outputs and metadata. Do not publish raw Gradle caches or build workspaces.
 
 [Paper's API license](https://github.com/PaperMC/Paper/blob/main/paper-api/LICENCE.txt) is GPL-3.0. Compile-only configuration establishes that the API classes are not bundled, but does not by itself resolve whether plugin linking creates distribution obligations. Preserve MIT on DOAL's original source and do not describe the entire runtime/plugin combination as MIT-only. Confirm the Paper plugin's distribution treatment with the upstream project or an appropriate licensing review before declaring binary distribution fully cleared. No plugin code or feature has been removed or relicensed during this preparation.

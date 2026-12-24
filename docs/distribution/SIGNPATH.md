@@ -34,6 +34,14 @@ Documentation was prepared from [SignPath's GitHub integration](https://docs.sig
 
 ## Verified unsigned build
 
+[Automatic push build 51544576344](https://github.com/CheeseDoodle303/DOAL-Server-Manager/actions/runs/51544576344) passed on source commit 556d4b3937ed6bbf10427a350c8548f687aeffda. It passed TypeScript and all 140 tests, compiled all four Companions from verified inputs, packaged Electron, built the installer, and passed startup/account setup/restart checks for both the original packaged application and the extracted portable application. Final checksums, source provenance and unsigned build artifacts were uploaded. This verifies automatic builds without a manual dispatch.
+
+Two builds on that runner produced byte-identical results for all four Companion JARs, all 80 packaged application files and the complete portable ZIP. Both ZIPs had SHA-256 a994d22064e128fac53e68559b4cc7acce9df790cdf624f92f7923146d0053d4, and extracted contents matched the original payload. The complete Squirrel installer and nupkg were **not byte-identical**. Their container nondeterminism remains unresolved; the result establishes reproducible application and portable payloads on the same runner, not fully reproducible installers or cross-machine builds. The uploaded REPRODUCIBILITY.json records both successes and differences.
+
+Signing was disabled and no SignPath request was submitted. Hosted startup tests do not replace installation testing with Windows 11 Smart App Control. The existing unsigned 1.0.4 installer remains subject to the previously observed block. No security setting was disabled and no replacement release was published.
+
+### Earlier baseline
+
 [GitHub Actions run 51533655579](https://github.com/CheeseDoodle303/DOAL-Server-Manager/actions/runs/51533655579) passed on source commit 4b6f754. It installed locked npm dependencies, passed TypeScript and all 137 regression tests, compiled all four Companions, packaged Electron, built and validated the Windows installer, passed isolated packaged startup/account setup/restart tests, collected checksums and uploaded unsigned artifacts. The earlier run exposed a PowerShell module availability issue in asset hashing, which was corrected using the existing .NET SHA-256 API. The successful rerun also completed Gradle cache cleanup.
 
 Signing steps were intentionally skipped. This result demonstrates the unsigned source-build path. It does not demonstrate a SignPath signature, Foundation approval, or Windows 11 Smart App Control installation compatibility. No new GitHub release was published.

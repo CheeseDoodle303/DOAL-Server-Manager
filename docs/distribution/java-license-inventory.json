@@ -528,21 +528,42 @@
     "licenses": [],
     "status": "No open-source redistribution grant established by this audit and external input only",
     "scope": "Java build input. distribution scope reviewed separately",
-    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+    "distribution": "External build or runtime input; not included in reviewed Companion archives",
+    "sourceReview": {
+      "url": "https://libraries.minecraft.net/com/mojang/authlib/4.0.43/authlib-4.0.43-sources.jar",
+      "httpStatus": 200,
+      "filesInspected": 79,
+      "licenseGrantHeaderFound": false,
+      "observedArchiveSha256": "b079e67a758cd30098df8b034fd9da743f2f8297e9530757ac00c234cea911f2"
+    }
   },
   {
     "component": "com.mojang:authlib:6.0.54",
     "licenses": [],
     "status": "No open-source redistribution grant established by this audit and external input only",
     "scope": "Java build input. distribution scope reviewed separately",
-    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+    "distribution": "External build or runtime input; not included in reviewed Companion archives",
+    "sourceReview": {
+      "url": "https://libraries.minecraft.net/com/mojang/authlib/6.0.54/authlib-6.0.54-sources.jar",
+      "httpStatus": 200,
+      "filesInspected": 65,
+      "licenseGrantHeaderFound": false,
+      "observedArchiveSha256": "78bbd4e7efa2962a0075732df90666f68271a56edb54bc6860e3d1940c1b90af"
+    }
   },
   {
     "component": "com.mojang:blocklist:1.0.10",
     "licenses": [],
     "status": "No open-source redistribution grant established by this audit and external input only",
     "scope": "Java build input. distribution scope reviewed separately",
-    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+    "distribution": "External build or runtime input; not included in reviewed Companion archives",
+    "sourceReview": {
+      "url": "https://libraries.minecraft.net/com/mojang/blocklist/1.0.10/blocklist-1.0.10-sources.jar",
+      "httpStatus": 200,
+      "filesInspected": 1,
+      "licenseGrantHeaderFound": false,
+      "observedArchiveSha256": "03cddb055835403bb06be6d6db23fdfc94f16c9da7d6f3b83dca4490d71beaf3"
+    }
   },
   {
     "component": "com.mojang:brigadier:1.1.8",
@@ -613,28 +634,55 @@
     "licenses": [],
     "status": "No open-source redistribution grant established by this audit and external input only",
     "scope": "Java build input. distribution scope reviewed separately",
-    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+    "distribution": "External build or runtime input; not included in reviewed Companion archives",
+    "sourceReview": {
+      "url": "https://libraries.minecraft.net/com/mojang/logging/1.1.1/logging-1.1.1-sources.jar",
+      "httpStatus": 200,
+      "filesInspected": 9,
+      "licenseGrantHeaderFound": false,
+      "observedArchiveSha256": "edd3a3f7331d169e844fdb523fc7c922bb0dff0d6d7396b1e03a535b906c87a9"
+    }
   },
   {
     "component": "com.mojang:logging:1.2.7",
     "licenses": [],
     "status": "No open-source redistribution grant established by this audit and external input only",
     "scope": "Java build input. distribution scope reviewed separately",
-    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+    "distribution": "External build or runtime input; not included in reviewed Companion archives",
+    "sourceReview": {
+      "url": "https://libraries.minecraft.net/com/mojang/logging/1.2.7/logging-1.2.7-sources.jar",
+      "httpStatus": 200,
+      "filesInspected": 9,
+      "licenseGrantHeaderFound": false,
+      "observedArchiveSha256": "294c6e275e3b01b7532e9da6db4be60119d434fbd30e65e3041e945c9e39cad3"
+    }
   },
   {
     "component": "com.mojang:patchy:2.2.10",
     "licenses": [],
     "status": "No open-source redistribution grant established by this audit and external input only",
     "scope": "Java build input. distribution scope reviewed separately",
-    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+    "distribution": "External build or runtime input; not included in reviewed Companion archives",
+    "sourceReview": {
+      "url": "https://libraries.minecraft.net/com/mojang/patchy/2.2.10/patchy-2.2.10-sources.jar",
+      "httpStatus": 404,
+      "filesInspected": 0,
+      "licenseGrantHeaderFound": false
+    }
   },
   {
     "component": "com.mojang:text2speech:1.17.9",
     "licenses": [],
     "status": "No open-source redistribution grant established by this audit and external input only",
     "scope": "Java build input. distribution scope reviewed separately",
-    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+    "distribution": "External build or runtime input; not included in reviewed Companion archives",
+    "sourceReview": {
+      "url": "https://libraries.minecraft.net/com/mojang/text2speech/1.17.9/text2speech-1.17.9-sources.jar",
+      "httpStatus": 200,
+      "filesInspected": 5,
+      "licenseGrantHeaderFound": false,
+      "observedArchiveSha256": "0eda6eb2346567d34820e6aeea7f15c827fbed0a5bc501692fa8bab35badb2fe"
+    }
   },
   {
     "component": "commons-codec:commons-codec:1.11",
