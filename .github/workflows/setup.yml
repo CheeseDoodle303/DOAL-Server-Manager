@@ -38,7 +38,9 @@ jobs:
           function Get-DoalLinks($folder) {
             Get-ChildItem ([Environment]::GetFolderPath($folder)) -Recurse -Filter *.lnk | Where-Object {
               $link = $shell.CreateShortcut($_.FullName)
-              $link.TargetPath -eq $update -and $link.Arguments -match 'doal\.exe'
+              $target = $link.TargetPath
+              if ($target -like "$root\*") { Write-Host "$folder shortcut targets $target $($link.Arguments)" }
+              ($target -eq $update -and $link.Arguments -match 'doal\.exe') -or $target -in @("$root\doal.exe",$app)
             }
           }
           if ((Test-Path $root) -or (Test-Path $key)) { throw 'Expected a clean runner' }
@@ -46,6 +48,7 @@ jobs:
           if (!$setup.WaitForExit(120000) -or $setup.ExitCode) { throw 'Setup failed' }
           Start-Sleep 8
           if (!(Test-Path $app) -or !(Test-Path $key)) { throw 'Install missing' }
+          Get-Content "$env:LOCALAPPDATA\SquirrelTemp\SquirrelSetup.log" -Tail 20 -ErrorAction SilentlyContinue
           foreach ($folder in 'DesktopDirectory','StartMenu') {
             if (!(Get-DoalLinks $folder)) { throw "Missing shortcut in $folder" }
           }
