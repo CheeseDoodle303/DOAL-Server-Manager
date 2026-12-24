@@ -1,11 +1,13 @@
 # Changelog
 
-## 1.0.2 ? Windows installer hotfix
+## 1.0.2 — Windows installer hotfix
 
 - Re-encoded the existing DOAL dog logo as a seven-size Windows ICO using bitmap frames compatible with Squirrel's WPF splash window.
 - Pin Squirrel's original loading GIF and validate both images with Windows WPF before making the installer and after reading them back from Setup.exe.
 
 ## 1.0.1 — Release 13 prerelease
+
+**Known Windows installer defect.** Setup can crash while decoding the splash icon. Use the 1.0.2 installer.
 
 - Added Windows startup and preload recovery, branded startup and failure screens, and support-report export.
 - Expanded account, invitation, session and server-role controls. Added remembered remote enrollment with encrypted transport, controlled file transfers, relay provisioning and reconnection.
