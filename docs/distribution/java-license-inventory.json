@@ -1,0 +1,3996 @@
+[
+  {
+    "component": "ca.weblite:java-objc-bridge:1.1",
+    "licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "com.electronwill.night-config:core:3.6.4",
+    "licenses": [
+      {
+        "name": "GNU Lesser General Public License v3.0",
+        "url": "https://www.gnu.org/licenses/lgpl-3.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "com.electronwill.night-config:core:3.8.3",
+    "licenses": [
+      {
+        "name": "GNU Lesser General Public License v3.0",
+        "url": "https://www.gnu.org/licenses/lgpl-3.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "com.electronwill.night-config:toml:3.6.4",
+    "licenses": [
+      {
+        "name": "GNU Lesser General Public License v3.0",
+        "url": "https://www.gnu.org/licenses/lgpl-3.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "com.electronwill.night-config:toml:3.8.3",
+    "licenses": [
+      {
+        "name": "GNU Lesser General Public License v3.0",
+        "url": "https://www.gnu.org/licenses/lgpl-3.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "com.fasterxml.jackson:jackson-bom:2.14.1",
+    "licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "com.fasterxml.jackson:jackson-bom:2.16.0",
+    "licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "com.fasterxml.jackson:jackson-parent:2.14",
+    "licenses": [
+      {
+        "name": "The Apache Software License, Version 2.0",
+        "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "com.fasterxml.jackson:jackson-parent:2.16",
+    "licenses": [
+      {
+        "name": "The Apache Software License, Version 2.0",
+        "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "com.fasterxml:oss-parent:48",
+    "licenses": [
+      {
+        "name": "The Apache Software License, Version 2.0",
+        "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "com.fasterxml:oss-parent:56",
+    "licenses": [
+      {
+        "name": "The Apache Software License, Version 2.0",
+        "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "com.github.johnrengelman.shadow:com.github.johnrengelman.shadow.gradle.plugin:8.1.1",
+    "licenses": [],
+    "status": "Declaration requires upstream review",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "com.github.johnrengelman:shadow:8.1.1",
+    "licenses": [],
+    "status": "Declaration requires upstream review",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "com.github.oshi:oshi-core:6.2.2",
+    "licenses": [
+      {
+        "name": "SPDX-License-Identifier: MIT",
+        "url": "https://opensource.org/licenses/MIT"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "com.github.oshi:oshi-core:6.4.10",
+    "licenses": [
+      {
+        "name": "SPDX-License-Identifier: MIT",
+        "url": "https://opensource.org/licenses/MIT"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "com.github.oshi:oshi-parent:6.2.2",
+    "licenses": [
+      {
+        "name": "SPDX-License-Identifier: MIT",
+        "url": "https://opensource.org/licenses/MIT"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "com.github.oshi:oshi-parent:6.4.10",
+    "licenses": [
+      {
+        "name": "SPDX-License-Identifier: MIT",
+        "url": "https://opensource.org/licenses/MIT"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "com.google.code.findbugs:jsr305:3.0.2",
+    "licenses": [
+      {
+        "name": "The Apache Software License, Version 2.0",
+        "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "com.google.code.gson:gson:2.10",
+    "licenses": [
+      {
+        "name": "Apache-2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "com.google.code.gson:gson:2.10.1",
+    "licenses": [
+      {
+        "name": "Apache-2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "com.google.code.gson:gson:2.11.0",
+    "licenses": [
+      {
+        "name": "Apache-2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "Included in Paper Companion"
+  },
+  {
+    "component": "com.google.code.gson:gson-parent:2.10",
+    "licenses": [
+      {
+        "name": "Apache-2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "com.google.code.gson:gson-parent:2.10.1",
+    "licenses": [
+      {
+        "name": "Apache-2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "com.google.code.gson:gson-parent:2.11.0",
+    "licenses": [
+      {
+        "name": "Apache-2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "com.google.errorprone:error_prone_annotations:2.11.0",
+    "licenses": [
+      {
+        "name": "Apache 2.0",
+        "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "com.google.errorprone:error_prone_annotations:2.18.0",
+    "licenses": [
+      {
+        "name": "Apache 2.0",
+        "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "com.google.errorprone:error_prone_annotations:2.27.0",
+    "licenses": [
+      {
+        "name": "Apache 2.0",
+        "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "Included in Paper Companion"
+  },
+  {
+    "component": "com.google.errorprone:error_prone_parent:2.11.0",
+    "licenses": [
+      {
+        "name": "Apache 2.0",
+        "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "com.google.errorprone:error_prone_parent:2.18.0",
+    "licenses": [
+      {
+        "name": "Apache 2.0",
+        "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "com.google.errorprone:error_prone_parent:2.27.0",
+    "licenses": [
+      {
+        "name": "Apache 2.0",
+        "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "com.google.guava:failureaccess:1.0.1",
+    "licenses": [
+      {
+        "name": "The Apache Software License, Version 2.0",
+        "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "com.google.guava:guava:31.1-jre",
+    "licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "com.google.guava:guava:32.1.2-jre",
+    "licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "com.google.guava:guava-parent:26.0-android",
+    "licenses": [
+      {
+        "name": "The Apache Software License, Version 2.0",
+        "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "com.google.guava:guava-parent:31.1-jre",
+    "licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "com.google.guava:guava-parent:32.1.2-jre",
+    "licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "com.google.guava:listenablefuture:9999.0-empty-to-avoid-conflict-with-guava",
+    "licenses": [
+      {
+        "name": "The Apache Software License, Version 2.0",
+        "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "com.google.j2objc:j2objc-annotations:1.3",
+    "licenses": [
+      {
+        "name": "The Apache Software License, Version 2.0",
+        "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "com.google.j2objc:j2objc-annotations:2.8",
+    "licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "com.googlecode.json-simple:json-simple:1.1.1",
+    "licenses": [
+      {
+        "name": "The Apache Software License, Version 2.0",
+        "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "com.ibm.icu:icu4j:71.1",
+    "licenses": [
+      {
+        "name": "Unicode/ICU License",
+        "url": "https://raw.githubusercontent.com/unicode-org/icu/main/icu4c/LICENSE"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "com.ibm.icu:icu4j:73.2",
+    "licenses": [
+      {
+        "name": "Unicode/ICU License",
+        "url": "https://raw.githubusercontent.com/unicode-org/icu/main/icu4c/LICENSE"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "com.machinezoo.noexception:noexception:1.7.1",
+    "licenses": [
+      {
+        "name": "Apache License 2.0",
+        "url": "https://github.com/robertvazan/noexception/blob/master/LICENSE"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "com.mojang:authlib:4.0.43",
+    "licenses": [],
+    "status": "Declaration requires upstream review",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "com.mojang:authlib:6.0.54",
+    "licenses": [],
+    "status": "Declaration requires upstream review",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "com.mojang:blocklist:1.0.10",
+    "licenses": [],
+    "status": "Declaration requires upstream review",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "com.mojang:brigadier:1.1.8",
+    "licenses": [],
+    "status": "Declaration requires upstream review",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "com.mojang:brigadier:1.3.10",
+    "licenses": [],
+    "status": "Declaration requires upstream review",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "com.mojang:datafixerupper:6.0.8",
+    "licenses": [],
+    "status": "Declaration requires upstream review",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "com.mojang:datafixerupper:8.0.16",
+    "licenses": [],
+    "status": "Declaration requires upstream review",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "com.mojang:logging:1.1.1",
+    "licenses": [],
+    "status": "Declaration requires upstream review",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "com.mojang:logging:1.2.7",
+    "licenses": [],
+    "status": "Declaration requires upstream review",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "com.mojang:patchy:2.2.10",
+    "licenses": [],
+    "status": "Declaration requires upstream review",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "com.mojang:text2speech:1.17.9",
+    "licenses": [],
+    "status": "Declaration requires upstream review",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "commons-codec:commons-codec:1.11",
+    "licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "commons-codec:commons-codec:1.15",
+    "licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "commons-codec:commons-codec:1.16.0",
+    "licenses": [
+      {
+        "name": "Apache-2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "commons-io:commons-io:2.11.0",
+    "licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "commons-io:commons-io:2.15.1",
+    "licenses": [
+      {
+        "name": "Apache-2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "commons-logging:commons-logging:1.2",
+    "licenses": [
+      {
+        "name": "The Apache Software License, Version 2.0",
+        "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "cpw.mods:bootstraplauncher:1.1.2",
+    "licenses": [],
+    "status": "Declaration requires upstream review",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "cpw.mods:bootstraplauncher:2.0.2",
+    "licenses": [],
+    "status": "Declaration requires upstream review",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "cpw.mods:modlauncher:10.0.9",
+    "licenses": [],
+    "status": "Declaration requires upstream review",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "cpw.mods:modlauncher:11.0.5",
+    "licenses": [],
+    "status": "Declaration requires upstream review",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "cpw.mods:securejarhandler:2.1.10",
+    "licenses": [],
+    "status": "Declaration requires upstream review",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "cpw.mods:securejarhandler:3.0.8",
+    "licenses": [
+      {
+        "name": "MIT",
+        "url": "https://spdx.org/licenses/MIT"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "de.siegmar:fastcsv:2.2.1",
+    "licenses": [
+      {
+        "name": "MIT License",
+        "url": "https://opensource.org/licenses/MIT"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "gradle.plugin.org.jetbrains.gradle.plugin.idea-ext:gradle-idea-ext:1.2",
+    "licenses": [],
+    "status": "Declaration requires upstream review",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "io.codechicken:DiffPatch:2.0.0.36",
+    "licenses": [
+      {
+        "name": "MIT",
+        "url": "https://raw.githubusercontent.com/TheCBProject/DiffPatch/master/LICENSE.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "io.fabric8:kubernetes-client-bom:5.12.2",
+    "licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "io.fabric8:kubernetes-client-bom:5.12.4",
+    "licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "io.github.llamalad7:mixinextras-neoforge:0.5.0",
+    "licenses": [
+      {
+        "name": "MIT License",
+        "url": "http://www.opensource.org/licenses/mit-license.php"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "io.netty:netty-bom:4.1.104.Final",
+    "licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "io.netty:netty-bom:4.1.86.Final",
+    "licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "io.netty:netty-buffer:4.1.82.Final",
+    "licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "io.netty:netty-buffer:4.1.97.Final",
+    "licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "io.netty:netty-codec:4.1.82.Final",
+    "licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "io.netty:netty-codec:4.1.97.Final",
+    "licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "io.netty:netty-common:4.1.82.Final",
+    "licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "io.netty:netty-common:4.1.97.Final",
+    "licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "io.netty:netty-handler:4.1.82.Final",
+    "licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "io.netty:netty-handler:4.1.97.Final",
+    "licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "io.netty:netty-parent:4.1.82.Final",
+    "licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "io.netty:netty-parent:4.1.97.Final",
+    "licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "io.netty:netty-resolver:4.1.82.Final",
+    "licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "io.netty:netty-resolver:4.1.97.Final",
+    "licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "io.netty:netty-transport:4.1.82.Final",
+    "licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "io.netty:netty-transport:4.1.97.Final",
+    "licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "io.netty:netty-transport-classes-epoll:4.1.82.Final",
+    "licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "io.netty:netty-transport-classes-epoll:4.1.97.Final",
+    "licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "io.netty:netty-transport-native-unix-common:4.1.82.Final",
+    "licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "io.netty:netty-transport-native-unix-common:4.1.97.Final",
+    "licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "io.papermc.paper:paper-api:1.20.4-R0.1-20241030.192207-176",
+    "licenses": [
+      {
+        "name": "GPL-3.0",
+        "url": "https://github.com/PaperMC/Paper/blob/main/paper-api/LICENCE.txt"
+      }
+    ],
+    "status": "Upstream API license reviewed; plugin linking obligations remain open",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "it.unimi.dsi:fastutil:8.3.1",
+    "licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "http://www.apache.org/licenses/LICENSE-2.0.html"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "it.unimi.dsi:fastutil:8.5.12",
+    "licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "http://www.apache.org/licenses/LICENSE-2.0.html"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "it.unimi.dsi:fastutil:8.5.6",
+    "licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "http://www.apache.org/licenses/LICENSE-2.0.html"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "it.unimi.dsi:fastutil:8.5.9",
+    "licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "http://www.apache.org/licenses/LICENSE-2.0.html"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "jakarta.platform:jakarta.jakartaee-bom:9.0.0",
+    "licenses": [
+      {
+        "name": "Eclipse Public License v. 2.0",
+        "url": "https://www.eclipse.org/org/documents/epl-2.0/EPL-2.0.txt"
+      },
+      {
+        "name": "GNU General Public License, version 2 with the GNU Classpath Exception",
+        "url": "https://www.gnu.org/software/classpath/license.html"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "jakarta.platform:jakarta.jakartaee-bom:9.1.0",
+    "licenses": [
+      {
+        "name": "Eclipse Public License v. 2.0",
+        "url": "https://www.eclipse.org/org/documents/epl-2.0/EPL-2.0.txt"
+      },
+      {
+        "name": "GNU General Public License, version 2 with the GNU Classpath Exception",
+        "url": "https://www.gnu.org/software/classpath/license.html"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "jakarta.platform:jakartaee-api-parent:9.0.0",
+    "licenses": [
+      {
+        "name": "Eclipse Public License v. 2.0",
+        "url": "https://www.eclipse.org/org/documents/epl-2.0/EPL-2.0.txt"
+      },
+      {
+        "name": "GNU General Public License, version 2 with the GNU Classpath Exception",
+        "url": "https://www.gnu.org/software/classpath/license.html"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "jakarta.platform:jakartaee-api-parent:9.1.0",
+    "licenses": [
+      {
+        "name": "Eclipse Public License v. 2.0",
+        "url": "https://www.eclipse.org/org/documents/epl-2.0/EPL-2.0.txt"
+      },
+      {
+        "name": "GNU General Public License, version 2 with the GNU Classpath Exception",
+        "url": "https://www.gnu.org/software/classpath/license.html"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "javax.inject:javax.inject:1",
+    "licenses": [
+      {
+        "name": "The Apache Software License, Version 2.0",
+        "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "net.covers1624:Quack:0.4.10.101",
+    "licenses": [
+      {
+        "name": "MIT",
+        "url": "https://raw.githubusercontent.com/covers1624/Quack/master/LICENSE.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "net.fabricmc:sponge-mixin:0.15.2+mixin.0.8.7",
+    "licenses": [
+      {
+        "name": "The MIT License",
+        "url": "https://raw.githubusercontent.com/FabricMC/Mixin/main/LICENSE.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "net.java.dev.jna:jna:5.12.1",
+    "licenses": [
+      {
+        "name": "LGPL-2.1-or-later",
+        "url": "https://www.gnu.org/licenses/old-licenses/lgpl-2.1"
+      },
+      {
+        "name": "Apache-2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "net.java.dev.jna:jna:5.14.0",
+    "licenses": [
+      {
+        "name": "LGPL-2.1-or-later",
+        "url": "https://www.gnu.org/licenses/old-licenses/lgpl-2.1"
+      },
+      {
+        "name": "Apache-2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "net.java.dev.jna:jna-platform:5.12.1",
+    "licenses": [
+      {
+        "name": "LGPL-2.1-or-later",
+        "url": "https://www.gnu.org/licenses/old-licenses/lgpl-2.1"
+      },
+      {
+        "name": "Apache-2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "net.java.dev.jna:jna-platform:5.14.0",
+    "licenses": [
+      {
+        "name": "LGPL-2.1-or-later",
+        "url": "https://www.gnu.org/licenses/old-licenses/lgpl-2.1"
+      },
+      {
+        "name": "Apache-2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "net.java:jvnet-parent:3",
+    "licenses": [],
+    "status": "Declaration requires upstream review",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "net.jodah:typetools:0.6.3",
+    "licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "http://apache.org/licenses/LICENSE-2.0"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "net.kyori:adventure-api:4.16.0",
+    "licenses": [
+      {
+        "name": "The MIT License",
+        "url": "https://opensource.org/licenses/MIT"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "net.kyori:adventure-bom:4.16.0",
+    "licenses": [
+      {
+        "name": "The MIT License",
+        "url": "https://opensource.org/licenses/MIT"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "net.kyori:adventure-key:4.16.0",
+    "licenses": [
+      {
+        "name": "The MIT License",
+        "url": "https://opensource.org/licenses/MIT"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "net.kyori:adventure-text-logger-slf4j:4.16.0",
+    "licenses": [
+      {
+        "name": "The MIT License",
+        "url": "https://opensource.org/licenses/MIT"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "net.kyori:adventure-text-minimessage:4.16.0",
+    "licenses": [
+      {
+        "name": "The MIT License",
+        "url": "https://opensource.org/licenses/MIT"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "net.kyori:adventure-text-serializer-gson:4.16.0",
+    "licenses": [
+      {
+        "name": "The MIT License",
+        "url": "https://opensource.org/licenses/MIT"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "net.kyori:adventure-text-serializer-json:4.16.0",
+    "licenses": [
+      {
+        "name": "The MIT License",
+        "url": "https://opensource.org/licenses/MIT"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "net.kyori:adventure-text-serializer-legacy:4.16.0",
+    "licenses": [
+      {
+        "name": "The MIT License",
+        "url": "https://opensource.org/licenses/MIT"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "net.kyori:adventure-text-serializer-plain:4.16.0",
+    "licenses": [
+      {
+        "name": "The MIT License",
+        "url": "https://opensource.org/licenses/MIT"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "net.kyori:examination-api:1.3.0",
+    "licenses": [
+      {
+        "name": "The MIT License",
+        "url": "https://opensource.org/licenses/MIT"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "net.kyori:examination-string:1.3.0",
+    "licenses": [
+      {
+        "name": "The MIT License",
+        "url": "https://opensource.org/licenses/MIT"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "net.kyori:option:1.0.0",
+    "licenses": [
+      {
+        "name": "The MIT License",
+        "url": "https://opensource.org/licenses/MIT"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "net.md-5:bungeecord-chat:1.20-R0.2-deprecated+build.18",
+    "licenses": [],
+    "status": "Declaration requires upstream review",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "net.minecraft:client:1.20.1",
+    "licenses": [],
+    "status": "Declaration requires upstream review",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "net.minecraftforge.gradle:ForgeGradle:6.0.54",
+    "licenses": [],
+    "status": "Declaration requires upstream review",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "net.minecraftforge.gradle:net.minecraftforge.gradle.gradle.plugin:6.0.54",
+    "licenses": [],
+    "status": "Declaration requires upstream review",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "net.minecraftforge:accesstransformers:8.0.4",
+    "licenses": [],
+    "status": "Declaration requires upstream review",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "net.minecraftforge:artifactural:3.0.21",
+    "licenses": [
+      {
+        "name": "LGPLv2.1",
+        "url": "https://www.gnu.org/licenses/old-licenses/lgpl-2.1.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "net.minecraftforge:coremods:5.2.4",
+    "licenses": [],
+    "status": "Declaration requires upstream review",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "net.minecraftforge:DiffPatch:2.0.12",
+    "licenses": [
+      {
+        "name": "MIT",
+        "url": "https://raw.githubusercontent.com/TheCBProject/DiffPatch/master/LICENSE.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "net.minecraftforge:eventbus:6.0.5",
+    "licenses": [],
+    "status": "Declaration requires upstream review",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "net.minecraftforge:fmlcore:1.20.1-47.4.10",
+    "licenses": [],
+    "status": "Declaration requires upstream review",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "net.minecraftforge:fmlearlydisplay:1.20.1-47.4.10",
+    "licenses": [],
+    "status": "Declaration requires upstream review",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "net.minecraftforge:fmlloader:1.20.1-47.4.10",
+    "licenses": [],
+    "status": "Declaration requires upstream review",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "net.minecraftforge:forge:1.20.1-47.4.10_mapped_official_1.20.1",
+    "licenses": [],
+    "status": "Declaration requires upstream review",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "net.minecraftforge:forgespi:7.0.1",
+    "licenses": [],
+    "status": "Declaration requires upstream review",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "net.minecraftforge:JarJarFileSystems:0.3.19",
+    "licenses": [],
+    "status": "Declaration requires upstream review",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "net.minecraftforge:JarJarMetadata:0.3.19",
+    "licenses": [
+      {
+        "name": "LGPL 2.1",
+        "url": "https://github.com/MinecraftForge/JarJar/blob/main/LICENSE"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "net.minecraftforge:JarJarSelector:0.3.19",
+    "licenses": [
+      {
+        "name": "LGPL 2.1",
+        "url": "https://github.com/MinecraftForge/JarJar/blob/main/LICENSE"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "net.minecraftforge:javafmllanguage:1.20.1-47.4.10",
+    "licenses": [],
+    "status": "Declaration requires upstream review",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "net.minecraftforge:lowcodelanguage:1.20.1-47.4.10",
+    "licenses": [],
+    "status": "Declaration requires upstream review",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "net.minecraftforge:mclanguage:1.20.1-47.4.10",
+    "licenses": [],
+    "status": "Declaration requires upstream review",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "net.minecraftforge:mergetool:1.1.5",
+    "licenses": [],
+    "status": "Declaration requires upstream review",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "net.minecraftforge:mergetool:1.1.7",
+    "licenses": [
+      {
+        "name": "LGPLv2.1",
+        "url": "https://www.gnu.org/licenses/old-licenses/lgpl-2.1.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "net.minecraftforge:srgutils:0.4.11",
+    "licenses": [
+      {
+        "name": "LGPLv2.1",
+        "url": "https://www.gnu.org/licenses/old-licenses/lgpl-2.1.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "net.minecraftforge:srgutils:0.4.15",
+    "licenses": [
+      {
+        "name": "LGPLv2.1",
+        "url": "https://www.gnu.org/licenses/old-licenses/lgpl-2.1.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "net.minecraftforge:srgutils:0.6.2",
+    "licenses": [
+      {
+        "name": "LGPL-2.1-only",
+        "url": "https://www.gnu.org/licenses/old-licenses/lgpl-2.1-standalone.html"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "net.minecraftforge:unsafe:0.2.0",
+    "licenses": [
+      {
+        "name": "LGPLv2.1",
+        "url": ""
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "net.minecrell:terminalconsoleappender:1.2.0",
+    "licenses": [
+      {
+        "name": "MIT License",
+        "url": "https://opensource.org/licenses/MIT"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "net.minecrell:terminalconsoleappender:1.3.0",
+    "licenses": [
+      {
+        "name": "MIT License",
+        "url": "https://opensource.org/licenses/MIT"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "net.neoforged.accesstransformers:at-modlauncher:10.0.1",
+    "licenses": [
+      {
+        "name": "MIT",
+        "url": "https://spdx.org/licenses/MIT"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "net.neoforged.fancymodloader:earlydisplay:4.0.41",
+    "licenses": [],
+    "status": "Declaration requires upstream review",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "net.neoforged.fancymodloader:loader:4.0.41",
+    "licenses": [],
+    "status": "Declaration requires upstream review",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "net.neoforged.installertools:installertools:2.1.2",
+    "licenses": [
+      {
+        "name": "LGPLv2.1",
+        "url": "https://www.gnu.org/licenses/old-licenses/lgpl-2.1.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "net.neoforged.jst:jst-cli-bundle:1.0.74",
+    "licenses": [
+      {
+        "name": "LGPL-2.1-only",
+        "url": "https://spdx.org/licenses/LGPL-2.1-only"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "net.neoforged.moddev:net.neoforged.moddev.gradle.plugin:2.0.116",
+    "licenses": [],
+    "status": "Declaration requires upstream review",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "net.neoforged:accesstransformers:10.0.1",
+    "licenses": [
+      {
+        "name": "MIT",
+        "url": "https://spdx.org/licenses/MIT"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "net.neoforged:AutoRenamingTool:2.0.3",
+    "licenses": [
+      {
+        "name": "LGPL-2.1-only",
+        "url": "https://spdx.org/licenses/LGPL-2.1-only"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "net.neoforged:bus:8.0.5",
+    "licenses": [
+      {
+        "name": "LGPL-2.1-only",
+        "url": "https://spdx.org/licenses/LGPL-2.1-only"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "net.neoforged:coremods:7.0.3",
+    "licenses": [
+      {
+        "name": "LGPLv2.1",
+        "url": "https://www.gnu.org/licenses/old-licenses/lgpl-2.1.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "net.neoforged:DevLaunch:1.0.2",
+    "licenses": [],
+    "status": "Declaration requires upstream review",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "net.neoforged:JarJarFileSystems:0.4.1",
+    "licenses": [
+      {
+        "name": "LGPL 2.1",
+        "url": "https://github.com/NeoForged/JarJar/blob/main/LICENSE"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "net.neoforged:JarJarMetadata:0.4.1",
+    "licenses": [
+      {
+        "name": "LGPL 2.1",
+        "url": "https://github.com/NeoForged/JarJar/blob/main/LICENSE"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "net.neoforged:JarJarSelector:0.4.1",
+    "licenses": [
+      {
+        "name": "LGPL 2.1",
+        "url": "https://github.com/NeoForged/JarJar/blob/main/LICENSE"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "net.neoforged:mergetool:2.0.0",
+    "licenses": [
+      {
+        "name": "LGPLv2.1",
+        "url": "https://www.gnu.org/licenses/old-licenses/lgpl-2.1.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "net.neoforged:mergetool:2.0.3",
+    "licenses": [
+      {
+        "name": "LGPLv2.1",
+        "url": "https://www.gnu.org/licenses/old-licenses/lgpl-2.1.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "net.neoforged:minecraft-dependencies:1.21.1",
+    "licenses": [],
+    "status": "Declaration requires upstream review",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "net.neoforged:moddev-gradle:2.0.116",
+    "licenses": [],
+    "status": "Declaration requires upstream review",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "net.neoforged:neoforge:21.1.200",
+    "licenses": [
+      {
+        "name": "LGPL 2.1",
+        "url": "https://github.com/NeoForged/NeoForge/blob/1.13-pre/LICENSE.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "net.neoforged:neoform:1.21.1-20240808.144430",
+    "licenses": [
+      {
+        "name": "All Rights Reserved, No redistribution.",
+        "url": ""
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "net.neoforged:neoform-runtime:1.0.43",
+    "licenses": [
+      {
+        "name": "LGPL-2.1-only",
+        "url": "https://spdx.org/licenses/LGPL-2.1-only"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "net.sf.jopt-simple:jopt-simple:5.0.4",
+    "licenses": [
+      {
+        "name": "The MIT License",
+        "url": "http://www.opensource.org/licenses/mit-license.php"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.abego.treelayout:org.abego.treelayout.core:1.0.3",
+    "licenses": [
+      {
+        "name": "BSD 3-Clause \"New\" or \"Revised\" License (BSD-3-Clause)",
+        "url": "http://www.abego-software.de/legal/apl-v10.html"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.antlr:antlr4:4.9.1",
+    "licenses": [
+      {
+        "name": "The BSD License",
+        "url": "http://www.antlr.org/license.html"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.antlr:antlr4-master:4.13.1",
+    "licenses": [
+      {
+        "name": "BSD-3-Clause",
+        "url": "https://www.antlr.org/license.html"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.antlr:antlr4-master:4.9.1",
+    "licenses": [
+      {
+        "name": "The BSD License",
+        "url": "http://www.antlr.org/license.html"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.antlr:antlr4-runtime:4.13.1",
+    "licenses": [
+      {
+        "name": "BSD-3-Clause",
+        "url": "https://www.antlr.org/license.html"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.antlr:antlr4-runtime:4.9.1",
+    "licenses": [
+      {
+        "name": "The BSD License",
+        "url": "http://www.antlr.org/license.html"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.antlr:antlr-master:3.5.2",
+    "licenses": [
+      {
+        "name": "BSD licence",
+        "url": "http://antlr.org/license.html"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.antlr:antlr-runtime:3.5.2",
+    "licenses": [
+      {
+        "name": "BSD licence",
+        "url": "http://antlr.org/license.html"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.antlr:ST4:4.3",
+    "licenses": [],
+    "status": "Declaration requires upstream review",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.apache.ant:ant:1.10.13",
+    "licenses": [
+      {
+        "name": "The Apache Software License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.apache.ant:ant-launcher:1.10.13",
+    "licenses": [
+      {
+        "name": "The Apache Software License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.apache.ant:ant-parent:1.10.13",
+    "licenses": [
+      {
+        "name": "The Apache Software License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.apache.commons:commons-compress:1.18",
+    "licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.apache.commons:commons-compress:1.21",
+    "licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.apache.commons:commons-compress:1.26.0",
+    "licenses": [
+      {
+        "name": "Apache-2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.apache.commons:commons-lang3:3.12.0",
+    "licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.apache.commons:commons-lang3:3.14.0",
+    "licenses": [
+      {
+        "name": "Apache-2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.apache.commons:commons-lang3:3.8.1",
+    "licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.apache.commons:commons-lang3:3.9",
+    "licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.apache.commons:commons-parent:34",
+    "licenses": [
+      {
+        "name": "The Apache Software License, Version 2.0",
+        "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.apache.commons:commons-parent:42",
+    "licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.apache.commons:commons-parent:47",
+    "licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.apache.commons:commons-parent:48",
+    "licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.apache.commons:commons-parent:52",
+    "licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.apache.commons:commons-parent:58",
+    "licenses": [
+      {
+        "name": "Apache-2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.apache.commons:commons-parent:64",
+    "licenses": [
+      {
+        "name": "Apache-2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.apache.commons:commons-parent:65",
+    "licenses": [
+      {
+        "name": "Apache-2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.apache.commons:commons-parent:66",
+    "licenses": [
+      {
+        "name": "Apache-2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.apache.httpcomponents:httpclient:4.5.13",
+    "licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.apache.httpcomponents:httpclient:4.5.14",
+    "licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.apache.httpcomponents:httpcomponents-client:4.5.13",
+    "licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.apache.httpcomponents:httpcomponents-client:4.5.14",
+    "licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.apache.httpcomponents:httpcomponents-core:4.4.15",
+    "licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.apache.httpcomponents:httpcomponents-core:4.4.16",
+    "licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.apache.httpcomponents:httpcomponents-parent:11",
+    "licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.apache.httpcomponents:httpcore:4.4.15",
+    "licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.apache.httpcomponents:httpcore:4.4.16",
+    "licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.apache.logging.log4j:log4j:2.11.2",
+    "licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.apache.logging.log4j:log4j:2.17.1",
+    "licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.apache.logging.log4j:log4j:2.19.0",
+    "licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.apache.logging.log4j:log4j:2.20.0",
+    "licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.apache.logging.log4j:log4j:2.22.1",
+    "licenses": [
+      {
+        "name": "Apache-2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.apache.logging.log4j:log4j:2.8.1",
+    "licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.apache.logging.log4j:log4j-api:2.11.2",
+    "licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.apache.logging.log4j:log4j-api:2.17.1",
+    "licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.apache.logging.log4j:log4j-api:2.19.0",
+    "licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.apache.logging.log4j:log4j-api:2.20.0",
+    "licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.apache.logging.log4j:log4j-api:2.22.1",
+    "licenses": [
+      {
+        "name": "Apache-2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.apache.logging.log4j:log4j-bom:2.19.0",
+    "licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.apache.logging.log4j:log4j-bom:2.20.0",
+    "licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.apache.logging.log4j:log4j-bom:2.22.1",
+    "licenses": [
+      {
+        "name": "Apache-2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.apache.logging.log4j:log4j-core:2.11.2",
+    "licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.apache.logging.log4j:log4j-core:2.19.0",
+    "licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.apache.logging.log4j:log4j-core:2.20.0",
+    "licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.apache.logging.log4j:log4j-core:2.22.1",
+    "licenses": [
+      {
+        "name": "Apache-2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.apache.logging.log4j:log4j-core:2.8.1",
+    "licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.apache.logging.log4j:log4j-slf4j2-impl:2.19.0",
+    "licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.apache.logging.log4j:log4j-slf4j2-impl:2.22.1",
+    "licenses": [
+      {
+        "name": "Apache-2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.apache.logging:logging-parent:1",
+    "licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.apache.logging:logging-parent:10.5.0",
+    "licenses": [
+      {
+        "name": "Apache-2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.apache.logging:logging-parent:3",
+    "licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.apache.logging:logging-parent:5",
+    "licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.apache.logging:logging-parent:7",
+    "licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.apache.maven.resolver:maven-resolver:1.9.18",
+    "licenses": [
+      {
+        "name": "Apache-2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.apache.maven.resolver:maven-resolver-api:1.9.18",
+    "licenses": [
+      {
+        "name": "Apache-2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.apache.maven.resolver:maven-resolver-impl:1.9.18",
+    "licenses": [
+      {
+        "name": "Apache-2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.apache.maven.resolver:maven-resolver-named-locks:1.9.18",
+    "licenses": [
+      {
+        "name": "Apache-2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.apache.maven.resolver:maven-resolver-spi:1.9.18",
+    "licenses": [
+      {
+        "name": "Apache-2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.apache.maven.resolver:maven-resolver-util:1.9.18",
+    "licenses": [
+      {
+        "name": "Apache-2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.apache.maven:maven:3.8.5",
+    "licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.apache.maven:maven:3.9.1",
+    "licenses": [
+      {
+        "name": "Apache-2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.apache.maven:maven:3.9.6",
+    "licenses": [
+      {
+        "name": "Apache-2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.apache.maven:maven-artifact:3.8.5",
+    "licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.apache.maven:maven-artifact:3.9.1",
+    "licenses": [
+      {
+        "name": "Apache-2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.apache.maven:maven-artifact:3.9.6",
+    "licenses": [
+      {
+        "name": "Apache-2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.apache.maven:maven-builder-support:3.9.6",
+    "licenses": [
+      {
+        "name": "Apache-2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.apache.maven:maven-model:3.9.6",
+    "licenses": [
+      {
+        "name": "Apache-2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.apache.maven:maven-model-builder:3.9.6",
+    "licenses": [
+      {
+        "name": "Apache-2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.apache.maven:maven-parent:35",
+    "licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.apache.maven:maven-parent:39",
+    "licenses": [
+      {
+        "name": "Apache-2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.apache.maven:maven-parent:41",
+    "licenses": [
+      {
+        "name": "Apache-2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.apache.maven:maven-repository-metadata:3.9.6",
+    "licenses": [
+      {
+        "name": "Apache-2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.apache.maven:maven-resolver-provider:3.9.6",
+    "licenses": [
+      {
+        "name": "Apache-2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.apache:apache:13",
+    "licenses": [
+      {
+        "name": "The Apache Software License, Version 2.0",
+        "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.apache:apache:18",
+    "licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.apache:apache:19",
+    "licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.apache:apache:21",
+    "licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.apache:apache:23",
+    "licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.apache:apache:24",
+    "licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.apache:apache:25",
+    "licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.apache:apache:27",
+    "licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.apache:apache:29",
+    "licenses": [
+      {
+        "name": "Apache-2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.apache:apache:30",
+    "licenses": [
+      {
+        "name": "Apache-2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.apache:apache:31",
+    "licenses": [
+      {
+        "name": "Apache-2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.checkerframework:checker-qual:3.12.0",
+    "licenses": [
+      {
+        "name": "The MIT License",
+        "url": "http://opensource.org/licenses/MIT"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.checkerframework:checker-qual:3.33.0",
+    "licenses": [
+      {
+        "name": "The MIT License",
+        "url": "http://opensource.org/licenses/MIT"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.codehaus.groovy:groovy-bom:3.0.14",
+    "licenses": [
+      {
+        "name": "The Apache Software License, Version 2.0",
+        "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.codehaus.groovy:groovy-bom:3.0.19",
+    "licenses": [
+      {
+        "name": "The Apache Software License, Version 2.0",
+        "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.codehaus.plexus:plexus:10",
+    "licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.codehaus.plexus:plexus:5.1",
+    "licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.codehaus.plexus:plexus-interpolation:1.26",
+    "licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.codehaus.plexus:plexus-utils:3.3.0",
+    "licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.codehaus.plexus:plexus-utils:3.5.1",
+    "licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.eclipse.ee4j:project:1.0.6",
+    "licenses": [
+      {
+        "name": "Eclipse Public License v. 2.0",
+        "url": "https://www.eclipse.org/org/documents/epl-2.0/EPL-2.0.txt"
+      },
+      {
+        "name": "GNU General Public License, version 2 with the GNU Classpath Exception",
+        "url": "https://www.gnu.org/software/classpath/license.html"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.eclipse.ee4j:project:1.0.7",
+    "licenses": [
+      {
+        "name": "Eclipse Public License v. 2.0",
+        "url": "https://www.eclipse.org/org/documents/epl-2.0/EPL-2.0.txt"
+      },
+      {
+        "name": "GNU General Public License, version 2 with the GNU Classpath Exception",
+        "url": "https://www.gnu.org/software/classpath/license.html"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.eclipse.jetty:jetty-bom:9.4.50.v20221201",
+    "licenses": [
+      {
+        "name": "Apache Software License - Version 2.0",
+        "url": "http://www.apache.org/licenses/LICENSE-2.0"
+      },
+      {
+        "name": "Eclipse Public License - Version 1.0",
+        "url": "https://www.eclipse.org/org/documents/epl-v10.php"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.eclipse.jetty:jetty-bom:9.4.53.v20231009",
+    "licenses": [
+      {
+        "name": "Apache Software License - Version 2.0",
+        "url": "http://www.apache.org/licenses/LICENSE-2.0"
+      },
+      {
+        "name": "Eclipse Public License - Version 1.0",
+        "url": "https://www.eclipse.org/org/documents/epl-v10.php"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.eclipse.sisu:org.eclipse.sisu.inject:0.9.0.M2",
+    "licenses": [
+      {
+        "name": "Eclipse Public License, Version 1.0",
+        "url": "http://www.eclipse.org/legal/epl-v10.html"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.eclipse.sisu:sisu-inject:0.9.0.M2",
+    "licenses": [
+      {
+        "name": "Eclipse Public License, Version 1.0",
+        "url": "http://www.eclipse.org/legal/epl-v10.html"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.glassfish:javax.json:1.0.4",
+    "licenses": [
+      {
+        "name": "Dual license consisting of the CDDL v1.1 and GPL v2",
+        "url": "https://glassfish.java.net/public/CDDL+GPL_1_1.html"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.glassfish:json:1.0.4",
+    "licenses": [
+      {
+        "name": "Dual license consisting of the CDDL v1.1 and GPL v2",
+        "url": "https://glassfish.java.net/public/CDDL+GPL_1_1.html"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.jcraft:jorbis:0.0.17",
+    "licenses": [
+      {
+        "name": "GNU Lesser General Public License",
+        "url": "http://www.gnu.org/copyleft/lesser.html"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.jdom:jdom2:2.0.6.1",
+    "licenses": [
+      {
+        "name": "Similar to Apache License but with the acknowledgment clause removed",
+        "url": "https://raw.github.com/hunterhacker/jdom/master/LICENSE.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.jetbrains:annotations:24.0.1",
+    "licenses": [
+      {
+        "name": "The Apache Software License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.jetbrains:annotations:24.1.0",
+    "licenses": [
+      {
+        "name": "The Apache Software License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.jline:jline-parent:3.12.1",
+    "licenses": [
+      {
+        "name": "The BSD License",
+        "url": "https://opensource.org/licenses/BSD-3-Clause"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.jline:jline-parent:3.20.0",
+    "licenses": [
+      {
+        "name": "The BSD License",
+        "url": "https://opensource.org/licenses/BSD-3-Clause"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.jline:jline-reader:3.12.1",
+    "licenses": [
+      {
+        "name": "The BSD License",
+        "url": "https://opensource.org/licenses/BSD-3-Clause"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.jline:jline-reader:3.20.0",
+    "licenses": [
+      {
+        "name": "The BSD License",
+        "url": "https://opensource.org/licenses/BSD-3-Clause"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.jline:jline-terminal:3.12.1",
+    "licenses": [
+      {
+        "name": "The BSD License",
+        "url": "https://opensource.org/licenses/BSD-3-Clause"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.jline:jline-terminal:3.20.0",
+    "licenses": [
+      {
+        "name": "The BSD License",
+        "url": "https://opensource.org/licenses/BSD-3-Clause"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.joml:joml:1.10.5",
+    "licenses": [
+      {
+        "name": "MIT License",
+        "url": "http://www.opensource.org/licenses/mit-license.php"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.junit:junit-bom:5.10.0",
+    "licenses": [
+      {
+        "name": "Eclipse Public License v2.0",
+        "url": "https://www.eclipse.org/legal/epl-v20.html"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.junit:junit-bom:5.10.1",
+    "licenses": [
+      {
+        "name": "Eclipse Public License v2.0",
+        "url": "https://www.eclipse.org/legal/epl-v20.html"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.junit:junit-bom:5.7.1",
+    "licenses": [
+      {
+        "name": "Eclipse Public License v2.0",
+        "url": "https://www.eclipse.org/legal/epl-v20.html"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.junit:junit-bom:5.7.2",
+    "licenses": [
+      {
+        "name": "Eclipse Public License v2.0",
+        "url": "https://www.eclipse.org/legal/epl-v20.html"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.junit:junit-bom:5.9.0",
+    "licenses": [
+      {
+        "name": "Eclipse Public License v2.0",
+        "url": "https://www.eclipse.org/legal/epl-v20.html"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.junit:junit-bom:5.9.1",
+    "licenses": [
+      {
+        "name": "Eclipse Public License v2.0",
+        "url": "https://www.eclipse.org/legal/epl-v20.html"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.junit:junit-bom:5.9.3",
+    "licenses": [
+      {
+        "name": "Eclipse Public License v2.0",
+        "url": "https://www.eclipse.org/legal/epl-v20.html"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.lwjgl:lwjgl:3.3.1",
+    "licenses": [
+      {
+        "name": "BSD",
+        "url": "https://www.lwjgl.org/license"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.lwjgl:lwjgl:3.3.3",
+    "licenses": [
+      {
+        "name": "BSD-3-Clause",
+        "url": "https://www.lwjgl.org/license"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.lwjgl:lwjgl-freetype:3.3.3",
+    "licenses": [
+      {
+        "name": "BSD-3-Clause",
+        "url": "https://www.lwjgl.org/license"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.lwjgl:lwjgl-glfw:3.3.1",
+    "licenses": [
+      {
+        "name": "BSD",
+        "url": "https://www.lwjgl.org/license"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.lwjgl:lwjgl-glfw:3.3.3",
+    "licenses": [
+      {
+        "name": "BSD-3-Clause",
+        "url": "https://www.lwjgl.org/license"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.lwjgl:lwjgl-jemalloc:3.3.1",
+    "licenses": [
+      {
+        "name": "BSD",
+        "url": "https://www.lwjgl.org/license"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.lwjgl:lwjgl-jemalloc:3.3.3",
+    "licenses": [
+      {
+        "name": "BSD-3-Clause",
+        "url": "https://www.lwjgl.org/license"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.lwjgl:lwjgl-openal:3.3.1",
+    "licenses": [
+      {
+        "name": "BSD",
+        "url": "https://www.lwjgl.org/license"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.lwjgl:lwjgl-openal:3.3.3",
+    "licenses": [
+      {
+        "name": "BSD-3-Clause",
+        "url": "https://www.lwjgl.org/license"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.lwjgl:lwjgl-opengl:3.3.1",
+    "licenses": [
+      {
+        "name": "BSD",
+        "url": "https://www.lwjgl.org/license"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.lwjgl:lwjgl-opengl:3.3.3",
+    "licenses": [
+      {
+        "name": "BSD-3-Clause",
+        "url": "https://www.lwjgl.org/license"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.lwjgl:lwjgl-stb:3.3.1",
+    "licenses": [
+      {
+        "name": "BSD",
+        "url": "https://www.lwjgl.org/license"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.lwjgl:lwjgl-stb:3.3.3",
+    "licenses": [
+      {
+        "name": "BSD-3-Clause",
+        "url": "https://www.lwjgl.org/license"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.lwjgl:lwjgl-tinyfd:3.3.1",
+    "licenses": [
+      {
+        "name": "BSD",
+        "url": "https://www.lwjgl.org/license"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.lwjgl:lwjgl-tinyfd:3.3.3",
+    "licenses": [
+      {
+        "name": "BSD-3-Clause",
+        "url": "https://www.lwjgl.org/license"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.lz4:lz4-java:1.8.0",
+    "licenses": [
+      {
+        "name": "The Apache Software License, Version 2.0",
+        "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.mockito:mockito-bom:4.11.0",
+    "licenses": [
+      {
+        "name": "The MIT License",
+        "url": "https://github.com/mockito/mockito/blob/main/LICENSE"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.openjdk.nashorn:nashorn-core:15.4",
+    "licenses": [
+      {
+        "name": "GPL v2 with the Classpath exception",
+        "url": "https://github.com/openjdk/nashorn/blob/main/LICENSE"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.ow2.asm:asm:9.4",
+    "licenses": [
+      {
+        "name": "BSD-3-Clause",
+        "url": "https://asm.ow2.io/license.html"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.ow2.asm:asm:9.5",
+    "licenses": [
+      {
+        "name": "BSD-3-Clause",
+        "url": "https://asm.ow2.io/license.html"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.ow2.asm:asm:9.8",
+    "licenses": [
+      {
+        "name": "BSD-3-Clause",
+        "url": "https://asm.ow2.io/license.html"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.ow2.asm:asm-analysis:9.5",
+    "licenses": [
+      {
+        "name": "BSD-3-Clause",
+        "url": "https://asm.ow2.io/license.html"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.ow2.asm:asm-analysis:9.8",
+    "licenses": [
+      {
+        "name": "BSD-3-Clause",
+        "url": "https://asm.ow2.io/license.html"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.ow2.asm:asm-commons:9.4",
+    "licenses": [
+      {
+        "name": "BSD-3-Clause",
+        "url": "https://asm.ow2.io/license.html"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.ow2.asm:asm-commons:9.8",
+    "licenses": [
+      {
+        "name": "BSD-3-Clause",
+        "url": "https://asm.ow2.io/license.html"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.ow2.asm:asm-tree:9.4",
+    "licenses": [
+      {
+        "name": "BSD-3-Clause",
+        "url": "https://asm.ow2.io/license.html"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.ow2.asm:asm-tree:9.5",
+    "licenses": [
+      {
+        "name": "BSD-3-Clause",
+        "url": "https://asm.ow2.io/license.html"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.ow2.asm:asm-tree:9.8",
+    "licenses": [
+      {
+        "name": "BSD-3-Clause",
+        "url": "https://asm.ow2.io/license.html"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.ow2.asm:asm-util:9.5",
+    "licenses": [
+      {
+        "name": "BSD-3-Clause",
+        "url": "https://asm.ow2.io/license.html"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.ow2.asm:asm-util:9.8",
+    "licenses": [
+      {
+        "name": "BSD-3-Clause",
+        "url": "https://asm.ow2.io/license.html"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.ow2:ow2:1.5.1",
+    "licenses": [
+      {
+        "name": "The Apache Software License, Version 2.0",
+        "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.slf4j:slf4j-api:1.7.30",
+    "licenses": [
+      {
+        "name": "MIT License",
+        "url": "http://www.opensource.org/licenses/mit-license.php"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.slf4j:slf4j-api:2.0.1",
+    "licenses": [
+      {
+        "name": "MIT License",
+        "url": "http://www.opensource.org/licenses/mit-license.php"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.slf4j:slf4j-api:2.0.9",
+    "licenses": [
+      {
+        "name": "MIT License",
+        "url": "http://www.opensource.org/licenses/mit-license.php"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.slf4j:slf4j-bom:2.0.9",
+    "licenses": [
+      {
+        "name": "MIT License",
+        "url": "http://www.opensource.org/licenses/mit-license.php"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.slf4j:slf4j-parent:1.7.30",
+    "licenses": [
+      {
+        "name": "MIT License",
+        "url": "http://www.opensource.org/licenses/mit-license.php"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.slf4j:slf4j-parent:2.0.1",
+    "licenses": [
+      {
+        "name": "MIT License",
+        "url": "http://www.opensource.org/licenses/mit-license.php"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.slf4j:slf4j-parent:2.0.9",
+    "licenses": [
+      {
+        "name": "MIT License",
+        "url": "http://www.opensource.org/licenses/mit-license.php"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.slf4j:slf4j-simple:1.7.30",
+    "licenses": [
+      {
+        "name": "MIT License",
+        "url": "http://www.opensource.org/licenses/mit-license.php"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.sonatype.oss:oss-parent:7",
+    "licenses": [],
+    "status": "Declaration requires upstream review",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.sonatype.oss:oss-parent:9",
+    "licenses": [],
+    "status": "Declaration requires upstream review",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.spongepowered:mixin:0.8.5",
+    "licenses": [
+      {
+        "name": "MIT license",
+        "url": "http://opensource.org/licenses/MIT"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.springframework:spring-framework-bom:5.3.24",
+    "licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.tukaani:xz:1.8",
+    "licenses": [
+      {
+        "name": "Public Domain",
+        "url": ""
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.vafer:jdependency:2.8.0",
+    "licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.vineflower:vineflower:1.10.1",
+    "licenses": [
+      {
+        "name": "The Apache License, Version 2.0",
+        "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  },
+  {
+    "component": "org.yaml:snakeyaml:2.2",
+    "licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "status": "POM declaration found",
+    "scope": "Java build input; distribution scope reviewed separately",
+    "distribution": "External build or runtime input; not included in reviewed Companion archives"
+  }
+]

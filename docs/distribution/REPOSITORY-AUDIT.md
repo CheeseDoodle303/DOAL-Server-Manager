@@ -32,8 +32,8 @@ Review every finding privately. Do not add broad exclusions just to obtain a pas
 
 ## Publication status
 
-The repository remains private. Before changing visibility, the owner must decide how to handle the personal commit email. SignPath contact identity and terms acceptance are separate pending decisions. A clean scanner report reduces risk but does not prove that no sensitive information exists. New preparation commits use the maintainer's GitHub noreply address.
+The repository remains private. Before changing visibility, the owner must decide how to handle the personal commit email. The maintainer has submitted the SignPath application directly. No duplicate application should be sent. A clean scanner report reduces risk but does not prove that no sensitive information exists. New preparation commits use the maintainer's GitHub noreply address.
 
 Keep private account/profile data and raw scanner reports outside the repository. Re-run the history and worktree scans after further changes and before making source or releases public. The workflows, license inventory, signing configuration and policies should be reviewed with the final publication revision.
 
-The follow-up scan through source commit 4b6f754 covered all 13 reachable commits and reported no credential matches. Preparation changes were also scanned before each commit. The unsigned hosted build passed on that revision. Signing is still untested, the Paper API linking review remains open, and the contact/history decisions remain pending.
+The follow-up scan through source commit 4b6f754 covered all 13 reachable commits and reported no credential matches. Preparation changes were also scanned before each commit. The unsigned hosted build passed on that revision. Signing is still untested, the Paper API linking review remains open, and the decision about public exposure of the historical commit email remains pending.

@@ -29,4 +29,14 @@ run(jar, ['xf', path.join(directory, 'server.jar')], directory);
 await fs.mkdir(path.join(directory, 'versions'), {recursive: true});
 await fs.cp(path.join(directory, 'META-INF/versions'), path.join(directory, 'versions'), {recursive: true});
 await fs.cp(path.join(directory, 'META-INF/libraries'), path.join(directory, 'libraries'), {recursive: true});
+const lock = JSON.parse(await fs.readFile('companion-fabric/build-inputs.lock.json', 'utf8'));
+const actualLibraries = (await fs.readdir(path.join(directory, 'libraries'), {recursive: true, withFileTypes: true}))
+  .filter(file => file.isFile() && file.name.endsWith('.jar'))
+  .map(file => path.relative(directory, path.join(file.parentPath, file.name)).split(path.sep).join('/')).sort();
+const expectedLibraries = lock.files.map(file => file.path).filter(file => file.startsWith('libraries/')).sort();
+if (JSON.stringify(actualLibraries) !== JSON.stringify(expectedLibraries)) throw Error('Fabric library inventory differs from the reviewed build inputs.');
+for (const file of lock.files) {
+  const bytes = await fs.readFile(path.join(directory, file.path));
+  if (createHash('sha256').update(bytes).digest('hex') !== file.sha256) throw Error('Compile input checksum mismatch for ' + file.path);
+}
 run(process.execPath, ['companion-fabric/build.cjs', directory, jdk]);

@@ -1,6 +1,6 @@
 # Code signing policy
 
-DOAL's published Windows releases are currently unsigned. SignPath enrollment is being prepared. No SignPath certificate or signing approval has been granted.
+DOAL's published Windows releases are currently unsigned. The maintainer has submitted the SignPath Foundation application and it is under review. No SignPath certificate or signing approval has been granted.
 
 If the project is accepted and signing succeeds, the release attribution will be “Free code signing provided by [SignPath.io](https://about.signpath.io), certificate by [SignPath Foundation](https://signpath.org).” This is a proposed attribution, not a statement about current releases.
 

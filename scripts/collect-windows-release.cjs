@@ -40,8 +40,12 @@ async function collect() {
   assert(runtime.filter(name => name.endsWith('.jar')).length === 4, 'Expected four Companions.');
   const checksumLines = [];
   for (const name of [setup, portable]) checksumLines.push(await hash(path.join(output, name)) + '  ' + name);
-  await fs.writeFile(path.join(output, 'SHA256SUMS.txt'), checksumLines.join('\n') + '\n', { flag: 'wx' });
   await fs.writeFile(path.join(output, 'SOURCE.txt'), 'DOAL ' + version + '\nSource commit ' + commit + '\nWindows x64 prerelease candidate\n', { flag: 'wx' });
+  await require('./build-provenance.cjs').writeBuildProvenance(output,
+    [path.join(output, setup), path.join(output, portable), path.join(installerFolder, 'doal-' + version + '-full.nupkg')], artifactRoot);
+  // These records are written after the binary hashes and do not hash themselves.
+  for (const name of ['SOURCE.txt', 'BUILD-PROVENANCE.json']) checksumLines.push(await hash(path.join(output, name)) + '  ' + name);
+  await fs.writeFile(path.join(output, 'SHA256SUMS.txt'), checksumLines.join('\n') + '\n', {flag: 'wx'});
   console.log(output);
   console.log(checksumLines.join('\n'));
 }

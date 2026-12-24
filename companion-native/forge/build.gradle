@@ -1,4 +1,4 @@
-plugins { id 'java'; id 'net.minecraftforge.gradle' version '[6.0,6.2)' }
+plugins { id 'java'; id 'net.minecraftforge.gradle' version '6.0.54' }
 group = 'com.doal'
 version = '1.0.0'
 java.toolchain.languageVersion = JavaLanguageVersion.of(17)
@@ -8,3 +8,5 @@ sourceSets.main.java.srcDir '../shared'
 base.archivesName = 'doal-companion-forge-1.20.1'
 tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }
 jar.finalizedBy('reobfJar')
+
+apply from: '../../scripts/reproducible-java.gradle'

@@ -1,0 +1,8 @@
+// Keep dependency resolutions and ZIP/JAR output stable for source rebuilds.
+dependencyLocking {
+    lockAllConfigurations()
+}
+tasks.withType(AbstractArchiveTask).configureEach {
+    preserveFileTimestamps = false
+    reproducibleFileOrder = true
+}

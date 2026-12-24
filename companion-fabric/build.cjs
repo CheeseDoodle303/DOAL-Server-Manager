@@ -18,7 +18,7 @@ const exe = process.platform === 'win32' ? '.exe' : '';
 const jdk = (tool, args) => execFileSync(path.join(home, 'bin', tool + exe), args, { stdio: 'inherit' });
 
 const classpath = [minecraft, ...fs.readdirSync(libraries, { recursive: true, withFileTypes: true })
-  .filter(file => file.isFile() && file.name.endsWith('.jar')).map(file => path.join(file.parentPath, file.name))];
+  .filter(file => file.isFile() && file.name.endsWith('.jar')).map(file => path.join(file.parentPath, file.name)).sort()];
 const output = path.join(root, '.vite');
 fs.mkdirSync(output, { recursive: true });
 const build = fs.mkdtempSync(path.join(output, 'fabric-build-'));
@@ -28,7 +28,11 @@ const staged = path.join(build, path.basename(destination));
 
 jdk('javac', ['--release', '25', '-proc:none', '-encoding', 'UTF-8', '-cp', classpath.join(path.delimiter),
   '-d', build, path.join(__dirname, 'DOALFabric.java'), path.join(__dirname, 'FabricInventory.java'), path.join(__dirname, 'PlayerListMixin.java')]);
-jdk('jar', ['--create', '--file', staged, '-C', build, 'com',
+const epoch = process.env.SOURCE_DATE_EPOCH;
+if (epoch && !/^\d+$/.test(epoch)) throw Error('Invalid SOURCE_DATE_EPOCH.');
+// ZIP timestamps start in 1980. A fixed default also supports local rebuilds.
+const archiveDate = new Date(Math.max(Number(epoch || '315532802'), 315532802) * 1000).toISOString();
+jdk('jar', ['--create', '--date=' + archiveDate, '--file', staged, '-C', build, 'com',
   '-C', metadata, 'fabric.mod.json', '-C', metadata, 'doal.mixins.json']);
 fs.renameSync(staged, destination);
 console.log(destination);

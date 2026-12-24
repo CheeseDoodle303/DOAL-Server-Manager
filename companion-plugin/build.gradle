@@ -12,7 +12,7 @@ repositories {
 }
 
 dependencies {
-    compileOnly 'io.papermc.paper:paper-api:1.20.4-R0.1-SNAPSHOT'
+    compileOnly 'io.papermc.paper:paper-api:1.20.4-R0.1-20241030.192207-176'
     implementation 'com.google.code.gson:gson:2.11.0'
 }
 
@@ -35,3 +35,11 @@ build {
 }
 
 jar { archiveClassifier = "plain" }
+
+apply from: '../scripts/reproducible-java.gradle'
+
+dependencyLocking {
+    // Gradle writes unique Maven snapshots back as their base SNAPSHOT version.
+    // This module is pinned by its timestamped coordinate and checksum instead.
+    ignoredDependencies.add('io.papermc.paper:paper-api')
+}

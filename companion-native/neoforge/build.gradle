@@ -6,3 +6,5 @@ neoForge { version = '21.1.200'; mods { doal_companion { sourceSet(sourceSets.ma
 sourceSets.main.java.srcDir '../shared'
 base.archivesName = 'doal-companion-neoforge-1.21.1'
 tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }
+
+apply from: '../../scripts/reproducible-java.gradle'

@@ -83,6 +83,6 @@ DOAL-owned source uses the [MIT license](LICENSE). Third-party components retain
 
 ## Distribution policies
 
-Windows releases are currently unsigned. SignPath Foundation enrollment is being prepared and acceptance has not been granted. See the [Code signing policy](docs/distribution/CODE-SIGNING.md), [Privacy policy](docs/distribution/PRIVACY.md) and [distribution preparation](docs/distribution/SIGNPATH.md).
+Windows releases are currently unsigned. The maintainer has submitted the SignPath Foundation application, which is under review. Signing remains disabled pending approval and verified configuration. See the [Code signing policy](docs/distribution/CODE-SIGNING.md), [Privacy policy](docs/distribution/PRIVACY.md) and [distribution preparation](docs/distribution/SIGNPATH.md).
 
 The [documentation index](docs/README.md) groups user guides, build instructions and project records. Detailed development history, the UI audit and roadmap are under [docs/project](docs/project/).

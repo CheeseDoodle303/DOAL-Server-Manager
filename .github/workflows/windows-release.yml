@@ -1,5 +1,9 @@
 name: Verifiable Windows release build
 on:
+  push:
+    branches: [main]
+    tags: ['v*']
+    paths-ignore: ['docs/**', '**/*.md']
   workflow_dispatch:
     inputs:
       sign:
@@ -27,15 +31,21 @@ jobs:
           fetch-depth: 0
       - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
         with:
-          node-version: '26'
+          node-version: '26.15.1'
           cache: npm
       - uses: actions/setup-java@cf277c60eb25467037889841efdb72551f06f6c3
         with:
           distribution: temurin
           java-version: |
-            17
-            21
-            25
+            17.0.21+100000002
+            21.0.13+100000002.0
+            25.0.5+100000002.0
+      - name: Record immutable source identity
+        run: |
+          $sha=git rev-parse HEAD
+          if ($LASTEXITCODE -or $sha -ne $env:GITHUB_SHA) { throw 'Checked-out source differs from workflow source' }
+          $epoch=git show -s --format=%ct HEAD
+          "SOURCE_DATE_EPOCH=$epoch" >> $env:GITHUB_ENV
       - name: Install locked dependencies and verify source
         run: |
           npm ci
@@ -49,6 +59,7 @@ jobs:
           gradle-version: '8.7'
       - name: Build Paper and Forge Companions
         run: |
+          "DOAL_GRADLE_87=$(Split-Path (Split-Path (Get-Command gradle).Source))" >> $env:GITHUB_ENV
           $env:JAVA_HOME=$env:JAVA_HOME_17_X64
           gradle -p companion-plugin --no-daemon clean build
           if ($LASTEXITCODE) { throw 'Paper Companion failed' }
@@ -59,6 +70,7 @@ jobs:
           gradle-version: '8.10.2'
       - name: Build NeoForge and Fabric Companions
         run: |
+          "DOAL_GRADLE_8102=$(Split-Path (Split-Path (Get-Command gradle).Source))" >> $env:GITHUB_ENV
           $env:JAVA_HOME=$env:JAVA_HOME_21_X64
           gradle -p companion-native/neoforge --no-daemon clean build
           if ($LASTEXITCODE) { throw 'NeoForge Companion failed' }
@@ -74,6 +86,8 @@ jobs:
             'companion-native/forge/build/libs/doal-companion-forge-1.20.1-1.0.0.jar',
             'companion-native/neoforge/build/libs/doal-companion-neoforge-1.21.1-1.0.0.jar'
           ) | ForEach-Object { if (!(Test-Path -LiteralPath $_)) { throw "Missing $_" } }
+          node scripts/verify-companion-contents.cjs
+          if ($LASTEXITCODE) { throw 'Companion distribution contents failed review' }
       - name: Package from this checkout
         id: package
         run: |
@@ -88,9 +102,11 @@ jobs:
           ORG: ${{ vars.SIGNPATH_ORGANIZATION_ID }}
           PROJECT: ${{ vars.SIGNPATH_PROJECT_SLUG }}
           POLICY: ${{ vars.SIGNPATH_POLICY_SLUG }}
+          APPROVED: ${{ vars.SIGNPATH_APPROVED }}
           CERT: ${{ vars.SIGNPATH_CERT_SHA256 }}
           TOKEN: ${{ secrets.SIGNPATH_API_TOKEN }}
         run: |
+          if ($env:APPROVED -ne 'true') { throw 'Foundation approval has not been recorded. Use the unsigned build path while the application is under review.' }
           if ($env:GITHUB_REF -ne 'refs/heads/main' -and $env:GITHUB_REF -notmatch '^refs/tags/v[0-9]+\.[0-9]+\.[0-9]+$') { throw 'Signing requires main or a version tag' }
           if (!$env:ORG -or !$env:PROJECT -or !$env:POLICY -or !$env:TOKEN -or $env:CERT -notmatch '^[a-fA-F0-9]{64}$') { throw 'SignPath enrollment and configuration are incomplete' }
       - name: Upload application for origin verification
@@ -126,6 +142,18 @@ jobs:
         run: |
           node scripts/make-windows.mjs out --from-package
           if ($LASTEXITCODE) { throw 'Installer build failed' }
+      - name: Compare two unsigned source builds
+        if: ${{ !inputs.sign }}
+        run: |
+          node scripts/verify-reproducibility.mjs
+          if ($LASTEXITCODE) { throw 'Payload reproducibility check failed' }
+      - name: Preserve reproducibility evidence
+        if: ${{ always() && !inputs.sign }}
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: reproducibility-${{ github.sha }}
+          path: out/REPRODUCIBILITY.json
+          if-no-files-found: warn
       - name: Upload installer for origin verification
         if: inputs.sign
         id: installer
