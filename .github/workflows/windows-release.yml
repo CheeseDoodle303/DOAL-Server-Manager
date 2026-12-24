@@ -156,6 +156,16 @@ jobs:
           name: reproducibility-${{ github.sha }}
           path: out/REPRODUCIBILITY.json
           if-no-files-found: warn
+      - name: Preserve dependency verification diagnostics
+        if: failure()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: dependency-verification-${{ github.sha }}
+          path: |
+            companion-plugin/build/reports/dependency-verification
+            companion-native/forge/build/reports/dependency-verification
+            companion-native/neoforge/build/reports/dependency-verification
+          if-no-files-found: warn
       - name: Upload installer for origin verification
         if: inputs.sign
         id: installer
